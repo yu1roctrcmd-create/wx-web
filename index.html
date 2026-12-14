@@ -1419,9 +1419,10 @@ async function initIce() {
 }
 
 // ── 断面図: −20℃ 等温線を検出（JMA の画像そのものから）──
-// 等温線=(255,128,128)、等温線ラベル=(255,0,0)。ラベル「0」から 0℃線、
-// その真上にある 2 桁ラベル（−20）から −20℃線をたどる。失敗時は null。
-function isoFind20(d, W, H) {
+// 等温線=(255,128,128)、等温線ラベル=(255,0,0)。
+// 数値予報（Open-Meteo）から出した −20℃ の高さ（model）を手掛かりに、その近くの「−20」ラベル、
+// 無ければ近くの等温線からたどる。model が無いとき（オフライン等）は「0」ラベルの真上のラベルを使う。失敗時は null。
+function isoFind20(d, W, H, model) {
   const X0 = 60, X1 = 750, Y0 = 30, Y1 = 430;
   const px = (x, y) => { const i = (y * W + x) * 4; return [d[i], d[i+1], d[i+2]]; };
   const isLine = (x, y) => { const p = px(x, y); return p[0] >= 245 && p[1] >= 112 && p[1] <= 145 && p[2] >= 112 && p[2] <= 145; };
@@ -1445,45 +1446,141 @@ function isoFind20(d, W, H) {
     const bw = x1 - x0 + 1 - 6, bh = y1 - y0 + 1 - 4;   // 膨張分を戻す
     if (bh >= 9 && bh <= 18 && bw >= 5 && bw <= 30) labs.push({ cx: X0 + (x0 + x1) / 2, cy: Y0 + (y0 + y1) / 2, w: bw, x0: X0 + x0 + 3, x1: X0 + x1 - 3 });
   }
-  const zero = labs.filter(l => l.w <= 11).sort((a, b) => b.cy - a.cy)[0];
-  if (!zero) return null;
-  const above = labs.filter(l => l.w >= 14 && l.cy < zero.cy - 40 && Math.abs(l.cx - zero.cx) <= 80).sort((a, b) => b.cy - a.cy);
-  const cand = above[0];
-  if (!cand) return null;
-  // −20 のラベルが隠れていると、すぐ上の −40/−60 を拾ってしまう。高さで妥当性を確認する。
-  // 縦軸は 1000ft ≒ 8.95px。0→−20℃ は実測 88〜114px（約1万〜1.3万ft）、0→−40℃ は 185px 以上。
-  // 140px（約1.56万ft）を超える、または次のラベルとの間隔の 1.6 倍を超えるなら −20 ではない → 描かない
-  const g1 = zero.cy - cand.cy;
-  if (g1 > 140) return null;
-  if (above[1]) { const g2 = cand.cy - above[1].cy; if (g2 > 20 && g1 > 1.6 * g2) return null; }
-  // 線をたどる
-  const colHits = (x, yc, win) => { let best = null; for (let dy = 0; dy <= win; dy++) for (const sg of [1, -1]) {
-    const y = yc + sg * dy; if (y >= Y0 && y <= Y1 && isLine(x, y)) { best = y; break; } if (best !== null) break; } return best; };
-  const startY = (x) => colHits(x, Math.round(cand.cy), 7);
+  // ── 線をたどる道具 ──
+  const colHits = (x, yc, win) => { for (let dy = 0; dy <= win; dy++) for (const sg of [1, -1]) {
+    const y = yc + sg * dy; if (y >= Y0 && y <= Y1 && isLine(x, y)) return y; } return null; };
+  // model: [[x, y], ...]（数値予報から出した −20℃ の高さ。無ければ null）
+  const mY = !model ? null : x => {
+    if (x <= model[0][0]) return model[0][1];
+    for (let i = 1; i < model.length; i++) if (x <= model[i][0]) {
+      const a = model[i-1], b = model[i]; return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]); }
+    return model[model.length - 1][1];
+  };
   const walk = (x, y, step) => {
     const out = []; let slope = 0, miss = 0, lastY = y;
     for (let xx = x; xx >= X0 && xx <= X1; xx += step) {
-      const yy = colHits(xx, Math.round(lastY + slope), 5);
-      if (yy === null) { miss++; if (miss > 40) break; lastY += slope; out.push([xx, Math.round(lastY)]); continue; }
+      // 予測: モデルがあればその傾き、無ければ直近の傾き
+      const pred = mY ? lastY + (mY(xx) - mY(xx - step)) : lastY + slope;
+      let yy = colHits(xx, Math.round(pred), 5);
+      // モデルから 12px（約1,300ft）以上離れた線は隣の等温線 → 採らない
+      if (yy !== null && mY && Math.abs(yy - mY(xx)) > 12) yy = null;
+      if (yy === null) {
+        miss++; if (!mY && miss > 40) break;
+        lastY = pred; if (mY && miss > 25) lastY += (mY(xx) - lastY) * 0.1;   // 長い欠落はモデルへ寄せる
+        out.push([xx, Math.round(lastY)]); continue;
+      }
       slope = miss === 0 ? Math.max(-4, Math.min(4, (yy - lastY) * 0.5 + slope * 0.5)) : 0;
       miss = 0; lastY = yy; out.push([xx, yy]);
     }
     return out;
   };
-  let sx = null, sy = null;
-  for (let o = 2; o <= 18 && sy === null; o++) {
-    for (const x of [cand.x0 - o, cand.x1 + o]) { const y = startY(x); if (y !== null) { sx = x; sy = y; break; } }
+  const seedFromLabel = l => {
+    for (let o = 2; o <= 18; o++) for (const x of [l.x0 - o, l.x1 + o]) {
+      const y = colHits(x, Math.round(l.cy), 7); if (y !== null) return [x, y]; }
+    return null;
+  };
+  const zero = labs.filter(l => l.w <= 11).sort((a, b) => b.cy - a.cy)[0] || null;
+  let cand = null, seed = null;
+  if (mY) {
+    // ① モデルの −20℃ の高さ ±15px にある負のラベル（−N0、幅 24px 以上）
+    const near = labs.filter(l => l.w >= 24).map(l => [l, Math.abs(l.cy - mY(l.cx))])
+      .filter(a => a[1] <= 15).sort((a, b) => a[1] - b[1]);
+    if (near.length) { cand = near[0][0]; seed = seedFromLabel(cand); }
+    // ② ラベルが隠れていれば、モデルの高さ ±6px にある等温線（左右 ±4px でも続いていること）
+    if (!seed) {
+      let best = null;
+      for (let x = X0 + 20; x <= X1 - 20; x += 6) {
+        const yc = Math.round(mY(x)), y = colHits(x, yc, 6); if (y === null) continue;
+        const ok = [-4, 4].every(dx => { const z = colHits(x + dx, y, 2); return z !== null; });
+        if (ok && (!best || Math.abs(y - yc) < best[2])) best = [x, y, Math.abs(y - yc)];
+      }
+      if (best) seed = [best[0], best[1]];
+    }
+  } else {
+    // モデルが無い（オフライン等）: 「0」ラベルの真上の 2 桁ラベル。−40/−60 の誤認は高さで除外
+    if (!zero) return null;
+    const above = labs.filter(l => l.w >= 14 && l.cy < zero.cy - 40 && Math.abs(l.cx - zero.cx) <= 80).sort((a, b) => b.cy - a.cy);
+    cand = above[0];
+    if (!cand) return null;
+    // 縦軸は 1000ft ≒ 8.95px。0→−20℃ は実測 88〜114px、0→−40℃ は 185px 以上
+    const g1 = zero.cy - cand.cy;
+    if (g1 > 140) return null;
+    if (above[1]) { const g2 = cand.cy - above[1].cy; if (g2 > 20 && g1 > 1.6 * g2) return null; }
+    seed = seedFromLabel(cand);
   }
-  if (sy === null) return null;
-  const r = walk(sx, sy, 1), l = walk(sx, sy, -1).reverse();
-  return { pts: l.concat(r), label: cand, zero };
+  if (!seed) return null;
+  const r = walk(seed[0], seed[1], 1), l = walk(seed[0], seed[1], -1).reverse();
+  return { pts: l.concat(r), label: cand, zero, viaModel: !!mY };
 }
-function isoApply(img) {
+// ── 断面図の位置（数値予報の気温を引くため）──
+// C150〜C158: 45N→25N の経線断面（150=145E から 2.5° 毎に 158=125E）
+// それ以外: 空港を結ぶルート断面（途中のフィックスは省略、横軸は距離に比例）
+const ISO_AP = { RJNT:[36.648,137.188], RJSS:[38.140,140.917], RJCC:[42.775,141.692], RJCW:[45.404,141.801],
+  RJFF:[33.586,130.451], RJOB:[34.757,133.855], RJGG:[34.858,136.805], RJTT:[35.553,139.781],
+  RJFK:[31.803,130.719], ROIG:[24.397,124.245], ROAH:[26.196,127.646] };
+const ISO_ROUTE = { '103':['RJNT','RJSS','RJCC','RJCW'], '105':['RJFF','RJOB','RJGG','RJTT'],
+  '106':['RJFK','RJTT'], '107':['ROIG','ROAH','RJTT'] };
+const ISO_X0 = 62, ISO_X1 = 748;            // 横軸の左端・右端（画素）
+function isoSamples(code) {
+  const n = 12, out = [];
+  if (+code >= 150 && +code <= 158) {
+    const lon = 145 - (+code - 150) * 2.5;
+    for (let i = 0; i <= n; i++) out.push([i / n, 45 - 20 * i / n, lon]);
+    return out;
+  }
+  const r = ISO_ROUTE[code]; if (!r) return null;
+  const P = r.map(c => ISO_AP[c]), rad = Math.PI / 180, cum = [0];
+  const dist = (a, b) => Math.acos(Math.min(1, Math.sin(a[0]*rad)*Math.sin(b[0]*rad) + Math.cos(a[0]*rad)*Math.cos(b[0]*rad)*Math.cos((b[1]-a[1])*rad)));
+  for (let i = 1; i < P.length; i++) cum.push(cum[i-1] + dist(P[i-1], P[i]));
+  for (let k = 0; k <= n; k++) {
+    const f = k / n, d = f * cum[cum.length - 1];
+    let i = 0; while (i < P.length - 2 && cum[i+1] < d) i++;
+    const t = (d - cum[i]) / (cum[i+1] - cum[i] || 1);
+    out.push([f, P[i][0] + (P[i+1][0] - P[i][0]) * t, P[i][1] + (P[i+1][1] - P[i][1]) * t]);
+  }
+  return out;
+}
+const _isoModelCache = {};
+// 画像 URL（WANLC{code}_RJTD_{YYYYMMDDHH}0000.PNG）の時刻の −20℃ の高さを、断面図の座標 [[x, y], ...] で返す
+async function isoModel(url) {
+  const m = (url || '').match(/WANLC(\d+)_RJTD_(\d{4})(\d{2})(\d{2})(\d{2})/); if (!m) return null;
+  const key = m[1] + '_' + m.slice(2).join('');
+  if (key in _isoModelCache) return _isoModelCache[key];
+  const S = isoSamples(m[1]); if (!S) return (_isoModelCache[key] = null);
+  const LV = [925, 850, 700, 600, 500, 400, 300, 250, 200];
+  const t = m[2] + '-' + m[3] + '-' + m[4] + 'T' + m[5] + ':00';
+  try {
+    const u = 'https://api.open-meteo.com/v1/forecast?latitude=' + S.map(s => s[1].toFixed(2)).join(',')
+      + '&longitude=' + S.map(s => s[2].toFixed(2)).join(',')
+      + '&hourly=' + LV.map(l => 'temperature_' + l + 'hPa').join(',') + '&start_hour=' + t + '&end_hour=' + t + '&timezone=GMT';
+    const r = await fetch(u); if (!r.ok) throw 0;
+    let res = await r.json(); if (!Array.isArray(res)) res = [res];
+    const fl = p => (1 - Math.pow(p / 1013.25, 0.190284)) * 1453.6645;     // 気圧 → FL（標準大気）
+    const pts = [];
+    res.forEach((loc, i) => {
+      const h = loc.hourly; if (!h) return;
+      const prof = LV.map(l => [l, (h['temperature_' + l + 'hPa'] || [])[0]]).filter(a => a[1] != null);
+      for (let j = 1; j < prof.length; j++) {                            // 下から最初に −20℃ を横切る層
+        const [p1, t1] = prof[j-1], [p2, t2] = prof[j];
+        if (t1 >= -20 && t2 <= -20 && t1 !== t2) {
+          const lp = Math.log(p1) + (Math.log(p2) - Math.log(p1)) * (t1 + 20) / (t1 - t2);
+          pts.push([ISO_X0 + S[i][0] * (ISO_X1 - ISO_X0), 427 - (fl(Math.exp(lp)) - 10) * 0.8955]);
+          break;
+        }
+      }
+    });
+    return (_isoModelCache[key] = pts.length >= 4 ? pts : null);
+  } catch (e) { return null; }                                         // オフライン等 → 画像だけで判定
+}
+async function isoApply(img) {
   try {
     const W = img.naturalWidth, H = img.naturalHeight; if (!W || !H) return;
+    const src = img.currentSrc;
+    const model = await isoModel(src);
+    if (img.currentSrc !== src) return;                                 // 待つ間に別の画像へ切り替わった
     const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     const g = cv.getContext('2d'); g.drawImage(img, 0, 0);
-    const res = isoFind20(g.getImageData(0, 0, W, H).data, W, H);
+    const res = isoFind20(g.getImageData(0, 0, W, H).data, W, H, model);
     if (!res || res.pts.length < 60) return;
     g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
     g.strokeStyle = 'rgba(220,38,38,.7)'; g.lineWidth = 3; g.beginPath();
@@ -1497,7 +1594,7 @@ function isoApply(img) {
   } catch (e) { /* CORS 等で読めない場合は元画像のまま */ }
 }
 
-// 断面図・縦断図（type C）の画像が読み込まれたら −20℃ 線を薄赤でハイライト
+// 断面図・縦断図（type C）の画像が読み込まれたら −20℃ 線をハイライト
 document.addEventListener('load', e => {
   const im = e.target;
   if (!(im instanceof HTMLImageElement) || !im.hasAttribute('data-isoable')) return;
