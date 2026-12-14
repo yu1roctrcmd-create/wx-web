@@ -34,6 +34,14 @@
       -webkit-tap-highlight-color:transparent;white-space:nowrap;
     }
     .btn-refresh:active{opacity:.6}
+    .btn-refresh small{font-size:10px;color:var(--muted);margin-left:3px}
+    .btn-refresh.on{border-color:var(--green);color:var(--green)}
+    /* ナイトモード: 画面全体に膜を重ねる（filter はヘッダ固定や拡大表示を壊すため使わない） */
+    #night-veil{position:fixed;inset:0;pointer-events:none;z-index:9999;display:none}
+    html[data-night="dim"] #night-veil{display:block;background:rgba(0,0,0,.5)}
+    html[data-night="red"] #night-veil{display:block;background:#b00000;mix-blend-mode:multiply}
+    .heavy-ph{display:block;width:100%;padding:28px 12px;background:rgba(255,255,255,.04);border:1px dashed var(--border);border-radius:8px;color:var(--accent);font-size:13px;cursor:pointer}
+    @media (max-width:520px){ #utc-clock{display:none} .header-inner{gap:6px} .btn-refresh{padding:6px 8px} }
 
     nav{
       display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
@@ -126,11 +134,14 @@
   </style>
 </head>
 <body>
+<div id="night-veil"></div>
 
 <header>
   <div class="header-inner">
     <h1>✈ WX BRIEFING</h1>
     <span id="utc-clock">--:--:-- Z</span>
+    <button class="btn-refresh" id="btn-night" onclick="cycleNight()" title="ナイトモード（通常 → 減光 → 赤色）">☀</button>
+    <button class="btn-refresh" id="btn-saver" onclick="toggleSaver()" title="データ節約: 全更新は表示中のタブだけ・重い画像はタップで読み込み">節約</button>
     <button class="btn-refresh" id="btn-save" onclick="saveOffline()">⬇ 保存</button>
     <button class="btn-refresh" id="btn-refresh" onclick="refreshAll()">↻ 全更新</button>
   </div>
@@ -301,7 +312,7 @@
   <div class="subsec">
   <div class="card">
     <div class="card-label">欧州地上天気図 実況 (DWD)</div>
-    <div class="img-wrap"><img class="wx-img" src="https://www.dwd.de/DWD/wetter/wv_spez/hobbymet/wetterkarten/bwk_bodendruck_na_ana.png" referrerpolicy="no-referrer" loading="lazy" onerror="imgErr(this)"><div class="err">取得できませんでした</div></div>
+    <div class="img-wrap"><img class="wx-img" data-mb="4.8" src="https://www.dwd.de/DWD/wetter/wv_spez/hobbymet/wetterkarten/bwk_bodendruck_na_ana.png" referrerpolicy="no-referrer" loading="lazy" onerror="imgErr(this)"><div class="err">取得できませんでした</div></div>
   </div>
   <div class="card">
     <div class="card-label">欧州地上天気図 36h予報 (DWD)</div>
@@ -2538,7 +2549,10 @@ function refreshAll() {
   if (btn) { btn.dataset.busy = '1'; btn.textContent = '⟳ 更新中…'; }
 
   // 全タブの画像を eager 化して即再取得（非表示タブも強制ロード）
-  const imgs = Array.from(document.querySelectorAll('.wx-img'));
+  // 節約モード: 表示中のタブだけ。重い画像（data-mb）はタップするまで読まない
+  const scope = _saver ? (document.querySelector('.section.active') || document) : document;
+  const imgs = Array.from(scope.querySelectorAll('.wx-img')).filter(i => !(_saver && i.dataset.mb && !i.dataset.ok));
+  if (_saver) document.querySelectorAll('.wx-img').forEach(i => { if (!scope.contains(i)) i.loading = 'lazy'; });   // 他のタブは開いたときに読む
   imgs.forEach(img => {
     img.style.display = '';
     const e = img.nextElementSibling;
@@ -2557,7 +2571,7 @@ function refreshAll() {
     let pending = imgs.length, done = false;
     const finish = () => { if (done) return; done = true;
       btn.textContent = '✓ 更新完了';
-      setTimeout(() => { btn.textContent = '↻ 全更新'; delete btn.dataset.busy; }, 2000);
+      setTimeout(() => { delete btn.dataset.busy; refreshEstimate(); }, 2000);
     };
     if (!pending) { finish(); return; }
     const tick = () => { if (--pending <= 0) finish(); };
@@ -2569,6 +2583,57 @@ function refreshAll() {
     setTimeout(finish, 12000);   // フォールバック
   }
 }
+
+// ── 通信量: 「全更新」の転送量の目安（2026-12 実測、Service Worker 無しで計測）──
+const SEC_MB = { sigwx:0.2, surface:7.3, upper:0.8, satellite:1.9, radar:1.1, tafcharts:1.1, vaac:1.0, metar:0.1, jmataf:1.1, hf:0.1 };
+let _saver = false;
+try { _saver = localStorage.getItem('wx-saver') === '1'; } catch (e) {}
+function refreshEstimate() {
+  const btn = document.getElementById('btn-refresh'); if (!btn || btn.dataset.busy) return;
+  let mb;
+  if (_saver) {
+    const sec = document.querySelector('.section.active'), k = sec ? sec.id.replace('section-', '') : '';
+    const heavy = sec ? Array.from(sec.querySelectorAll('img[data-mb]')).filter(i => !i.dataset.ok).reduce((a, i) => a + +i.dataset.mb, 0) : 0;
+    mb = Math.max(0.1, (SEC_MB[k] != null ? SEC_MB[k] : 1) - heavy);
+  } else mb = 15;
+  btn.innerHTML = '↻ 全更新<small>' + (_saver ? 'このタブ ' : '') + '~' + (mb < 1 ? mb.toFixed(1) : Math.round(mb)) + 'MB</small>';
+}
+function applySaver() {
+  const b = document.getElementById('btn-saver'); if (b) b.classList.toggle('on', _saver);
+  document.querySelectorAll('img[data-mb]').forEach(img => {
+    const ph = img.parentElement.querySelector('.heavy-ph');
+    if (_saver && !img.dataset.ok) {
+      if (img.getAttribute('src')) { img.dataset.src = img.getAttribute('src'); img.removeAttribute('src'); }
+      img.style.display = 'none';
+      if (!ph) {
+        const btn = document.createElement('button'); btn.className = 'heavy-ph';
+        btn.textContent = '📥 タップで読み込み（約 ' + img.dataset.mb + 'MB）';
+        btn.onclick = () => { img.dataset.ok = '1'; img.src = img.dataset.src; img.style.display = ''; btn.remove(); refreshEstimate(); };
+        img.parentElement.insertBefore(btn, img);
+      }
+    } else {
+      if (!img.getAttribute('src') && img.dataset.src) img.src = img.dataset.src;
+      img.style.display = ''; if (ph) ph.remove();
+    }
+  });
+  refreshEstimate();
+}
+function toggleSaver() {
+  _saver = !_saver;
+  try { localStorage.setItem('wx-saver', _saver ? '1' : '0'); } catch (e) {}
+  applySaver();
+}
+// ── ナイトモード: 通常 → 減光 → 赤色 ──
+const NIGHT = ['', 'dim', 'red'], NIGHT_ICON = { '':'☀', dim:'🌙', red:'🔴' };
+function setNight(m) {
+  if (m) document.documentElement.dataset.night = m; else delete document.documentElement.dataset.night;
+  const b = document.getElementById('btn-night'); if (b) b.textContent = NIGHT_ICON[m];
+  try { localStorage.setItem('wx-night', m); } catch (e) {}
+}
+function cycleNight() { const cur = document.documentElement.dataset.night || ''; setNight(NIGHT[(NIGHT.indexOf(cur) + 1) % NIGHT.length]); }
+try { setNight(localStorage.getItem('wx-night') || ''); } catch (e) {}
+applySaver();
+document.addEventListener('click', e => { if (e.target.closest && e.target.closest('.tab, .subtab')) setTimeout(refreshEstimate, 50); });
 
 function updateFooter() {
   const d = new Date();
