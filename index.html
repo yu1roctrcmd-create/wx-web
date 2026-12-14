@@ -164,13 +164,13 @@
       <div id="wr-routes" style="display:flex;flex-wrap:wrap;gap:6px"></div>
       <div style="display:flex;gap:6px;margin-top:10px">
         <input id="wr-input" type="text" autocapitalize="characters" autocomplete="off" spellcheck="false"
-          placeholder="例: RJAA 4500N16000E 5500N17000W PANC"
+          placeholder="例: RJAA NIPPI NATES 5500N17000W PANC"
           style="flex:1;min-width:0;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:7px 9px;font-size:13px;font-family:'Courier New',monospace"
-          onkeydown="if(event.key==='Enter')wrOpen()">
+          onfocus="wrLoadFixes()" onkeydown="if(event.key==='Enter')wrOpen()">
         <button class="lnk-wx" style="cursor:pointer" onclick="wrOpen()">Windy で開く ↗</button>
       </div>
       <div id="wr-msg" style="font-size:11px;color:var(--muted);margin-top:6px;line-height:1.6">
-        ボタン＝出発地→目的地の大圏コース。入力欄には空港コード（ICAO）と座標（4500N16000E / N45E160 / 45.5,160）を空白区切りで並べられます。航空路名・フィックス名は読み飛ばします。
+        ボタン＝出発地→目的地の大圏コース。入力欄には空港コード（ICAO）、座標（4500N16000E / N45E160 / 45.5,160）、フィックス名を空白区切りで並べられます。フィックス名は FAA の航法データ（米国・カナダ・北太平洋・大西洋の高高度・洋上フィックス）にあるものだけ。航空路名などは読み飛ばします。
         Windy 下部で IFR や Airgram（ルート沿いの断面）に切替可。
       </div>
     </div>
@@ -2341,8 +2341,18 @@ const AP_POS = {
   EDDF:[50.033,8.571],EBBR:[50.901,4.484],LIMC:[45.630,8.723],LSZH:[47.458,8.548],
 };
 // 1 語を [lat, lon] に。空港コード / 4500N16000E / 45N160E / N4530E16000 / N45E160 / 45.5,160
+// フィックス名（FAA NASR の高高度・洋上フィックス、fixes.txt）。入力欄に触れたときに読み込む
+let _wrFix = null, _wrFixP = null;
+function wrLoadFixes() {
+  if (!_wrFixP) _wrFixP = fetch('fixes.txt').then(r => r.ok ? r.text() : '').then(t => {
+    const m = {}; t.split('\n').forEach(l => { if (!l || l[0] === '#') return; const a = l.split(','); m[a[0]] = [+a[1], +a[2]]; });
+    _wrFix = m; return m;
+  }).catch(() => (_wrFix = {}));
+  return _wrFixP;
+}
 function wrPoint(tok) {
   if (AP_POS[tok]) return AP_POS[tok];
+  if (_wrFix && /^[A-Z]{5}$/.test(tok) && _wrFix[tok]) return _wrFix[tok];
   let m = tok.match(/^(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)$/);
   if (m) return [+m[1], +m[2]];
   const dm = (v, degLen) => v.length > degLen ? +v.slice(0, degLen) + +v.slice(degLen) / 60 : +v;
@@ -2358,14 +2368,17 @@ function wrUrl(pts) {
   return 'https://www.windy.com/route-planner/' + pts.map(p => f(p[0]) + ',' + f(p[1])).join(';')
     + '?300h,flightDangers,' + lat.toFixed(2) + ',' + f(pts[0][1]) + ',4';
 }
-function wrOpen() {
+async function wrOpen() {
+  // iPad などは await の後の window.open をブロックするので、先に空のタブを開いておく
+  const w = window.open('about:blank', '_blank');
+  await wrLoadFixes();
   const toks = (document.getElementById('wr-input').value || '').toUpperCase().split(/[\s\/]+|(?<=[A-Z0-9])-(?=[A-Z])/).filter(Boolean);
   const pts = [], skip = [];
   toks.forEach(t => { const p = wrPoint(t); if (p) pts.push(p); else skip.push(t); });
   const msg = document.getElementById('wr-msg');
-  if (pts.length < 2) { msg.innerHTML = '<span style="color:var(--warn)">地点が 2 つ以上必要です（空港コードか座標）。</span>' + (skip.length ? ' 読めなかった語: ' + esc(skip.join(' ')) : ''); return; }
+  if (pts.length < 2) { if (w) w.close(); msg.innerHTML = '<span style="color:var(--warn)">地点が 2 つ以上必要です（空港コードか座標）。</span>' + (skip.length ? ' 読めなかった語: ' + esc(skip.join(' ')) : ''); return; }
   msg.innerHTML = pts.length + ' 地点で開きました。' + (skip.length ? ' 読み飛ばした語: ' + esc(skip.join(' ')) : '');
-  window.open(wrUrl(pts), '_blank');
+  if (w) w.location.href = wrUrl(pts); else window.open(wrUrl(pts), '_blank');
 }
 function renderWindyRoutes() {
   const el = document.getElementById('wr-routes'); if (!el) return;

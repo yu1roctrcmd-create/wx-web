@@ -1,5 +1,5 @@
 const CACHE = 'wx-v3';
-const CORE = ['./', './index.html'];
+const CORE = ['./', './index.html', './fixes.txt'];   // fixes.txt: Windy ルート入力のフィックス名
 const NET_TIMEOUT_MS = 15000;   // DWD など遅いサーバでも網羅できる長さ
 
 self.addEventListener('install', e => {
