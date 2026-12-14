@@ -121,6 +121,14 @@
     #lightbox-close{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:calc(env(safe-area-inset-right,0px) + 14px);
       width:46px;height:46px;line-height:42px;text-align:center;font-size:26px;font-weight:700;color:#fff;
       background:#dc2626;border:2px solid #fff;border-radius:50%;box-shadow:0 3px 14px rgba(0,0,0,.7);cursor:pointer;z-index:2}
+    .lg{padding:4px 12px 10px}
+    .lg summary{cursor:pointer;font-size:12px;font-weight:600;color:var(--accent);padding:6px 0}
+    .lg table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.55;margin-top:4px}
+    .lg th{text-align:left;vertical-align:top;white-space:nowrap;padding:6px 8px 6px 0;color:var(--warn);font-weight:600;border-top:1px solid var(--border)}
+    .lg td{padding:6px 0;border-top:1px solid var(--border)}
+    .lg code{font-family:'Courier New',monospace;font-size:11.5px;background:var(--bg);padding:0 3px;border-radius:3px}
+    .lg .src{font-size:10.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+    .lg .src a{color:var(--accent)}
     .apwx summary{cursor:pointer;font-size:11px;font-weight:600;color:var(--warn);padding:4px 0}
     .apwx-t{font-size:10px;font-weight:700;color:var(--muted);letter-spacing:.06em;margin:8px 0 2px;text-transform:uppercase}
     .apwx-en summary{cursor:pointer;font-size:10px;color:var(--muted);padding:2px 0}
@@ -185,6 +193,28 @@
         Windy 下部で IFR や Airgram（ルート沿いの断面）に切替可。
       </div>
     </div>
+  </div>
+  <div class="card">
+    <div class="card-label">📖 SIGWX 凡例（Legend）の読み方</div>
+    <details class="lg"><summary>タップで開く — 記号・略語・凡例欄の意味</summary>
+    <table>
+      <tr><th>凡例欄</th><td>発表元 WAFC（London / Washington）、<code>FIXED TIME PROGNOSTIC CHART</code>＝その時刻の予想、対象層（例 <code>FL250–630</code>、中層図は <code>FL100–450</code>）、<code>ISSUE TIME</code>（発表）と <code>VALID</code>（有効時刻・T+XX）。6時間ごとに更新されるので必ず有効時刻を確認。</td></tr>
+      <tr><th>定型文</th><td><code>CB IMPLIES TS, GR, MOD OR SEV TURB AND ICE</code>＝CB の領域には雷電・ひょう・MOD/SEV の turbulence と icing が含まれるとみなす（個別に描かない）。<code>UNITS USED: HEIGHTS IN FLIGHT LEVELS</code>＝高度は FL。<code>CHECK SIGMET, ADVISORIES FOR TC AND VA, AND ASHTAM AND NOTAM FOR VA</code>＝最新の SIGMET・TC/VA advisory・ASHTAM・NOTAM で確認すること。<code>TC INFORMATION IS NOT PROVIDED FOR THIS TIMESTEP</code>＝T+27 以降は熱帯低気圧の位置を載せない。</td></tr>
+      <tr><th>XXX</th><td>上限・下限が図の対象層の外。例 <code>350/XXX</code>＝top FL350、base は対象層より下。高さは「top / base」（上段 top・下段 base）の順。</td></tr>
+      <tr><th>Jet stream</th><td>太い実線＋矢印＝ジェット軸（軸上の最大風速 80kt 以上の部分）。矢羽根：旗＝50kt、長い羽根＝10kt、短い羽根＝5kt。近くの <code>FL350</code> は軸の高度。<code>FL350</code> の下に <code>270/400</code> などとあれば 80kt 以上の風が吹く層の下限/上限（最大風速 120kt 以上のとき表示）。軸の線は 80kt になる地点で始まり・終わる。例：旗1本＋羽根6本＋短い羽根1本＝115kt。</td></tr>
+      <tr><th>＝（change bar）</th><td>ジェット軸を横切る二重線。そこで風速が ±20kt、または軸高度が ±3,000ft 変化したことを示し、その位置に矢羽根と FL を付ける。隣の change bar と比べて「強まる/弱まる・上がる/下がる」を読む。新しい WAFS の図では、矢羽根を描く余地がないところにも使われる。</td></tr>
+      <tr><th>Tropopause</th><td>四角枠の数字＝その点の tropopause 高度（FL）。五角形の中の <code>H</code>/<code>L</code>＋FL＝tropopause の高い所・低い所（対象層の外でも FL を表示）。新しい描画方式では 5,000ft ごとの細い青破線の等高線（<code>FL</code> 付き）。</td></tr>
+      <tr><th>CB（積乱雲）</th><td>赤いスカラップ（波形）線で囲む。量：<code>ISOL</code> 孤立、<code>OCNL</code> 間隔をおいて散在、<code>FRQ</code> 間隔ほとんどなし。<code>EMBD</code>＝他の雲に埋もれて見えにくい。例 <code>OCNL EMBD CB 450/XXX</code>＝top FL450、base は対象層より下。新しい WAFS では <code>OCNL</code>・<code>FRQ</code> のみ描画し、base は載らない（ほぼ FL100 未満のため）。</td></tr>
+      <tr><th>Turbulence</th><td>太い破線で囲んだ領域＝MOD または SEV の turbulence（CAT を含む）。MOD と SEV で別の記号を使う（記号の形は出典の Model SN を参照）。高さは <code>top/base</code>。領域に番号を振り、欄外の番号ボックスで強度・高度を示す図もある。新方式では灰色、強度は濃淡2色。</td></tr>
+      <tr><th>Icing</th><td>MOD/SEV の icing 領域と top/base。スカラップや「T」字線などで囲む（新方式では紫、濃淡で MOD/SEV）。MOD と SEV で別の icing 記号を使う。</td></tr>
+      <tr><th>熱帯低気圧</th><td>TC 記号（北半球・南半球で渦の向きが逆）＋名称。TCA（Tropical Cyclone Advisory）が出ていて平均風速 34kt 超のものを T+24 まで表示。TCA がなく TC SIGMET だけのときは名称に <code>NEARBY</code> を付ける。</td></tr>
+      <tr><th>火山</th><td>台形の火山記号＋吹き出しで火山名と位置（緯度経度）。VAA が出ている火山を全時刻に表示。灰の範囲は描かないので VAAC タブで確認。</td></tr>
+      <tr><th>放射性物質</th><td>放射能記号＋吹き出しで名称と位置。原子力緊急事態の通報があるとき全時刻に表示し、凡例欄に <code>CHECK SIGMET AND NOTAM FOR RDOACT CLD</code>（新方式では <code>CONSULT SIGMET and NOTAM RELATING TO THE RADIOLOGICAL INCIDENT</code>）。</td></tr>
+      <tr><th>その他の記号</th><td>旧様式や中層図（FL100–450）で使われる：前線（記号＋移動方向の矢印と速度 kt）、<code>squall line</code>（V字の連なり）、広範囲の sandstorm/duststorm（S 字に矢印）、severe mountain wave（山形の波線）、freezing level（0℃ 高度、低高度図では <code>0°:060</code>＝6,000ft など）、mountain obscuration。</td></tr>
+      <tr><th>略語</th><td><code>TS</code> 雷電、<code>GR</code> ひょう、<code>TURB</code> 乱気流、<code>CAT</code> 晴天乱気流、<code>ICE</code> 着氷、<code>MOD</code> 並、<code>SEV</code> 強、<code>EMBD</code> 埋没、<code>LYR</code> 層状、<code>TC</code> 熱帯低気圧、<code>VA</code> 火山灰、<code>SFC</code> 地上。</td></tr>
+    </table>
+    <div class="src">出典：<a href="https://www.metoffice.gov.uk/api/assets/file/sadis-api-user-guide-v107pdf?prefix=assets" target="_blank">ICAO SADIS API User Guide v1.07（Met Office 配布、§7.4・Table 15）</a> ／ <a href="https://amc2.namem.gov.mn/uploads/content/WMO/2-%20WMO-No49_Vol-II_2018-upd-2021_Met-Service_en.pdf" target="_blank">WMO-No. 49 Vol II（ICAO Annex 3 と同内容、Appendix 1 Model SWH/SN、第三者サイトの写し）</a> ／ 正本は ICAO Doc 10157 PANS-MET（有料）。</div>
+    </details>
   </div>
   <div class="card">
     <div class="card-label">JMA SIGWX High FL250–600 — Asia/Pacific</div>
