@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-14T00:38Z",
+  "updated_utc": "2026-12-14T00:44Z",
   "metar": {
     "RJAA": "METAR RJAA 132300Z 36010KT 4000 RA BR BKN003 BKN004 09/08 Q1015 BECMG TL2330 -RA BR",
-    "PANC": "SPECI PANC 132240Z 04003KT 3/4SM R07R/1200V2800FT BR BKN002 BKN024 OVC100 M02/M02 A2926 RMK AO2 TWR VIS 1 SNE2154 P0000 T10221022 $",
+    "PANC": "METAR PANC 132253Z 36003KT 1/2SM R07R/1800VP6000FT FZFG SCT002 BKN024 OVC100 M02/M02 A2926 RMK AO2 TWR VIS 1 SNE2154 SLP909 VIS S 1/4 P0000 T10221022 $",
     "PAFA": "METAR PAFA 132253Z 01003KT 3SM -SN BR BKN028 BKN040 M09/M11 A2942 RMK AO2 SLP974 P0000 T10891111 $",
     "PAED": "METAR PAED 132255Z 00000KT 1/2SM FZFG OVC003 M00/M01 A2924 RMK AO2A VIS NE 1 7/8 SLP899 P0000 T10021013 $",
     "KSEA": "METAR KSEA 132253Z 00000KT 3SM -RA BR OVC006 07/06 A3020 RMK AO2 SLP236 P0004 T00720061 $",
@@ -1285,6 +1285,60 @@
         ]
       ],
       "raw": "WSSG31 GOOY 140013\nGOOO SIGMET B01 VALID 140015/140415 GOBD-\nGOOO DAKAR OCEANIC FIR SEV ICE FCST  \nN OF LINE N1117 W01930 - N0853 W02123 - N0853 W02510\nFL120/260 STNR NC="
+    },
+    {
+      "id": "SBAO ATLANTICO 1",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 22000,
+      "from": 1797208560,
+      "to": 1797219000,
+      "dir": "SE",
+      "spd": "5",
+      "coords": [
+        [
+          -33.988,
+          -10
+        ],
+        [
+          -30.765,
+          -10
+        ],
+        [
+          -29.167,
+          -12.867
+        ],
+        [
+          -23.35,
+          -25.867
+        ],
+        [
+          -28.383,
+          -29.417
+        ],
+        [
+          -28.583,
+          -29.25
+        ],
+        [
+          -32.817,
+          -18.75
+        ],
+        [
+          -34,
+          -16.646
+        ],
+        [
+          -34,
+          -10.08
+        ],
+        [
+          -33.988,
+          -10
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 140031\nSBAO SIGMET 1 VALID 140036/140330 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S2823 W02925 - S2835 W02915 - S3249 W01845 - S3446 W01517 - S3359 W00958 - S3047 W00958 - S2910 W01252 - S2321 W02552 - S2823 W02925 FL160/220 MOV SE 05KT NC="
     }
   ],
   "vaac_active": [
