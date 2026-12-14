@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-14T18:38Z",
+  "updated_utc": "2026-12-14T19:08Z",
   "metar": {
     "RJAA": "METAR RJAA 141700Z AUTO 03009KT 9999 -RA SCT040 OVC050 08/05 Q1020 NOSIG",
     "PANC": "METAR PANC 141653Z 05007KT 2SM -SN BR SCT025 OVC030 M07/M09 A2904 RMK AO2 SLP837 P0000 T10671089 $",
@@ -1737,6 +1737,52 @@
         ]
       ],
       "raw": "WSPL31 EPWA 141827\nEPWW SIGMET I05 VALID 141835/142150 EPWA-\nEPWW WARSZAWA FIR SEV ICE OBS WI N5021 E02350 - N4859 E02250 - N4927\nE01937 - N5507 E01842 - N5424 E01951 - N5412 E02322 - N5021 E02350 \nFL020/100 MOV SSE NC="
+    },
+    {
+      "id": "ENOR POLARIS F03",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 3000,
+      "from": 1797274800,
+      "to": 1797289200,
+      "dir": "NNE",
+      "spd": "5",
+      "coords": [
+        [
+          58.233,
+          7.533
+        ],
+        [
+          58.933,
+          7.567
+        ],
+        [
+          59.033,
+          8.683
+        ],
+        [
+          59.367,
+          9.433
+        ],
+        [
+          58.967,
+          9.5
+        ],
+        [
+          58.55,
+          8.783
+        ],
+        [
+          58.25,
+          8.117
+        ],
+        [
+          58.233,
+          7.533
+        ]
+      ],
+      "raw": "WSNO31 ENMI 141843\nENOR SIGMET F03 VALID 141900/142300 ENMI-\nENOR POLARIS FIR SEV ICE (FZRA) FCST WI N5814 E00732 - N5856 E00734 -\nN5902 E00841 - N5922 E00926 - N5858 E00930 - N5833 E00847 - N5815\nE00807 - N5814 E00732 SFC/3000FT MOV NNE 5KT NC="
     }
   ],
   "vaac_active": [],
