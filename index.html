@@ -318,7 +318,7 @@
       <button onclick="sfcColor('ft24',this)">24h予想</button>
       <button onclick="sfcColor('ft48',this)">48h予想</button>
     </div>
-    <div style="font-size:10px;color:var(--muted);padding:2px 12px 8px">気象庁 公式（実況 ASAS／24h・48h 予想）。陸地=薄緑、高気圧 H=青・低気圧 L=赤、寒冷前線=青・温暖前線=赤</div>
+    <div style="font-size:10px;color:var(--muted);padding:2px 12px 8px">気象庁 公式（実況 ASAS／24h・48h 予想）。時刻の後ろに HD＝気象庁 PDF から作った高解像度版（2647px、拡大で観測記号まで読める）、無ければ 600px 版。<a href="https://www.data.jma.go.jp/yoho/data/wxchart/quick/ASAS_COLOR.pdf" target="_blank" style="color:var(--accent)">ASAS PDF ↗</a>　陸地=薄緑、高気圧 H=青・低気圧 L=赤、寒冷前線=青・温暖前線=赤</div>
   </div>
   <div class="card">
     <div class="card-label">太平洋地上天気図 (NOAA OPC)</div>
@@ -1675,6 +1675,7 @@ document.addEventListener('load', e => {
 
 // ── 気象庁 公式カラー地上天気図（bosai weather_map, アジア域: now=ASAS / ft24 / ft48）──
 let _sfcColorKey = 'now';
+const SFC_HI = 'https://raw.githubusercontent.com/yu1roctrcmd-create/wx-web/charts/';
 async function loadSfcColor() {
   const img = document.getElementById('sfc-color-img'), tsEl = document.getElementById('sfc-color-ts');
   if (!img) return;
@@ -1685,10 +1686,18 @@ async function loadSfcColor() {
     const list = await lr.json(), arr = list.asia && list.asia[_sfcColorKey];
     const file = arr && arr[arr.length - 1]; if (!file) throw 0;
     const m = file.match(/_C_010000_(\d{4})(\d{2})(\d{2})(\d{2})/);
+    const lo = 'https://www.jma.go.jp/bosai/weather_map/data/png/' + file;
+    // 高解像度版（気象庁 PDF を Mac mini で PNG 化、charts ブランチ）。同じ基準時刻のときだけ使う
+    let hi = null;
+    try {
+      const mr = await fetch(SFC_HI + 'meta.json?_=' + Math.floor(Date.now()/300000));
+      const e = mr.ok && (await mr.json())[_sfcColorKey];
+      if (e && m && e.base === m[1]+m[2]+m[3]+m[4]) hi = SFC_HI + e.file + '?v=' + e.base;
+    } catch (e) {}
     img.style.display = ''; if (err) err.style.display = 'none';
-    img.onerror = () => imgErr(img);
-    img.src = 'https://www.jma.go.jp/bosai/weather_map/data/png/' + file;
-    if (tsEl && m) tsEl.textContent = m[1]+'/'+m[2]+'/'+m[3]+' '+m[4]+':00Z';
+    img.onerror = () => { if (hi && img.src.startsWith(SFC_HI)) { img.src = lo; } else imgErr(img); };
+    img.src = hi || lo;
+    if (tsEl && m) tsEl.textContent = m[1]+'/'+m[2]+'/'+m[3]+' '+m[4]+':00Z' + (hi ? ' HD' : '');
   } catch (e) { imgErr(img); }
 }
 function sfcColor(k, btn) {
