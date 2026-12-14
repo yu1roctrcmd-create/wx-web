@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-14T15:08Z",
+  "updated_utc": "2026-12-14T15:38Z",
   "metar": {
     "RJAA": "METAR RJAA 141330Z 35007KT 9999 -RA FEW015 OVC070 08/06 Q1018 NOSIG",
     "PANC": "SPECI PANC 141348Z 04003KT 3SM -SN BR OVC025 M06/M07 A2904 RMK AO2 P0001 $",
@@ -100,7 +100,7 @@
     "KMHR": "TAF KMHR 141120Z 1412/1512 VRB05KT 6SM BR SKC FM141800 VRB03KT P6SM SKC",
     "KDFW": "TAF KDFW 141431Z 1414/1518 33017KT P6SM SCT015 SCT250 FM142200 30007KT P6SM SCT150",
     "KIAH": "TAF KIAH 141457Z 1415/1518 33016G28KT P6SM SCT007 BKN018 FM141800 33018G26KT P6SM SCT025 SCT250 FM150000 33012KT P6SM FEW250 FM150500 31005KT P6SM SKC",
-    "KORD": "TAF KORD 141458Z 1415/1518 01010KT P6SM OVC090 FM141700 03011KT P6SM -SN SCT035 OVC080 TEMPO 1417/1421 5SM -SN BKN035 FM142100 02011KT P6SM -SN SCT035 OVC060 PROB30 1421/1501 5SM -SN SCT020 BKN035 FM150200 32007KT P6SM SCT035 BKN100",
+    "KORD": "TAF KORD 141529Z 1415/1518 02011KT P6SM -SN SCT035 OVC080 TEMPO 1417/1421 5SM -SN BKN035 FM142100 02011KT P6SM -SN SCT035 OVC060 PROB30 1421/1501 5SM -SN SCT020 BKN035 FM150200 32007KT P6SM SCT035 BKN100",
     "KJFK": "TAF KJFK 141424Z 1414/1518 15016G24KT P6SM BKN040 BKN100 PROB30 1416/1419 -RA FM141900 16018G26KT 6SM -RA BR SCT025 OVC035 TEMPO 1421/1423 5SM -RA BR BKN025 OVC035 FM142300 15022G36KT 4SM -RA BR BKN007 OVC015 WS020/16050KT FM150200 16025G43KT 2SM RA BR SCT004 OVC006 WS020/17060KT FM150500 18015G30KT 2SM BR VCSH OVC004 FM150900 19012KT 1SM BR OVC003 TEMPO 1509/1512 1/2SM FG VV002 FM151600 21010KT 3SM -SHRA BR SCT003 OVC012",
     "KRFD": "TAF KRFD 141458Z 1415/1512 03007KT P6SM BKN120 FM142300 32007KT P6SM BKN120",
     "KIND": "TAF KIND 141423Z 1414/1518 02016G27KT 6SM -RA SCT007 OVC014 FM141600 02016G27KT 5SM -RA BKN007 OVC012 PROB30 1416/1420 2SM RA BKN004 FM150100 35011G21KT 3SM -RASN OVC007 FM150300 34011G21KT 2SM -SN OVC005 PROB30 1503/1505 1/2SM SN OVC003 FM150500 34010G21KT P6SM VCSH BKN010 PROB30 1505/1508 4SM -SN OVC008 FM150800 33008KT P6SM BKN007",
@@ -150,192 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "ZSHA SHANGHAI 7",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 6000,
-      "top": 30000,
-      "from": 1797247800,
-      "to": 1797262200,
-      "dir": "E",
-      "spd": "10",
-      "coords": [
-        [
-          28,
-          122.995
-        ],
-        [
-          29,
-          124
-        ],
-        [
-          30.02,
-          124
-        ],
-        [
-          38,
-          124
-        ],
-        [
-          38.25,
-          123
-        ],
-        [
-          38.25,
-          120
-        ],
-        [
-          37.8,
-          118.49
-        ],
-        [
-          37.46,
-          117.49
-        ],
-        [
-          36.95,
-          116.18
-        ],
-        [
-          36.67,
-          115.35
-        ],
-        [
-          35.9,
-          115.4
-        ],
-        [
-          35.14,
-          115.42
-        ],
-        [
-          34.5,
-          115.93
-        ],
-        [
-          32.57,
-          115.77
-        ],
-        [
-          31.28,
-          115.88
-        ],
-        [
-          30.06,
-          115.95
-        ],
-        [
-          29.06,
-          114.57
-        ],
-        [
-          28,
-          114.303
-        ],
-        [
-          28,
-          122.995
-        ]
-      ],
-      "raw": "WSCI34 ZSSS 141104\nZSHA SIGMET 7 VALID 141130/141530 ZSSS-\nZSHA SHANGHAI FIR SEV ICE FCST\nN OF N28 FL060/300\nMOV E 20KMH NC="
-    },
-    {
-      "id": "SBCW CURITIBA 19",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 15000,
-      "top": 24000,
-      "from": 1797247800,
-      "to": 1797262200,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -30.359,
-          -46.856
-        ],
-        [
-          -30.177,
-          -46.699
-        ],
-        [
-          -30.067,
-          -46.95
-        ],
-        [
-          -30.25,
-          -46.917
-        ],
-        [
-          -30.35,
-          -46.917
-        ],
-        [
-          -31.067,
-          -47.75
-        ],
-        [
-          -31.233,
-          -47.717
-        ],
-        [
-          -30.359,
-          -46.856
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 141125\nSBCW SIGMET 19 VALID 141130/141530 SBCW - SBCW CURITIBA FIR SEV ICE FCST WI S3104 W04745 - S3114 W04743 - S3011 W04641 - S3004 W04657 - S3015 W04655 - S3021 W04655 - S3104 W04745 FL150/240 STNR NC="
-    },
-    {
-      "id": "SBAO ATLANTICO 10",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 14000,
-      "top": 23000,
-      "from": 1797247800,
-      "to": 1797262200,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -30.359,
-          -46.856
-        ],
-        [
-          -31.333,
-          -47.697
-        ],
-        [
-          -33.733,
-          -47.217
-        ],
-        [
-          -34,
-          -47.49
-        ],
-        [
-          -34,
-          -44.182
-        ],
-        [
-          -32.783,
-          -44.017
-        ],
-        [
-          -30.367,
-          -46.233
-        ],
-        [
-          -30.183,
-          -46.683
-        ],
-        [
-          -30.359,
-          -46.856
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 141125\nSBAO SIGMET 10 VALID 141130/141530 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S3423 W04753 - S3441 W04557 - S3452 W04418 - S3247 W04401 - S3022 W04614 - S3011 W04641 - S3114 W04743 - S3344 W04713 - S3423 W04753 FL140/230 STNR NC="
-    },
     {
       "id": "SCCZ PUNTA ARENAS B1",
       "src": "isigmet",
@@ -1115,36 +929,6 @@
         ]
       ],
       "raw": "WSKO31 RKSI 141250\nRKRR SIGMET T04 VALID 141300/141700 RKSI-\nRKRR INCHEON FIR SEV ICE FCST N3751 E12435 - N3641 E12525 -\n       N3203 E12558 - N3204 E12635 - N3228 E12649 - N3229\n       E12729 - N3439 E12910 - N3838 E12942 FL070/130 MOV ENE\n       25KT NC="
-    },
-    {
-      "id": "SBCW CURITIBA 27",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 15000,
-      "top": 24000,
-      "from": 1797253800,
-      "to": 1797262200,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -29.8,
-          -54.017
-        ],
-        [
-          -30.1,
-          -51.817
-        ],
-        [
-          -29.583,
-          -53.883
-        ],
-        [
-          -29.8,
-          -54.017
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 141305\nSBCW SIGMET 27 VALID 141310/141530 SBCW - SBCW CURITIBA FIR SEV ICE FCST WI S2948 W05401 - S3006 W05149 - S2935 W05353 - S2948 W05401 FL150/240 STNR NC="
     },
     {
       "id": "EDMM MUENCHEN I01",
@@ -2073,6 +1857,202 @@
         ]
       ],
       "raw": "WSNO31 ENMI 141435\nENOR SIGMET F02 VALID 141500/141800 ENMI-\nENOR POLARIS FIR SEV ICE (FZRA) OBS WI N5815 E00733 - N5835 E00737 -\nN5837 E00821 - N5901 E00918 - N5846 E00928 - N5819 E00827 - N5815\nE00733 SFC/2000FT STNR NC="
+    },
+    {
+      "id": "ESAA SWEDEN I01",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": null,
+      "top": null,
+      "from": 1797261600,
+      "to": 1797265200,
+      "dir": null,
+      "spd": null,
+      "coords": [
+        [
+          60.4,
+          17.583
+        ],
+        [
+          59.567,
+          17.433
+        ],
+        [
+          60.4,
+          17.583
+        ]
+      ],
+      "raw": "WSSN31 ESWI 141518\nESAA SIGMET I01 VALID 141520/141620 ESSA-\nESAA SWEDEN FIR SEV ICE OBS AT 1510Z WI N6024 E01735 - N5934 E01726 -\nN5919 0500/3000FT STNR WKN="
+    },
+    {
+      "id": "ESAA SWEDEN I02",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": null,
+      "top": null,
+      "from": 1797261900,
+      "to": 1797265200,
+      "dir": null,
+      "spd": null,
+      "coords": [
+        [
+          60.4,
+          17.583
+        ],
+        [
+          59.567,
+          17.433
+        ],
+        [
+          59.317,
+          18.317
+        ],
+        [
+          60.217,
+          18.217
+        ],
+        [
+          60.4,
+          17.583
+        ]
+      ],
+      "raw": "WSSN31 ESWI 141518\nESAA SIGMET I02 VALID 141525/141620 ESSA-\nESAA SWEDEN FIR SEV ICE OBS AT 1510Z WI N6024 E01735 - N5934 E01726 -\nN5919 E01819 - N6013 E01813 - N6024 E01735 0500/3000FT STNR WKN="
+    },
+    {
+      "id": "SBAO ATLANTICO 13",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 14000,
+      "top": 23000,
+      "from": 1797262200,
+      "to": 1797276600,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -31.238,
+          -47.615
+        ],
+        [
+          -31.336,
+          -47.699
+        ],
+        [
+          -33.733,
+          -47.217
+        ],
+        [
+          -34,
+          -47.49
+        ],
+        [
+          -34,
+          -44.182
+        ],
+        [
+          -32.783,
+          -44.017
+        ],
+        [
+          -31.35,
+          -45.317
+        ],
+        [
+          -31.238,
+          -47.615
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 141525\nSBAO SIGMET 13 VALID 141530/141930 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S3423 W04753 - S3441 W04557 - S3452 W04418 - S3247 W04401 - S3121 W04519 - S3114 W04742 - S3115 W04743 - S3344 W04713 - S3423 W04753 FL140/230 STNR NC="
+    },
+    {
+      "id": "ZSHA SHANGHAI 9",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 6000,
+      "top": 30000,
+      "from": 1797262200,
+      "to": 1797276600,
+      "dir": "E",
+      "spd": "10",
+      "coords": [
+        [
+          28,
+          122.995
+        ],
+        [
+          29,
+          124
+        ],
+        [
+          30.02,
+          124
+        ],
+        [
+          38,
+          124
+        ],
+        [
+          38.25,
+          123
+        ],
+        [
+          38.25,
+          120
+        ],
+        [
+          37.8,
+          118.49
+        ],
+        [
+          37.46,
+          117.49
+        ],
+        [
+          36.95,
+          116.18
+        ],
+        [
+          36.67,
+          115.35
+        ],
+        [
+          35.9,
+          115.4
+        ],
+        [
+          35.14,
+          115.42
+        ],
+        [
+          34.5,
+          115.93
+        ],
+        [
+          32.57,
+          115.77
+        ],
+        [
+          31.28,
+          115.88
+        ],
+        [
+          30.06,
+          115.95
+        ],
+        [
+          29.06,
+          114.57
+        ],
+        [
+          28,
+          114.303
+        ],
+        [
+          28,
+          122.995
+        ]
+      ],
+      "raw": "WSCI34 ZSSS 141509\nZSHA SIGMET 9 VALID 141530/141930 ZSSS-\nZSHA SHANGHAI FIR SEV ICE FCST\nN OF N28 FL060/300\nMOV E 20KMH NC="
     },
     {
       "id": "KKCI OSCAR 1",
