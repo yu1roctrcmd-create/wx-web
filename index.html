@@ -326,17 +326,23 @@
   </div>
   </div>
   <div class="subsec">
+  <div class="card" style="overflow:hidden">
+    <div class="card-label">PROG Chart — 地上予想図 (AWC GFA / WPC)</div>
+    <div class="maiji-sel" id="prog-sel" style="padding-top:0">
+      <button class="active" onclick="progRegion('pac',this)">太平洋</button>
+      <button onclick="progRegion('ak',this)">アンカレッジ</button>
+      <button onclick="progRegion('na',this)">北米</button>
+    </div>
+    <div style="position:relative;padding-bottom:110%;height:0;overflow:hidden">
+      <iframe id="prog-frame" src="https://aviationweather.gov/gfa/?tab=progchart&center=45,-160&zoom=3" loading="lazy" allowfullscreen
+        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;background:#fff"></iframe>
+    </div>
+    <div style="padding:6px 12px 8px"><a id="prog-link" href="https://aviationweather.gov/gfa/?tab=progchart&center=45,-160&zoom=3" target="_blank" style="font-size:11px;color:var(--accent)">AWC GFA を別タブで開く ↗</a>
+      <span style="font-size:10px;color:var(--muted);margin-left:8px">前線・気圧（WPC）と降水の予想。下のスライダーで約7日先まで、右下 Legend で凡例。オンライン時のみ</span></div>
+  </div>
   <div class="card">
     <div class="card-label">北大西洋地上天気図 (NOAA OPC)</div>
     <div class="img-wrap"><img class="wx-img" src="https://ocean.weather.gov/A_sfc_full_ocean_color.png" referrerpolicy="no-referrer" loading="lazy" onerror="imgErr(this)"><div class="err">取得できませんでした</div></div>
-  </div>
-  <div class="card">
-    <div class="card-label">北米地上天気図 Day 1 (NOAA WPC)</div>
-    <div class="img-wrap"><img class="wx-img" src="https://www.wpc.ncep.noaa.gov/noaa/noaad1.gif" loading="lazy" onerror="imgErr(this)"><div class="err">取得できませんでした</div></div>
-  </div>
-  <div class="card">
-    <div class="card-label">北米地上天気図 Day 2 (NOAA WPC)</div>
-    <div class="img-wrap"><img class="wx-img" src="https://www.wpc.ncep.noaa.gov/noaa/noaad2.gif" loading="lazy" onerror="imgErr(this)"><div class="err">取得できませんでした</div></div>
   </div>
   </div>
   <div class="subsec">
@@ -1703,6 +1709,15 @@ async function loadSfcColor() {
 function sfcColor(k, btn) {
   document.querySelectorAll('#sfc-color-sel button').forEach(b => b.classList.remove('active'));
   btn.classList.add('active'); _sfcColorKey = k; loadSfcColor();
+}
+
+// ── AWC GFA PROG Chart（地域切替）──
+const PROG_VIEW = { pac:'45,-160&zoom=3', ak:'60,-150&zoom=4', na:'40,-100&zoom=4' };
+function progRegion(k, btn) {
+  document.querySelectorAll('#prog-sel button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const u = 'https://aviationweather.gov/gfa/?tab=progchart&center=' + PROG_VIEW[k];
+  document.getElementById('prog-frame').src = u; document.getElementById('prog-link').href = u;
 }
 
 // ── Windy 高度別の風（地上/850h/500h/300h/250h）──
