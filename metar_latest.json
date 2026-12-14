@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-14T19:08Z",
+  "updated_utc": "2026-12-14T19:38Z",
   "metar": {
     "RJAA": "METAR RJAA 141700Z AUTO 03009KT 9999 -RA SCT040 OVC050 08/05 Q1020 NOSIG",
     "PANC": "METAR PANC 141653Z 05007KT 2SM -SN BR SCT025 OVC030 M07/M09 A2904 RMK AO2 SLP837 P0000 T10671089 $",
@@ -150,142 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "SBAO ATLANTICO 13",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 14000,
-      "top": 23000,
-      "from": 1797262200,
-      "to": 1797276600,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -31.238,
-          -47.615
-        ],
-        [
-          -31.336,
-          -47.699
-        ],
-        [
-          -33.733,
-          -47.217
-        ],
-        [
-          -34,
-          -47.49
-        ],
-        [
-          -34,
-          -44.182
-        ],
-        [
-          -32.783,
-          -44.017
-        ],
-        [
-          -31.35,
-          -45.317
-        ],
-        [
-          -31.238,
-          -47.615
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 141525\nSBAO SIGMET 13 VALID 141530/141930 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S3423 W04753 - S3441 W04557 - S3452 W04418 - S3247 W04401 - S3121 W04519 - S3114 W04742 - S3115 W04743 - S3344 W04713 - S3423 W04753 FL140/230 STNR NC="
-    },
-    {
-      "id": "ZSHA SHANGHAI 9",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 6000,
-      "top": 30000,
-      "from": 1797262200,
-      "to": 1797276600,
-      "dir": "E",
-      "spd": "10",
-      "coords": [
-        [
-          28,
-          122.995
-        ],
-        [
-          29,
-          124
-        ],
-        [
-          30.02,
-          124
-        ],
-        [
-          38,
-          124
-        ],
-        [
-          38.25,
-          123
-        ],
-        [
-          38.25,
-          120
-        ],
-        [
-          37.8,
-          118.49
-        ],
-        [
-          37.46,
-          117.49
-        ],
-        [
-          36.95,
-          116.18
-        ],
-        [
-          36.67,
-          115.35
-        ],
-        [
-          35.9,
-          115.4
-        ],
-        [
-          35.14,
-          115.42
-        ],
-        [
-          34.5,
-          115.93
-        ],
-        [
-          32.57,
-          115.77
-        ],
-        [
-          31.28,
-          115.88
-        ],
-        [
-          30.06,
-          115.95
-        ],
-        [
-          29.06,
-          114.57
-        ],
-        [
-          28,
-          114.303
-        ],
-        [
-          28,
-          122.995
-        ]
-      ],
-      "raw": "WSCI34 ZSSS 141509\nZSHA SIGMET 9 VALID 141530/141930 ZSSS-\nZSHA SHANGHAI FIR SEV ICE FCST\nN OF N28 FL060/300\nMOV E 20KMH NC="
-    },
     {
       "id": "NZZO AUCKLAND OCEANIC 26",
       "src": "isigmet",
@@ -1141,40 +1005,6 @@
       "raw": "WSNZ21 NZKL 141724\nNZZC SIGMET 36 VALID 141725/142125 NZKL-\nNZZC NEW ZEALAND FIR SEV ICE FCST WI S3730 E17320 - S3720 E17400 -\nS3850 E17430 - S3900 E17400 - S3730 E17320 FL110/220 MOV ENE 30KT\nNC="
     },
     {
-      "id": "NZZC NEW ZEALAND 37",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 10000,
-      "top": 26000,
-      "from": 1797269340,
-      "to": 1797283740,
-      "dir": "NE",
-      "spd": "15",
-      "coords": [
-        [
-          -42.833,
-          175
-        ],
-        [
-          -42.167,
-          174
-        ],
-        [
-          -39.333,
-          176.833
-        ],
-        [
-          -40.333,
-          178
-        ],
-        [
-          -42.833,
-          175
-        ]
-      ],
-      "raw": "WSNZ21 NZKL 141726\nNZZC SIGMET 37 VALID 141729/142129 NZKL-\nNZZC NEW ZEALAND FIR SEV ICE FCST WI S4250 E17500 - S4210 E17400 -\nS3920 E17650 - S4020 E17800 - S4250 E17500 FL100/260 MOV NE 15KT NC="
-    },
-    {
       "id": "LPPO SANTA MARIA OCEANIC I04",
       "src": "isigmet",
       "qual": "SEV",
@@ -1507,40 +1337,6 @@
       "raw": "WSCI45 ZHWH 141536\nZHWH SIGMET 9 VALID 141825/142225 ZHHH-\nZHWH WUHAN FIR SEV ICE FCST N OF N29 FL020/240 STNR NC="
     },
     {
-      "id": "NZZC NEW ZEALAND 39",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 11000,
-      "top": 27000,
-      "from": 1797272880,
-      "to": 1797287280,
-      "dir": "ENE",
-      "spd": "30",
-      "coords": [
-        [
-          -41.333,
-          172.833
-        ],
-        [
-          -41.833,
-          174.167
-        ],
-        [
-          -42.833,
-          172.833
-        ],
-        [
-          -42.333,
-          172.167
-        ],
-        [
-          -41.333,
-          172.833
-        ]
-      ],
-      "raw": "WSNZ21 NZKL 141824\nNZZC SIGMET 39 VALID 141828/142228 NZKL-\nNZZC NEW ZEALAND FIR SEV ICE FCST WI S4120 E17250 - S4150 E17410 -\nS4250 E17250 - S4220 E17210 - S4120 E17250 FL110/270 MOV ENE 30KT\nNC="
-    },
-    {
       "id": "EPWW WARSZAWA I05",
       "src": "isigmet",
       "qual": "SEV",
@@ -1783,6 +1579,142 @@
         ]
       ],
       "raw": "WSNO31 ENMI 141843\nENOR SIGMET F03 VALID 141900/142300 ENMI-\nENOR POLARIS FIR SEV ICE (FZRA) FCST WI N5814 E00732 - N5856 E00734 -\nN5902 E00841 - N5922 E00926 - N5858 E00930 - N5833 E00847 - N5815\nE00807 - N5814 E00732 SFC/3000FT MOV NNE 5KT NC="
+    },
+    {
+      "id": "NZZC NEW ZEALAND 41",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 11000,
+      "top": 27000,
+      "from": 1797276180,
+      "to": 1797290580,
+      "dir": "NE",
+      "spd": "20",
+      "coords": [
+        [
+          -39.947,
+          178.64
+        ],
+        [
+          -40.173,
+          178.436
+        ],
+        [
+          -41,
+          177.333
+        ],
+        [
+          -42.833,
+          174.333
+        ],
+        [
+          -42.333,
+          173.167
+        ],
+        [
+          -41.333,
+          174.667
+        ],
+        [
+          -38.333,
+          177.833
+        ],
+        [
+          -39.947,
+          178.64
+        ]
+      ],
+      "raw": "WSNZ21 NZKL 141914\nNZZC SIGMET 41 VALID 141923/142323 NZKL-\nNZZC NEW ZEALAND FIR SEV ICE FCST WI S4250 E17420 - S4220 E17310 -\nS4120 E17440 - S3820 E17750 - S4000 E17840 - S4100 E17720 - S4250\nE17420 FL110/270 MOV NE 20KT NC="
+    },
+    {
+      "id": "ZSHA SHANGHAI 10",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 6000,
+      "top": 30000,
+      "from": 1797276600,
+      "to": 1797291000,
+      "dir": "E",
+      "spd": "10",
+      "coords": [
+        [
+          28,
+          122.995
+        ],
+        [
+          29,
+          124
+        ],
+        [
+          30.02,
+          124
+        ],
+        [
+          38,
+          124
+        ],
+        [
+          38.25,
+          123
+        ],
+        [
+          38.25,
+          120
+        ],
+        [
+          37.8,
+          118.49
+        ],
+        [
+          37.46,
+          117.49
+        ],
+        [
+          36.95,
+          116.18
+        ],
+        [
+          36.67,
+          115.35
+        ],
+        [
+          35.9,
+          115.4
+        ],
+        [
+          35.14,
+          115.42
+        ],
+        [
+          34.5,
+          115.93
+        ],
+        [
+          32.57,
+          115.77
+        ],
+        [
+          31.28,
+          115.88
+        ],
+        [
+          30.06,
+          115.95
+        ],
+        [
+          29.06,
+          114.57
+        ],
+        [
+          28,
+          114.303
+        ],
+        [
+          28,
+          122.995
+        ]
+      ],
+      "raw": "WSCI34 ZSSS 141904\nZSHA SIGMET 10 VALID 141930/142330 ZSSS-\nZSHA SHANGHAI FIR SEV ICE FCST\nN OF N28 FL060/300\nMOV E 20KMH NC="
     }
   ],
   "vaac_active": [],
