@@ -1,78 +1,78 @@
 {
-  "updated_utc": "2026-12-15T05:38Z",
+  "updated_utc": "2026-12-15T06:08Z",
   "metar": {
-    "RJAA": "METAR RJAA 150400Z 04013KT 9999 FEW030 BKN070 09/01 Q1024 NOSIG",
-    "PANC": "SPECI PANC 150340Z 03006KT 2SM -SN BR OVC028 M10/M13 A2927 RMK AO2 P0000 T11001133 $",
-    "PAFA": "METAR PAFA 150353Z 22007KT 3SM -SN BR BKN033 BKN048 OVC075 M14/M17 A2930 RMK AO2 SLP934 P0001 T11391172 $",
-    "PAED": "METAR PAED 150355Z 04007KT 2SM -SN SCT003 BKN011 OVC023 M10/M13 A2927 RMK AO2A SLP911 P0000 T10961126 $",
-    "KSEA": "METAR KSEA 150353Z 18009KT 10SM OVC033 11/07 A2985 RMK AO2 SLP114 T01060072",
-    "ZSPD": "METAR ZSPD 150400Z 34007MPS 9999 -RA FEW020 06/03 Q1031 NOSIG",
-    "ZSSS": "METAR ZSSS 150400Z 35005MPS 9999 -RAPL SCT023 05/02 Q1031 NOSIG",
-    "RJFR": "METAR RJFR 150400Z 13005KT 100V160 9999 FEW025 14/05 Q1024",
-    "VHHH": "METAR VHHH 150400Z 06009KT 9999 FEW030 SCT040 21/13 Q1022 NOSIG",
-    "RCTP": "METAR RCTP 150400Z 04020KT 9999 FEW012 BKN025 BKN035 19/16 Q1023 NOSIG RMK A3023",
-    "ZGSZ": "METAR ZGSZ 150400Z 05004MPS 010V110 CAVOK 20/12 Q1022 NOSIG",
-    "WSSS": "METAR WSSS 150400Z 01010KT 9999 SCT016 FEW020TCU BKN300 30/26 Q1010 NOSIG",
-    "WMKK": "METAR WMKK 150400Z VRB01KT 9999 FEW018 33/25 Q1009 NOSIG",
-    "WIDD": "METAR WIDD 150400Z 35005KT 9999 FEW014 32/26 Q1010 NOSIG",
-    "VTBS": "METAR VTBS 150400Z 09006KT 040V170 9999 FEW020 33/25 Q1012 NOSIG",
-    "VTBU": "METAR VTBU 150400Z VRB07KT 9000 FEW020 33/27 Q1012 NOSIG",
-    "ROAH": "METAR ROAH 150400Z 36017KT 9999 FEW020 BKN022 23/17 Q1020",
-    "VVDN": "METAR VVDN 150400Z 16003KT 080V210 9999 FEW017 BKN055 28/23 Q1016 NOSIG",
-    "RCKH": "METAR RCKH 150400Z 24009KT 210V280 9999 FEW015 SCT035 BKN180 25/19 Q1019 NOSIG RMK A3011",
-    "KLAX": "METAR KLAX 150353Z VRB04KT 10SM CLR 19/01 A3007 RMK AO2 SLP183 T01940011 $",
-    "KONT": "METAR KONT 150353Z VRB03KT 10SM CLR 14/01 A3010 RMK AO2 SLP189 T01390011",
-    "KSFO": "METAR KSFO 150356Z 28009KT 10SM SCT011 14/12 A3020 RMK AO2 SLP227 T01440122",
-    "KOAK": "METAR KOAK 150353Z 09003KT 10SM FEW008 09/07 A3021 RMK AO2 SLP228 T00940067",
-    "KMHR": "METAR KMHR 150355Z AUTO 11004KT 10SM CLR 06/04 A3020 RMK AO2 T00600040 $",
-    "KDFW": "METAR KDFW 150353Z 25009KT 10SM SCT200 06/M03 A3005 RMK AO2 SLP176 T00561033",
-    "KIAH": "METAR KIAH 150353Z 30005KT 10SM CLR 07/02 A3008 RMK AO2 SLP185 T00720017",
-    "KORD": "METAR KORD 150351Z 35005KT 7SM -SN FEW020 BKN033 OVC047 01/M04 A2978 RMK AO2 SLP090 P0000 T00111044",
-    "KJFK": "METAR KJFK 150351Z 19020G28KT 3SM -RA BR BKN005 OVC016 15/14 A2963 RMK PK WND 21030/0303 SFC VIS 5 SLP34 P0007 T000144",
-    "KRFD": "METAR KRFD 150354Z 00000KT 10SM SCT080 BKN120 OVC150 M01/M08 A2981 RMK AO2 SLP101 T10111078 $",
-    "KIND": "METAR KIND 150354Z 34014KT 9SM -SN BKN009 OVC020 M01/M03 A2968 RMK AO2 SLP058 P0001 T10111028 $",
-    "KDTW": "METAR KDTW 150353Z 36011G23KT 10SM FEW012 BKN032 OVC046 00/M02 A2958 RMK AO2 SLP021 T00001022 $",
-    "KMSP": "METAR KMSP 150353Z 31007KT 10SM CLR M07/M15 A2988 RMK AO2 SLP131 T10721150",
-    "CYEG": "METAR CYEG 150400Z 15004KT 20SM BKN130 OVC240 M02/M06 A2946 RMK AC5CI3 SLP014",
-    "EHAM": "METAR EHAM 150355Z 24015KT 9999 -DZRA FEW009 BKN013 11/10 Q1021 NOSIG",
-    "EBBR": "METAR EBBR 150350Z 22012KT 9999 BKN019 11/08 Q1025 NOSIG",
-    "EDDF": "METAR EDDF 150350Z AUTO 20010KT 9999 OVC034 08/06 Q1026 NOSIG",
-    "EDFH": "METAR EDFH 150350Z 27010KT 240V300 9999 FEW010 BKN020 07/06 Q1027",
-    "EDDL": "METAR EDDL 150350Z AUTO 21009KT 9999 OVC017 11/08 Q1024 NOSIG",
-    "EDDK": "METAR EDDK 150350Z AUTO 25008KT 220V280 9999 OVC021 11/07 Q1025 NOSIG",
-    "EBLG": "METAR EBLG 150350Z 21011KT 9999 BKN021 10/07 Q1026 TEMPO BKN014",
-    "LSZH": "METAR LSZH 150350Z AUTO 17002KT 9999 FEW028 BKN070 06/04 Q1030 NOSIG",
-    "LIMC": "METAR LIMC 150350Z 36006KT CAVOK M01/M02 Q1026 NOSIG",
-    "LIRF": "METAR LIRF 150350Z 04004KT 0400 R16L/P2000N R16R/P2000N R25/1800D R34R/1500D FG NSC 04/04 Q1025 NOSIG",
-    "EINN": "METAR EINN 150400Z 14008KT 9999 -RA BKN060 BKN070 10/09 Q1014 NOSIG",
-    "EGLL": "METAR EGLL 150350Z AUTO 23011KT 9999 OVC016 13/10 Q1022 TEMPO BKN014",
-    "EGSS": "METAR EGSS 150350Z AUTO 21010KT 9999 OVC010 13/11 Q1021",
-    "EPWA": "METAR EPWA 150400Z 26005KT 9999 BKN034 M02/M03 Q1023 NOSIG",
-    "UHPP": "METAR UHPP 150400Z 03003MPS CAVOK M11/M21 Q1005 R34L/CLRD62 NOSIG RMK QFE750/1000",
-    "EFHK": "METAR EFHK 150350Z 34004KT 310V010 9999 -SN SCT009 BKN011 M08/M09 Q1017 BECMG BKN009",
-    "LBBG": "METAR LBBG 150400Z AUTO 23006KT 9999 NSC 03/M00 Q1020 NOSIG",
-    "LTAC": "METAR LTAC 150350Z 03001KT 9999 BKN023 01/M01 Q1017 NOSIG RMK RWY21C VRB01KT RWY03L VRB01KT RWY21R 00000KT RWY03R 00000KT RWY21L 00000KT",
-    "UBBB": "METAR UBBB 150400Z 32010KT 9999 OVC016 07/04 Q1024 NOSIG",
-    "UTAA": "METAR UTAA 150400Z 25004KT 2200 1400SW BR FEW050 FEW100 02/02 Q1022 R88/CLRD70 NOSIG",
-    "UACC": "SPECI UACC 150347Z 07001MPS 4500 BR SCT002 M28/M30 Q1046 NOSIG RMK QBB080 QFE752/1003",
-    "UAAA": "METAR UAAA 150400Z 33003MPS 300V010 5000 -SN BR OVC028 M09/M11 Q1030 NOSIG",
-    "UZTT": "METAR UZTT 150400Z 09004KT CAVOK M01/M07 Q1024 NOSIG",
-    "ZWWW": "SPECI ZWWW 150348Z 02001MPS 0300 R26L/0800 R26R/0500N -SN FZFG VV002 M11/M13 Q1032 NOSIG",
-    "ZLXY": "METAR ZLXY 150400Z 05004MPS 2300 -SN BR FEW007 SCT015 OVC033 M02/M03 Q1032 BECMG TL0550 3000",
-    "ZBAA": "METAR ZBAA 150400Z 32003MPS 280V360 CAVOK M03/M17 Q1039 NOSIG",
-    "ZBHH": "METAR ZBHH 150400Z 31002MPS 280V340 9999 SCT033 M11/M18 Q1029 NOSIG",
-    "ZSQD": "METAR ZSQD 150400Z 34007MPS 9999 BKN033 01/M08 Q1034 NOSIG",
-    "ZMCK": "METAR ZMCK 150400Z 08007MPS 9999 SCT100 M20/M23 Q1023 NOSIG RMK QFE651.0 69 MOP",
-    "UUEE": "METAR UUEE 150400Z 10006MPS 2800 -SN FEW009 M06/M08 Q1017 R06R/590335 R06C/590335 NOSIG",
-    "UUDD": "SPECI UUDD 150356Z 10004MPS 1100 1000N R13R/P2000U SN SCT012 OVC022 M08/M09 Q1016 R13R///99// NOSIG",
-    "ULLI": "METAR ULLI 150400Z 25002MPS 3200 BR OVC002 M05/M06 Q1019 R88/420542 NOSIG RMK QBB070 OBST OBSC",
-    "USSS": "METAR USSS 150400Z 12002MPS 8000 NSC M24/M27 Q1038 R26L/82//50 NOSIG RMK R26L/QFE757/1010",
-    "UNNT": "METAR UNNT 150400Z 26005MPS 9999 -SN BKN020 M15/M18 Q1041 R25/490144 R34/////// NOSIG RMK QFE770/1027",
-    "UNKL": "METAR UNKL 150400Z 27006MPS 9999 SCT041 M13/M18 Q1034 R29/450145 NOSIG",
-    "UIBB": "METAR UIBB 150400Z 24005MPS 9999 SCT020CB M14/M17 Q1027 R12/490130 NOSIG RMK QFE727/0969",
-    "UEEE": "METAR UEEE 150400Z 01004MPS 9999 -SN SCT025 M33/M37 Q1013 R23/490169 NOSIG RMK QNH760 QFE751",
-    "UHHH": "METAR UHHH 150400Z 23008G14MPS CAVOK M14/M21 Q1028 R88/090060 NOSIG RMK R23R/QFE765/1020 R23L/QFE765/1020",
-    "UHSS": "METAR UHSS 150400Z 26006MPS 9999 FEW033 M02/M09 Q1023 R01/CLRD70 NOSIG RMK MT OBSC QFE766/1021"
+    "RJAA": "METAR RJAA 150430Z 04015KT 9999 FEW030 BKN050 08/01 Q1024 NOSIG",
+    "PANC": "SPECI PANC 150422Z 03006KT 2SM -SN BR BKN031 OVC045 M10/M13 A2929 RMK AO2 P0000 T11001133 $",
+    "PAFA": "METAR PAFA 150453Z 22007KT 3SM -SN BR SCT033 BKN048 OVC070 M14/M17 A2932 RMK AO2 SLP941 P0000 T11391167 $",
+    "PAED": "METAR PAED 150455Z 00000KT 2 1/2SM -SN FEW002 BKN012 OVC020 M09/M12 A2931 RMK AO2A SLP924 P0000 T10951120 $",
+    "KSEA": "METAR KSEA 150453Z 18016G23KT 10SM -RA BKN039 OVC045 11/07 A2979 RMK AO2 RAB47 SLP096 P0000 T01110067",
+    "ZSPD": "METAR ZSPD 150430Z 33007MPS 9999 -RA SCT020 06/03 Q1030 NOSIG",
+    "ZSSS": "METAR ZSSS 150430Z 35004MPS 9999 -PLRA SCT020 05/03 Q1031 NOSIG",
+    "RJFR": "METAR RJFR 150500Z 16005KT 100V200 9999 FEW025 14/05 Q1024",
+    "VHHH": "METAR VHHH 150430Z 07010KT 9999 FEW035 21/13 Q1021 NOSIG",
+    "RCTP": "METAR RCTP 150430Z 04020KT 9999 FEW012 BKN025 BKN035 19/16 Q1023 NOSIG RMK A3022",
+    "ZGSZ": "METAR ZGSZ 150430Z 05003MPS 020V080 CAVOK 21/13 Q1021 NOSIG",
+    "WSSS": "METAR WSSS 150430Z 36008KT 320V080 9999 SCT016 FEW018TCU BKN300 31/26 Q1010 NOSIG",
+    "WMKK": "METAR WMKK 150430Z VRB07KT 9999 SCT018 33/25 Q1009 NOSIG",
+    "WIDD": "METAR WIDD 150430Z 35006KT 9999 FEW014 33/26 Q1010 NOSIG",
+    "VTBS": "METAR VTBS 150430Z 09006KT 040V150 9999 FEW020 33/24 Q1012 NOSIG",
+    "VTBU": "METAR VTBU 150430Z 16007KT 9000 FEW020 32/28 Q1012 NOSIG",
+    "ROAH": "METAR ROAH 150430Z 36017KT 9999 SCT023 23/17 Q1020",
+    "VVDN": "METAR VVDN 150430Z 23003KT 130V280 9999 FEW017 BKN048 28/23 Q1015 NOSIG",
+    "RCKH": "SPECI RCKH 150414Z 26008KT 9999 FEW015 SCT035 26/19 Q1019 NOSIG RMK 28010KT/R09 A3009",
+    "KLAX": "METAR KLAX 150453Z 04005KT 10SM CLR 17/03 A3008 RMK AO2 SLP186 T01670033 $",
+    "KONT": "METAR KONT 150453Z 01006KT 10SM CLR 14/00 A3010 RMK AO2 SLP188 T01390000",
+    "KSFO": "SPECI KSFO 150430Z 29010KT 10SM BKN011 14/13 A3020 RMK AO2 T01440128",
+    "KOAK": "METAR KOAK 150453Z 00000KT 10SM FEW001 FEW008 09/06 A3021 RMK AO2 SLP228 T00890061",
+    "KMHR": "METAR KMHR 150415Z AUTO 00000KT 10SM CLR 05/03 A3020 RMK AO2 T00460035 $",
+    "KDFW": "METAR KDFW 150453Z 29010KT 10SM FEW200 06/M03 A3007 RMK AO2 SLP181 T00561033",
+    "KIAH": "METAR KIAH 150453Z 30006KT 10SM CLR 07/02 A3010 RMK AO2 SLP192 T00670017",
+    "KORD": "METAR KORD 150451Z 29005KT 8SM -SN FEW025 SCT030 OVC045 01/M04 A2978 RMK AO2 SLP092 P0000 T00111044",
+    "KJFK": "METAR KJFK 150451Z 19017G25KT 4SM -DZ BR BKN005 OVC010 15/14 A2960 RMK PK WND 19028/0411 SFC VIS 4 VIS 2 W RAE45DZB45 SLP024 P0005 T01500144 401610082",
+    "KRFD": "METAR KRFD 150454Z 26003KT 10SM BKN080 OVC140 M02/M08 A2981 RMK AO2 SLP103 T10171078 $",
+    "KIND": "METAR KIND 150454Z 33013G20KT 9SM -SN BKN009 BKN012 M02/M03 A2973 RMK AO2 SLP073 P0000 T10171033 400391017 $",
+    "KDTW": "SPECI KDTW 150426Z 01013KT 9SM BKN012 OVC037 00/M02 A2956 RMK AO2 T00001022 $",
+    "KMSP": "METAR KMSP 150453Z 32004KT 10SM CLR M07/M16 A2988 RMK AO2 SLP130 T10721156",
+    "CYEG": "METAR CYEG 150500Z 13006KT 20SM FEW140 SCT160 OVC230 M01/M05 A2944 RMK AC2AC2CI4 SLP004",
+    "EHAM": "METAR EHAM 150425Z 24014KT 210V280 7000 -DZRA FEW005 SCT009 BKN010 11/10 Q1022 TEMPO BKN009",
+    "EBBR": "METAR EBBR 150420Z 22012KT 9999 BKN019 11/08 Q1025 NOSIG",
+    "EDDF": "METAR EDDF 150420Z AUTO 20010KT 9999 OVC034 09/06 Q1026 NOSIG",
+    "EDFH": "METAR EDFH 150420Z 26008KT 9999 FEW010 BKN016 07/06 Q1027",
+    "EDDL": "METAR EDDL 150420Z AUTO 21010KT 9999 OVC017 11/08 Q1024 NOSIG",
+    "EDDK": "METAR EDDK 150420Z AUTO 24008KT 9999 OVC021 11/07 Q1025 NOSIG",
+    "EBLG": "METAR EBLG 150420Z 22010KT 9999 BKN018 10/07 Q1026 TEMPO BKN014",
+    "LSZH": "METAR LSZH 150420Z AUTO 16003KT 9999 FEW022 BKN079 06/04 Q1030 NOSIG",
+    "LIMC": "METAR LIMC 150420Z 02004KT CAVOK M01/M03 Q1026 NOSIG",
+    "LIRF": "METAR LIRF 150420Z 03005KT 0150 R16L/P2000N R16R/P2000N R25/1400U R34R/1700U FG NSC 05/05 Q1026 NOSIG",
+    "EINN": "METAR EINN 150430Z 12007KT 9999 -RA BKN060 10/09 Q1014 NOSIG",
+    "EGLL": "METAR EGLL 150420Z AUTO 22010KT 9999 OVC016 13/10 Q1022 TEMPO BKN014",
+    "EGSS": "METAR EGSS 150420Z AUTO 22011KT 9999 OVC009 13/11 Q1021",
+    "EPWA": "METAR EPWA 150430Z 25004KT 9999 BKN031 M02/M03 Q1023 NOSIG",
+    "UHPP": "METAR UHPP 150430Z 01003MPS CAVOK M11/M21 Q1005 R34L/CLRD62 NOSIG RMK QFE750/1000",
+    "EFHK": "METAR EFHK 150420Z 35003KT 320V020 9999 -SN FEW009 BKN011 M08/M09 Q1017 BECMG BKN009",
+    "LBBG": "METAR LBBG 150430Z AUTO 24005KT 9999 NSC 03/M00 Q1020 NOSIG",
+    "LTAC": "METAR LTAC 150420Z VRB02KT 9999 BKN023 01/M01 Q1018 NOSIG RMK RWY21C 07003KT RWY03L VRB02KT RWY21R 04003KT RWY03R 00000KT RWY21L 00000KT",
+    "UBBB": "METAR UBBB 150430Z 32010KT 9999 OVC015 07/04 Q1024 NOSIG",
+    "UTAA": "METAR UTAA 150500Z 29006KT 2700 BR FEW050 BKN100 04/04 Q1023 R88/CLRD70 NOSIG",
+    "UACC": "METAR UACC 150430Z 11001MPS 3000 BR SCT002 M28/M30 Q1046 NOSIG RMK QBB070 QFE752/1003",
+    "UAAA": "METAR UAAA 150430Z 32002MPS 270V010 5000 -SN BR OVC016 M09/M11 Q1030 NOSIG",
+    "UZTT": "METAR UZTT 150430Z 09004KT CAVOK 01/M07 Q1024 NOSIG",
+    "ZWWW": "SPECI ZWWW 150411Z VRB01MPS 0600 R26L/0900 R26R/0900U -SN FZFG VV002 M11/M12 Q1032 NOSIG",
+    "ZLXY": "METAR ZLXY 150500Z 06003MPS 1200 R05L/1400U R06L/1200D R06R/1600D -SN BR FEW007 SCT015 OVC033 M02/M02 Q1031 BECMG TL0650 1500",
+    "ZBAA": "METAR ZBAA 150430Z 31002MPS 280V360 CAVOK M03/M17 Q1039 NOSIG",
+    "ZBHH": "METAR ZBHH 150500Z VRB01MPS 9999 SCT033 M09/M18 Q1029 NOSIG",
+    "ZSQD": "METAR ZSQD 150500Z 34008MPS 9999 BKN033 01/M08 Q1034 NOSIG",
+    "ZMCK": "METAR ZMCK 150430Z 08007MPS 9999 SCT100 M19/M23 Q1022 NOSIG RMK QFE650.8 69 MOP",
+    "UUEE": "SPECI UUEE 150409Z 10006MPS 2600 1400NE SN FEW025 M06/M08 Q1016 R06R/590335 R06C/590335 NOSIG",
+    "UUDD": "SPECI UUDD 150411Z 10005MPS 1000 0900E R13R/P2000U +SN SCT012 OVC022 M08/M09 Q1016 R13R///99// NOSIG",
+    "ULLI": "SPECI ULLI 150426Z 28002MPS 3100 BR OVC002 M05/M06 Q1019 R88/420542 NOSIG RMK QBB070 OBST OBSC",
+    "USSS": "METAR USSS 150430Z 12002MPS 9000 NSC M23/M26 Q1038 R26L/82//50 NOSIG RMK R26L/QFE757/1010",
+    "UNNT": "METAR UNNT 150430Z 24004MPS 9999 OVC017 M15/M18 Q1041 R25/490144 R34/////// NOSIG RMK QFE770/1027",
+    "UNKL": "METAR UNKL 150430Z 27006MPS 9999 SCT017 M14/M18 Q1034 R29/450145 NOSIG",
+    "UIBB": "SPECI UIBB 150426Z 24005MPS 210V280 7000 -SHSN BKN011CB M14/M16 Q1027 R30/490130 NOSIG RMK MT OBSC QFE726/0969",
+    "UEEE": "METAR UEEE 150430Z 02003MPS 5000 -SN SCT025 M33/M37 Q1012 R23/490169 NOSIG RMK QNH759 QFE751",
+    "UHHH": "METAR UHHH 150430Z 23010MPS CAVOK M14/M20 Q1028 R88/090060 NOSIG RMK R23R/QFE765/1020 R23L/QFE764/1019",
+    "UHSS": "METAR UHSS 150430Z 28007MPS 9999 FEW038 M01/M10 Q1022 R01/CLRD70 NOSIG RMK QFE766/1021"
   },
   "taf": {
     "RJAA": "TAF RJAA 150505Z 1506/1612 36010KT 9999 FEW020 TEMPO 1521/1603 FEW005 BKN008",
@@ -150,64 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "ZPKM KUNMING 1",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 4000,
-      "top": 14000,
-      "from": 1797300000,
-      "to": 1797314400,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          31.937,
-          109.333
-        ],
-        [
-          32.15,
-          107.87
-        ],
-        [
-          32.48,
-          105.84
-        ],
-        [
-          33.494,
-          104.02
-        ],
-        [
-          33.5,
-          104
-        ],
-        [
-          30.1,
-          102.717
-        ],
-        [
-          27.167,
-          104.017
-        ],
-        [
-          26.167,
-          106.117
-        ],
-        [
-          26.75,
-          109.2
-        ],
-        [
-          31.883,
-          109.517
-        ],
-        [
-          31.937,
-          109.333
-        ]
-      ],
-      "raw": "WSCI36 ZUUU 150107\nZPKM SIGMET 1 VALID 150200/150600 ZUUU- ZPKM KUNMING FIR SEV ICE\n FCST\n WI N3330 E10400-N3153 E10931-N2645 E10912-N2610 E10607-N2710\n E10401-N3006 E10243-N3330 E10400 FL040/140 STNR NC="
-    },
     {
       "id": "ZHWH WUHAN 1",
       "src": "isigmet",
@@ -293,126 +235,6 @@
         ]
       ],
       "raw": "WSCI45 ZHWH 150204\nZHWH SIGMET 1 VALID 150225/150625 ZHHH-\nZHWH WUHAN FIR SEV ICE FCST N OF N29 FL020/240 STNR NC="
-    },
-    {
-      "id": "LKAA PRAHA I01",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 3000,
-      "top": 16000,
-      "from": 1797302400,
-      "to": 1797313200,
-      "dir": "SSE",
-      "spd": "0",
-      "coords": [
-        [
-          48.673,
-          17
-        ],
-        [
-          48.82,
-          17.1
-        ],
-        [
-          48.83,
-          17.41
-        ],
-        [
-          48.81,
-          17.54
-        ],
-        [
-          48.846,
-          17.685
-        ],
-        [
-          49.5,
-          17.333
-        ],
-        [
-          50.381,
-          17.18
-        ],
-        [
-          50.404,
-          17
-        ],
-        [
-          50.225,
-          17
-        ],
-        [
-          50.21,
-          17.01
-        ],
-        [
-          50.207,
-          17
-        ],
-        [
-          48.673,
-          17
-        ]
-      ],
-      "raw": "WSCZ31 LKPW 150233\nLKAA SIGMET I01 VALID 150240/150540 LKPW-\nLKAA PRAHA  FIR SEV ICE FCST SW OF LINE N5125 E01700 - N4930 E01720 -\nN4825 E01755 3000FT/FL160 MOV SSE WKN="
-    },
-    {
-      "id": "ESAA SWEDEN F01",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 1000,
-      "from": 1797303600,
-      "to": 1797314400,
-      "dir": "E",
-      "spd": "10",
-      "coords": [
-        [
-          59.267,
-          11.832
-        ],
-        [
-          59.25,
-          11.84
-        ],
-        [
-          58.92,
-          11.64
-        ],
-        [
-          58.88,
-          11.49
-        ],
-        [
-          58.887,
-          11.487
-        ],
-        [
-          58.883,
-          11.483
-        ],
-        [
-          57.517,
-          12.35
-        ],
-        [
-          57.533,
-          13.133
-        ],
-        [
-          59.65,
-          13.767
-        ],
-        [
-          59.6,
-          12.133
-        ],
-        [
-          59.267,
-          11.832
-        ]
-      ],
-      "raw": "WSSN31 ESWI 150251\nESAA SIGMET F01 VALID 150300/150600 ESSA-\nESAA SWEDEN FIR SEV ICE FZRA FCST WI N5936 E01208 - N5939 E01346 -\nN5732 E01308 - N5731 E01221 - N5853 E01129 - N5936 E01208 SFC/1000FT \nMOV E 10KT WKN="
     },
     {
       "id": "ZSHA SHANGHAI 2",
@@ -887,412 +709,6 @@
         ]
       ],
       "raw": "WSAG31 SARE 150351\nSARR SIGMET B1 VALID 150351/150751 SARE-\nSARR RESISTENCIA FIR SEV ICE FCST AT 0351Z\nWI S2421 W06156 - S2651 W05829 - S2756 W05855 - S2742 W06130 - S2647\nW06148 - S2421 W06156 TOP FL180 MOV E 03KT INTSF="
-    },
-    {
-      "id": "EDMM MUENCHEN I03",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 4000,
-      "top": 19000,
-      "from": 1797307200,
-      "to": 1797314400,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          49.438,
-          12.632
-        ],
-        [
-          49.34,
-          12.76
-        ],
-        [
-          49.33,
-          12.92
-        ],
-        [
-          49.12,
-          13.18
-        ],
-        [
-          49.09,
-          13.3
-        ],
-        [
-          48.99,
-          13.38
-        ],
-        [
-          48.97,
-          13.52
-        ],
-        [
-          48.87,
-          13.72
-        ],
-        [
-          48.77,
-          13.82
-        ],
-        [
-          48.63,
-          13.81
-        ],
-        [
-          48.52,
-          13.72
-        ],
-        [
-          48.56,
-          13.64
-        ],
-        [
-          48.57,
-          13.45
-        ],
-        [
-          48.38,
-          13.41
-        ],
-        [
-          48.31,
-          13.27
-        ],
-        [
-          48.27,
-          13.05
-        ],
-        [
-          48.2,
-          12.86
-        ],
-        [
-          48.11,
-          12.73
-        ],
-        [
-          47.85,
-          12.99
-        ],
-        [
-          47.72,
-          12.89
-        ],
-        [
-          47.71,
-          13.03
-        ],
-        [
-          47.65,
-          13.07
-        ],
-        [
-          47.557,
-          13.053
-        ],
-        [
-          47.537,
-          12.827
-        ],
-        [
-          47.57,
-          12.78
-        ],
-        [
-          47.67,
-          12.76
-        ],
-        [
-          47.63,
-          12.52
-        ],
-        [
-          47.69,
-          12.42
-        ],
-        [
-          47.68,
-          12.2
-        ],
-        [
-          47.61,
-          12.17
-        ],
-        [
-          47.61,
-          11.94
-        ],
-        [
-          47.58,
-          11.82
-        ],
-        [
-          47.59,
-          11.62
-        ],
-        [
-          47.53,
-          11.57
-        ],
-        [
-          47.51,
-          11.41
-        ],
-        [
-          47.401,
-          11.261
-        ],
-        [
-          47.398,
-          11.232
-        ],
-        [
-          47.39,
-          11.08
-        ],
-        [
-          47.49,
-          10.85
-        ],
-        [
-          47.5,
-          10.816
-        ],
-        [
-          47.717,
-          10.733
-        ],
-        [
-          49.35,
-          12.033
-        ],
-        [
-          49.438,
-          12.632
-        ]
-      ],
-      "raw": "WSDL33 EDZF 150338\nEDMM SIGMET I03 VALID 150400/150600 EDZF-\nEDMM MUENCHEN FIR SEV ICE FCST AT 0400Z WI N4930 E01303 - N4926\nE01308 - N4841 E01355 - N4831 E01349 - N4808 E01251 - N4734 E01310 -\nN4722 E01052 - N4743 E01044 - N4921 E01202 - N4930 E01303\n4000FT/FL190 STNR WKN="
-    },
-    {
-      "id": "EDWW BREMEN I02",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 6000,
-      "top": 16000,
-      "from": 1797307200,
-      "to": 1797314400,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          51.808,
-          12.321
-        ],
-        [
-          51.62,
-          12.64
-        ],
-        [
-          51.51,
-          13.1
-        ],
-        [
-          51.51,
-          13.75
-        ],
-        [
-          51.7,
-          14.71
-        ],
-        [
-          51.83,
-          14.58
-        ],
-        [
-          51.93,
-          14.7
-        ],
-        [
-          52.07,
-          14.756
-        ],
-        [
-          52.083,
-          14.754
-        ],
-        [
-          52.12,
-          14.68
-        ],
-        [
-          52.25,
-          14.7
-        ],
-        [
-          52.29,
-          14.58
-        ],
-        [
-          52.42,
-          14.54
-        ],
-        [
-          52.5,
-          14.63
-        ],
-        [
-          52.58,
-          14.64
-        ],
-        [
-          52.73,
-          14.4
-        ],
-        [
-          52.85,
-          14.12
-        ],
-        [
-          52.96,
-          14.14
-        ],
-        [
-          53.05,
-          14.34
-        ],
-        [
-          53.27,
-          14.41
-        ],
-        [
-          53.44,
-          14.36
-        ],
-        [
-          53.51,
-          14.3
-        ],
-        [
-          53.79,
-          14.26
-        ],
-        [
-          53.88,
-          14.2
-        ],
-        [
-          54.13,
-          14.2
-        ],
-        [
-          54.13,
-          14.25
-        ],
-        [
-          54.317,
-          14.276
-        ],
-        [
-          54.3,
-          12.15
-        ],
-        [
-          51.808,
-          12.321
-        ]
-      ],
-      "raw": "WSDL32 EDZF 150353\nEDWW SIGMET I02 VALID 150400/150600 EDZF-\nEDWW BREMEN FIR SEV ICE FCST AT 0400Z WI N5135 E01449 - N5127 E01300\n- N5138 E01220 - N5418 E01209 - N5419 E01417 - N5247 E01440 - N5135\nE01449 FL060/160 STNR WKN="
-    },
-    {
-      "id": "EDMM MUENCHEN I04",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 6000,
-      "top": 16000,
-      "from": 1797307200,
-      "to": 1797314400,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          50.589,
-          13.253
-        ],
-        [
-          50.69,
-          13.52
-        ],
-        [
-          50.74,
-          13.88
-        ],
-        [
-          50.88,
-          14.23
-        ],
-        [
-          51.04,
-          14.29
-        ],
-        [
-          50.98,
-          14.57
-        ],
-        [
-          50.867,
-          14.605
-        ],
-        [
-          50.9,
-          14.767
-        ],
-        [
-          51.269,
-          15.012
-        ],
-        [
-          51.33,
-          14.96
-        ],
-        [
-          51.46,
-          14.96
-        ],
-        [
-          51.53,
-          14.74
-        ],
-        [
-          51.7,
-          14.71
-        ],
-        [
-          51.51,
-          13.75
-        ],
-        [
-          51.51,
-          13.1
-        ],
-        [
-          51.62,
-          12.64
-        ],
-        [
-          51.807,
-          12.323
-        ],
-        [
-          50.417,
-          12.417
-        ],
-        [
-          50.589,
-          13.253
-        ]
-      ],
-      "raw": "WSDL33 EDZF 150353\nEDMM SIGMET I04 VALID 150400/150600 EDZF-\nEDMM MUENCHEN FIR SEV ICE FCST AT 0400Z WI N5154 E01219 - N5146\nE01455 - N5118 E01502 - N5054 E01446 - N5025 E01225 - N5154 E01219\nFL060/160 STNR WKN="
     },
     {
       "id": "LOVV WIEN I02",
@@ -2349,6 +1765,414 @@
         ]
       ],
       "raw": "WSPL31 EPWA 150520\nEPWW SIGMET F03 VALID 150520/150815 EPWA-\nEPWW WARSZAWA FIR SEV ICE (FZRA) OBS WI N5446 E01706 - N4952 E01838 -\nN5059 E01502 - N5409 E01413 - N5446 E01706 SFC/FL030 MOV ESE NC="
+    },
+    {
+      "id": "LKAA PRAHA I02",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 3000,
+      "top": 16000,
+      "from": 1797313200,
+      "to": 1797320400,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          50.691,
+          13.527
+        ],
+        [
+          50.74,
+          13.88
+        ],
+        [
+          50.88,
+          14.23
+        ],
+        [
+          51.04,
+          14.29
+        ],
+        [
+          50.98,
+          14.57
+        ],
+        [
+          50.85,
+          14.61
+        ],
+        [
+          50.86,
+          14.81
+        ],
+        [
+          50.86,
+          14.98
+        ],
+        [
+          51.02,
+          15
+        ],
+        [
+          50.98,
+          15.23
+        ],
+        [
+          50.85,
+          15.29
+        ],
+        [
+          50.73,
+          15.68
+        ],
+        [
+          50.74,
+          15.79
+        ],
+        [
+          50.67,
+          15.85
+        ],
+        [
+          50.69,
+          15.96
+        ],
+        [
+          50.65,
+          16.1
+        ],
+        [
+          50.65,
+          16.32
+        ],
+        [
+          50.57,
+          16.43
+        ],
+        [
+          50.49,
+          16.35
+        ],
+        [
+          50.43,
+          16.19
+        ],
+        [
+          50.27,
+          16.47
+        ],
+        [
+          50.09,
+          16.66
+        ],
+        [
+          50.21,
+          17.01
+        ],
+        [
+          50.42,
+          16.87
+        ],
+        [
+          50.38,
+          17.19
+        ],
+        [
+          50.28,
+          17.36
+        ],
+        [
+          50.275,
+          17.499
+        ],
+        [
+          48.901,
+          17.822
+        ],
+        [
+          48.86,
+          17.74
+        ],
+        [
+          48.81,
+          17.54
+        ],
+        [
+          48.83,
+          17.41
+        ],
+        [
+          48.82,
+          17.1
+        ],
+        [
+          48.6,
+          16.95
+        ],
+        [
+          48.72,
+          16.87
+        ],
+        [
+          48.73,
+          16.68
+        ],
+        [
+          48.78,
+          16.64
+        ],
+        [
+          48.8,
+          16.45
+        ],
+        [
+          48.73,
+          16.36
+        ],
+        [
+          48.74,
+          16.09
+        ],
+        [
+          48.87,
+          15.78
+        ],
+        [
+          48.86,
+          15.68
+        ],
+        [
+          48.99,
+          15.27
+        ],
+        [
+          49.01,
+          14.98
+        ],
+        [
+          48.76,
+          14.94
+        ],
+        [
+          48.78,
+          14.8
+        ],
+        [
+          48.67,
+          14.7
+        ],
+        [
+          48.58,
+          14.68
+        ],
+        [
+          48.64,
+          14.46
+        ],
+        [
+          48.56,
+          14.32
+        ],
+        [
+          48.6,
+          14.04
+        ],
+        [
+          48.71,
+          13.98
+        ],
+        [
+          48.77,
+          13.82
+        ],
+        [
+          48.87,
+          13.72
+        ],
+        [
+          48.97,
+          13.52
+        ],
+        [
+          48.99,
+          13.38
+        ],
+        [
+          48.994,
+          13.377
+        ],
+        [
+          50.691,
+          13.527
+        ]
+      ],
+      "raw": "WSCZ31 LKPW 150507\nLKAA SIGMET I02 VALID 150540/150740 LKPW-\nLKAA PRAHA  FIR SEV ICE FCST WI N5120 E01335 - N5120 E01715 - N4830\nE01755 - N4830 E01320 - N5120 E01335 3000FT/FL160 STNR WKN="
+    },
+    {
+      "id": "ESAA SWEDEN F02",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 1000,
+      "from": 1797314400,
+      "to": 1797325200,
+      "dir": "E",
+      "spd": "20",
+      "coords": [
+        [
+          59.667,
+          14.883
+        ],
+        [
+          57.233,
+          13.85
+        ],
+        [
+          57.2,
+          12.833
+        ],
+        [
+          58.4,
+          12.133
+        ],
+        [
+          59.65,
+          13.217
+        ],
+        [
+          59.667,
+          14.883
+        ]
+      ],
+      "raw": "WSSN31 ESWI 150537\nESAA SIGMET F02 VALID 150600/150900 ESSA-\nESAA SWEDEN FIR SEV ICE FZRA FCST WI N5940 E01453 - N5714 E01351 -\nN5712 E01250 - N5824 E01208 - N5939 E01313 - N5940 E01453 SFC/1000FT \nMOV E 20KT NC="
+    },
+    {
+      "id": "ZPKM KUNMING 3",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 4000,
+      "top": 14000,
+      "from": 1797314400,
+      "to": 1797328800,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          31.937,
+          109.333
+        ],
+        [
+          32.15,
+          107.87
+        ],
+        [
+          32.48,
+          105.84
+        ],
+        [
+          33.494,
+          104.02
+        ],
+        [
+          33.5,
+          104
+        ],
+        [
+          30.1,
+          102.717
+        ],
+        [
+          27.167,
+          104.017
+        ],
+        [
+          26.167,
+          106.117
+        ],
+        [
+          26.75,
+          109.2
+        ],
+        [
+          31.883,
+          109.517
+        ],
+        [
+          31.937,
+          109.333
+        ]
+      ],
+      "raw": "WSCI36 ZUUU 150530\nZPKM SIGMET 3 VALID 150600/151000 ZUUU- ZPKM KUNMING FIR SEV ICE\n FCST\n WI N3330 E10400-N3153 E10931-N2645 E10912-N2610 E10607-N2710\n E10401-N3006 E10243-N3330 E10400 FL040/140 STNR NC="
+    },
+    {
+      "id": "EDMM MUENCHEN I05",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": null,
+      "top": null,
+      "from": 1797314700,
+      "to": 1797321600,
+      "dir": null,
+      "spd": null,
+      "coords": [
+        [
+          50.739,
+          13.876
+        ],
+        [
+          50.74,
+          13.88
+        ],
+        [
+          50.88,
+          14.23
+        ],
+        [
+          51.04,
+          14.29
+        ],
+        [
+          50.98,
+          14.57
+        ],
+        [
+          50.85,
+          14.61
+        ],
+        [
+          50.86,
+          14.81
+        ],
+        [
+          51.06,
+          14.96
+        ],
+        [
+          51.26,
+          15.02
+        ],
+        [
+          51.33,
+          14.96
+        ],
+        [
+          51.46,
+          14.96
+        ],
+        [
+          51.474,
+          14.917
+        ],
+        [
+          50.917,
+          13.817
+        ],
+        [
+          50.739,
+          13.876
+        ]
+      ],
+      "raw": "WSDL33 EDZF 150605\nEDMM SIGMET I05 VALID 150605/150800 EDZF-\nEDMM MUENCHEN FIR SEV ICE FCST AT 0605Z WI N5125 E01503 - N5051\nE01501 - N5029 E01329 - N5026 E01319 - N5113 E01307 - N5144 E01454 -\nN5125 E01503 FL060/180 WKN FCST AT 0800Z WI N5135 E01508 - N5052\nE01522 - N5031 E01357 - N5055 E01349 - N5135 E01508="
     },
     {
       "id": "KKCI QUEBEC 2",
