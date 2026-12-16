@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15T23:38Z",
+  "updated_utc": "2026-12-16T00:08Z",
   "metar": {
     "RJAA": "METAR RJAA 152200Z 34011KT 9999 -RA BKN023 BKN035 06/02 Q1026 TEMPO FEW003 BKN008",
     "PANC": "METAR PANC 152153Z 36006KT 4SM -SN BR SCT020 BKN040 BKN120 M12/M13 A2973 RMK AO2 SNB34 SLP073 P0000 T11171133 $",
@@ -77,11 +77,11 @@
   "taf": {
     "RJAA": "TAF RJAA 152305Z 1600/1706 03012KT 9999 FEW015 SCT020 BKN030 TEMPO 1621/1700 4000 -RA BR FEW002 BKN005 TEMPO 1700/1706 3000 SHRA BR FEW001 BKN003",
     "PANC": "TAF PANC 152323Z 1600/1706 36006KT P6SM SCT040 BKN060 TEMPO 1600/1604 4SM -SN BR SCT020 BKN030 FM160400 36007KT 4SM -SN BR OVC025 FM160900 36010KT P6SM SCT025 BKN040 FM161200 01010KT P6SM SCT040 BKN060 FM162200 01006KT 4SM -SN BR BKN030",
-    "PAFA": "TAF PAFA 152128Z 1521/1624 19005KT 6SM BR VCSH OVC040 TEMPO 1521/1523 2SM -SHSN SCT010 FM160300 00000KT P6SM BKN050",
+    "PAFA": "TAF PAFA 152338Z 1600/1706 19005KT 4SM -SHSN BR SCT015 BKN040 FM160300 00000KT P6SM SCT050 FM161500 00000KT P6SM BKN050",
     "PAED": "TAF PAED 152200Z 1522/1704 34009KT 9999 SCT015 BKN030 OVC100 620303 530509 QNH2965INS BECMG 1603/1604 02012KT 4800 -SN SCT010 OVC020 640209 520104 530509 QNH2955INS BECMG 1610/1611 35009KT 8000 BR VCSH SCT010 BKN060 620609 520206 QNH2926INS BECMG 1617/1618 01006KT 4800 BR SCT005 BKN010 640109 520104 530509 QNH2913INS BECMG 1702/1703 02012KT 8000 -SN SCT010 OVC020 640209 520104 530509 QNH2907INS TXM10/1621Z TNM14/1605Z",
     "KSEA": "TAF KSEA 152320Z 1600/1706 19004KT P6SM FEW030 SCT220 FM160500 13005KT P6SM BKN060 BKN180 FM161100 10005KT P6SM BKN150 FM161600 16004KT P6SM OVC070 FM162000 20010G20KT 5SM -RA OVC020 FM170200 20010G18KT 6SM BR VCSH OVC020",
     "ZSPD": "TAF ZSPD 152110Z 1600/1706 33004MPS 6000 -RA BKN020 TX06/1606Z TX06/1706Z TN04/1622Z",
-    "ZSSS": "TAF ZSSS 152110Z 1600/1706 33004MPS 6000 -RA BKN020 TX06/1606Z TX06/1706Z TN02/1622Z",
+    "ZSSS": "TAF AMD ZSSS 152345Z 1600/1706 33004MPS 6000 -RA BKN013 TX06/1606Z TX06/1706Z TN02/1622Z TEMPO 1600/1602 RAPL BKN007",
     "RJFR": "TAF RJFR 152305Z 1600/1706 10014KT 9999 FEW015 BKN040 TEMPO 1610/1615 BKN008 BKN010 BECMG 1615/1618 23010KT BECMG 1621/1700 27018KT TEMPO 1621/1706 27020G30KT",
     "VHHH": "TAF VHHH 152300Z 1600/1706 06010KT 9000 FEW015 SCT025 TX20/1606Z TX20/1706Z TN16/1623Z BECMG 1608/1610 36010KT TEMPO 1609/1612 4000 SHRA FEW010CB SCT020",
     "RCTP": "TAF RCTP 152300Z 1600/1706 06015KT 9999 FEW010 BKN032 TEMPO 1604/1610 03018G28KT TEMPO 1610/1616 FEW010 BKN020 TEMPO 1618/1624 07008KT FEW010 BKN018 TEMPO 1700/1706 04022G32KT 5000 RA SCT008 BKN013",
@@ -101,12 +101,12 @@
     "KDFW": "TAF KDFW 152324Z 1600/1706 20011KT P6SM SKC FM161700 23020G30KT P6SM SKC FM162100 28016G26KT P6SM SKC",
     "KIAH": "TAF KIAH 152320Z 1600/1706 VRB04KT P6SM SKC FM161500 17008KT P6SM SKC FM161800 19012G20KT P6SM SKC FM162300 19007KT P6SM SKC",
     "KORD": "TAF KORD 152326Z 1600/1706 26006KT P6SM FEW050 FM161500 21008KT P6SM BKN200 FM162200 17008KT P6SM OVC150",
-    "KJFK": "TAF KJFK 152336Z 1600/1706 18011KT 1/2SM -SHRA BR BKN001 OVC003 FM160030 18010KT 1SM -SHRA BR FEW001 OVC003 FM160300 32012KT 3SM SHRA BR OVC007 FM160700 34008KT 6SM -SHRA FEW007 BKN025 OVC100 FM161000 30010KT P6SM VCSH OVC015 FM161400 29015G26KT P6SM BKN025 FM161600 29018G29KT P6SM BKN040 FM162000 29021G35KT P6SM SCT040 FM170100 28016G28KT P6SM FEW040",
+    "KJFK": "TAF KJFK 160006Z 1600/1706 17006KT 5SM -SHRA BR FEW002 SCT007 OVC015 FM160300 32012KT 4SM SHRA BR OVC007 FM160700 34008KT 6SM -SHRA FEW007 BKN025 OVC100 FM161000 30010KT P6SM VCSH OVC015 FM161400 29015G26KT P6SM BKN025 FM161600 29018G29KT P6SM BKN040 FM162000 29021G35KT P6SM SCT040 FM170100 28016G28KT P6SM FEW040",
     "KRFD": "TAF KRFD 152326Z 1600/1624 23004KT P6SM FEW050 FM161500 17007KT P6SM BKN200",
     "KIND": "TAF KIND 152320Z 1600/1706 28006KT P6SM SCT030 OVC060 PROB30 1600/1604 5SM -SN OVC030 FM160500 28005KT P6SM FEW025 SCT080 FM161100 25005KT P6SM FEW250 FM161500 19006KT P6SM SKC",
     "KDTW": "TAF KDTW 152320Z 1600/1706 29005KT P6SM BKN100 TEMPO 1600/1601 2SM -SN BKN015 OVC025 FM160900 27005KT P6SM SCT100 FM161600 29009KT P6SM SCT030",
     "KMSP": "TAF KMSP 152320Z 1600/1706 18004KT P6SM SKC FM161000 16006KT P6SM BKN150 FM161500 18008KT P6SM OVC070 FM162100 20008KT 2SM -SN OVC009",
-    "CYEG": "TAF CYEG 152040Z 1521/1618 31018G30KT P6SM FEW120 BKN200 FM160100 30012KT P6SM SKC BECMG 1604/1606 26006KT FM161600 20006KT P6SM SCT250 RMK NXT FCST BY 160000Z",
+    "CYEG": "TAF CYEG 152340Z 1600/1624 31012G22KT P6SM FEW070 SCT250 BECMG 1600/1602 30010KT FM160500 26006KT P6SM FEW250 FM161600 20006KT P6SM SCT250 BECMG 1618/1620 15008KT RMK NXT FCST BY 160300Z",
     "EHAM": "TAF EHAM 152301Z 1600/1706 20013KT 9999 BKN018 PROB40 TEMPO 1600/1610 6000 -DZ SCT008 BKN012 BECMG 1611/1614 SCT018 BKN025 BECMG 1623/1702 7000 -RA SCT008 BKN012 TEMPO 1701/1706 3500 RADZ BKN006 BECMG 1702/1705 22004KT",
     "EBBR": "TAF EBBR 152300Z 1600/1706 21010KT 9999 BKN025 PROB40 TEMPO 1600/1610 BKN014 PROB30 TEMPO 1603/1608 BKN008 PROB30 TEMPO 1703/1706 4500 RA SCT008 BKN014",
     "EDDF": "TAF EDDF 152300Z 1600/1706 20006KT 9999 BKN025 PROB30 TEMPO 1603/1607 4000 BR BKN006 TEMPO 1611/1618 SCT030 PROB30 TEMPO 1700/1706 2000 BCFG BKN004",
@@ -122,7 +122,7 @@
     "EGSS": "TAF EGSS 152302Z 1600/1706 21012KT 9999 SCT018 TEMPO 1600/1620 BKN012 PROB30 TEMPO 1600/1609 6000 -SHRA BKN009 PROB30 TEMPO 1602/1608 21016G26KT BECMG 1608/1611 20018G28KT TEMPO 1615/1621 7000 RA BECMG 1616/1619 31010KT PROB40 TEMPO 1616/1620 3000 +RA BKN006 PROB30 TEMPO 1620/1624 BKN008 BECMG 1700/1703 24006KT TEMPO 1703/1706 7000 PROB30 TEMPO 1704/1706 3000 BR BKN003",
     "EPWA": "TAF EPWA 152330Z 1600/1624 25008KT 2000 -DZ BR OVC002 PROB40 1600/1610 0800 DZ FG OVC001 BECMG 1610/1613 6000 BECMG 1613/1616 BKN005 PROB40 1618/1624 3000 BR",
     "UHPP": "TAF UHPP 152317Z 1600/1706 36003G10MPS 9999 SCT040",
-    "EFHK": "TAF AMD EFHK 152234Z 1522/1621 21007KT 8000 -DZ BKN004 TEMPO 1522/1524 4000 TEMPO 1601/1607 4000 BR BKN005 BECMG 1607/1609 BKN006 TEMPO 1609/1614 BKN004 TEMPO 1614/1618 2500 -RADZ BECMG 1618/1620 0800 DZ BCFG OVC003",
+    "EFHK": "TAF AMD EFHK 152358Z 1600/1624 30005KT 3000 BR OVC002 TEMPO 1600/1605 0700 FG BKN005 BECMG 1609/1611 20010KT 8000 NSW BKN007 TEMPO 1611/1613 BKN004 BECMG 1613/1615 5000 -RADZ BKN003 TEMPO 1615/1619 8000 -RA BECMG 1619/1621 0800 DZ BCFG",
     "LBBG": "TAF LBBG 152300Z 1600/1624 VRB04KT 9999 SCT045 TEMPO 1601/1606 2000 BR BKN007 BECMG 1608/1610 26010KT",
     "LTAC": "TAF LTAC 152240Z 1600/1624 VRB02KT 9999 SCT040 SCT080 PROB30 TEMPO 1603/1606 4000 BR BKN008 BECMG 1606/1608 BKN020 BECMG 1612/1615 SCT025",
     "UBBB": "TAF UBBB 152306Z 1600/1624 14005KT 9999 BKN015 OVC025 TX10/1610Z TN05/1602Z TEMPO 1600/1612 17012KT -RA BKN008 OVC015 TEMPO 1612/1618 -SHRA SCT020CB OVC020 BECMG 1618/1620 34016KT FEW030CB BKN030 TEMPO 1618/1624 5000 -SHRA BKN020CB OVC020",
@@ -191,232 +191,6 @@
         ]
       ],
       "raw": "WSCH31 SCCI 152030\nSCCZ SIGMET B5 VALID 152030/160030 SCCI-\nSCCZ PUNTA ARENAS FIR SEV ICE FCST WI S4623 W07849 - S4609 W07403 - \nS4959 W07334 - S5242 W07334 - S5149 W07652 - S4851 W07632 FL085/200 \nMOV E 10KT NC="
-    },
-    {
-      "id": "UMMV MINSK 3",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 10000,
-      "from": 1797368400,
-      "to": 1797379200,
-      "dir": "SE",
-      "spd": "21",
-      "coords": [
-        [
-          51.594,
-          29
-        ],
-        [
-          51.64,
-          29.12
-        ],
-        [
-          51.37,
-          29.32
-        ],
-        [
-          51.52,
-          29.76
-        ],
-        [
-          51.45,
-          29.79
-        ],
-        [
-          51.51,
-          30.21
-        ],
-        [
-          51.25,
-          30.51
-        ],
-        [
-          51.36,
-          30.65
-        ],
-        [
-          51.67,
-          30.53
-        ],
-        [
-          52.08,
-          30.95
-        ],
-        [
-          52.11,
-          31.12
-        ],
-        [
-          52.05,
-          31.26
-        ],
-        [
-          52.11,
-          31.36
-        ],
-        [
-          52.1,
-          31.76
-        ],
-        [
-          52.3,
-          31.62
-        ],
-        [
-          52.67,
-          31.51
-        ],
-        [
-          52.81,
-          31.59
-        ],
-        [
-          53.02,
-          31.26
-        ],
-        [
-          53.2,
-          31.42
-        ],
-        [
-          53.2,
-          31.67
-        ],
-        [
-          53.1,
-          31.91
-        ],
-        [
-          53.1,
-          32.2
-        ],
-        [
-          53.14,
-          32.3
-        ],
-        [
-          53.33,
-          32.62
-        ],
-        [
-          53.33,
-          32.72
-        ],
-        [
-          53.44,
-          32.72
-        ],
-        [
-          53.56,
-          32.43
-        ],
-        [
-          53.72,
-          32.42
-        ],
-        [
-          53.8,
-          32.03
-        ],
-        [
-          53.79,
-          31.74
-        ],
-        [
-          53.99,
-          31.85
-        ],
-        [
-          54.09,
-          31.75
-        ],
-        [
-          54.25,
-          31.31
-        ],
-        [
-          54.43,
-          31.23
-        ],
-        [
-          54.5,
-          31.07
-        ],
-        [
-          54.62,
-          31.17
-        ],
-        [
-          54.79,
-          30.77
-        ],
-        [
-          54.92,
-          30.82
-        ],
-        [
-          55.02,
-          31.01
-        ],
-        [
-          55.13,
-          30.99
-        ],
-        [
-          55.27,
-          30.81
-        ],
-        [
-          55.39,
-          30.92
-        ],
-        [
-          55.57,
-          30.91
-        ],
-        [
-          55.59,
-          30.74
-        ],
-        [
-          55.72,
-          30.59
-        ],
-        [
-          55.82,
-          30.31
-        ],
-        [
-          55.84,
-          29.91
-        ],
-        [
-          55.68,
-          29.48
-        ],
-        [
-          55.79,
-          29.34
-        ],
-        [
-          55.95,
-          29.4
-        ],
-        [
-          56.02,
-          29.03
-        ],
-        [
-          56.013,
-          29
-        ],
-        [
-          51.594,
-          29
-        ]
-      ],
-      "raw": "WSBY31 UMMS 152055\nUMMV SIGMET 3 VALID 152100/160000 UMMS-\nUMMV MINSK FIR SEV ICE (FZRA) FCST E OF E029 SFC/FL100 MOV SE 40KMH\nNC="
     },
     {
       "id": "RKRR INCHEON T06",
@@ -573,364 +347,6 @@
         ]
       ],
       "raw": "WSTU31 LTFM 152114\nLTBB SIGMET 1 VALID 152112/160012 LTFM-\nLTBB ISTANBUL FIR SEV ICE OBS AT 2112Z N OF LINE N4058 E02728 - N4032\nE03057 FL030/070 STNR NC="
-    },
-    {
-      "id": "UMMV MINSK 4",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 23000,
-      "from": 1797370260,
-      "to": 1797379200,
-      "dir": "SE",
-      "spd": "21",
-      "coords": [
-        [
-          51.594,
-          29
-        ],
-        [
-          51.59,
-          28.99
-        ],
-        [
-          51.58,
-          28.84
-        ],
-        [
-          51.43,
-          28.71
-        ],
-        [
-          51.54,
-          28.61
-        ],
-        [
-          51.55,
-          28.38
-        ],
-        [
-          51.67,
-          28.25
-        ],
-        [
-          51.56,
-          28.05
-        ],
-        [
-          51.61,
-          27.83
-        ],
-        [
-          51.47,
-          27.74
-        ],
-        [
-          51.58,
-          27.7
-        ],
-        [
-          51.62,
-          27.54
-        ],
-        [
-          51.59,
-          27.25
-        ],
-        [
-          51.78,
-          27.2
-        ],
-        [
-          51.73,
-          26.93
-        ],
-        [
-          51.81,
-          26.69
-        ],
-        [
-          51.8,
-          26.48
-        ],
-        [
-          51.86,
-          26.34
-        ],
-        [
-          51.91,
-          26.02
-        ],
-        [
-          51.92,
-          25.41
-        ],
-        [
-          51.97,
-          25.24
-        ],
-        [
-          51.89,
-          24.93
-        ],
-        [
-          51.88,
-          24.35
-        ],
-        [
-          51.74,
-          24.27
-        ],
-        [
-          51.59,
-          23.97
-        ],
-        [
-          51.63,
-          23.85
-        ],
-        [
-          51.63,
-          23.63
-        ],
-        [
-          51.52,
-          23.61
-        ],
-        [
-          51.61,
-          23.54
-        ],
-        [
-          51.75,
-          23.56
-        ],
-        [
-          52.06,
-          23.68
-        ],
-        [
-          52.18,
-          23.46
-        ],
-        [
-          52.24,
-          23.19
-        ],
-        [
-          52.29,
-          23.17
-        ],
-        [
-          52.51,
-          23.39
-        ],
-        [
-          52.58,
-          23.54
-        ],
-        [
-          52.62,
-          23.76
-        ],
-        [
-          52.72,
-          23.93
-        ],
-        [
-          53.15,
-          23.89
-        ],
-        [
-          53.24,
-          23.8
-        ],
-        [
-          53.61,
-          23.59
-        ],
-        [
-          53.94,
-          23.49
-        ],
-        [
-          53.9,
-          23.63
-        ],
-        [
-          53.95,
-          23.92
-        ],
-        [
-          53.96,
-          24.17
-        ],
-        [
-          53.89,
-          24.26
-        ],
-        [
-          53.89,
-          24.38
-        ],
-        [
-          53.98,
-          24.58
-        ],
-        [
-          53.98,
-          24.81
-        ],
-        [
-          54.1,
-          24.78
-        ],
-        [
-          54.15,
-          24.9
-        ],
-        [
-          54.13,
-          25.03
-        ],
-        [
-          54.18,
-          25.16
-        ],
-        [
-          54.26,
-          25.21
-        ],
-        [
-          54.23,
-          25.55
-        ],
-        [
-          54.14,
-          25.52
-        ],
-        [
-          54.15,
-          25.74
-        ],
-        [
-          54.24,
-          25.79
-        ],
-        [
-          54.32,
-          25.7
-        ],
-        [
-          54.32,
-          25.53
-        ],
-        [
-          54.51,
-          25.63
-        ],
-        [
-          54.55,
-          25.73
-        ],
-        [
-          54.78,
-          25.72
-        ],
-        [
-          54.94,
-          25.87
-        ],
-        [
-          54.99,
-          26.17
-        ],
-        [
-          55.14,
-          26.26
-        ],
-        [
-          55.12,
-          26.6
-        ],
-        [
-          55.3,
-          26.77
-        ],
-        [
-          55.34,
-          26.45
-        ],
-        [
-          55.57,
-          26.6
-        ],
-        [
-          55.67,
-          26.59
-        ],
-        [
-          55.72,
-          26.84
-        ],
-        [
-          55.83,
-          26.98
-        ],
-        [
-          55.84,
-          27.11
-        ],
-        [
-          55.79,
-          27.26
-        ],
-        [
-          55.83,
-          27.35
-        ],
-        [
-          55.79,
-          27.59
-        ],
-        [
-          55.9,
-          27.63
-        ],
-        [
-          56.11,
-          27.94
-        ],
-        [
-          56.14,
-          28.15
-        ],
-        [
-          56.05,
-          28.29
-        ],
-        [
-          56.09,
-          28.39
-        ],
-        [
-          56.09,
-          28.59
-        ],
-        [
-          55.95,
-          28.73
-        ],
-        [
-          56.013,
-          29
-        ],
-        [
-          51.594,
-          29
-        ]
-      ],
-      "raw": "WSBY31 UMMS 152131\nUMMV SIGMET 4 VALID 152131/160000 UMMS-\nUMMV MINSK FIR SEV ICE (FZRA) OBS W OF E029 SFC/FL230 MOV SE 40KMH\nNC="
     },
     {
       "id": "EYVL VILNIUS F02",
@@ -2111,6 +1527,810 @@
         ]
       ],
       "raw": "WSCI34 ZSSS 152317\nZSHA SIGMET 12 VALID 152330/160330 ZSSS-\nZSHA SHANGHAI FIR SEV ICE FCST\nN OF N26 FL030/230\nMOV E 20KMH NC="
+    },
+    {
+      "id": "UMMV MINSK 6",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1797379200,
+      "to": 1797390000,
+      "dir": "SE",
+      "spd": "21",
+      "coords": [
+        [
+          51.594,
+          29
+        ],
+        [
+          51.59,
+          28.99
+        ],
+        [
+          51.58,
+          28.84
+        ],
+        [
+          51.43,
+          28.71
+        ],
+        [
+          51.54,
+          28.61
+        ],
+        [
+          51.55,
+          28.38
+        ],
+        [
+          51.67,
+          28.25
+        ],
+        [
+          51.56,
+          28.05
+        ],
+        [
+          51.61,
+          27.83
+        ],
+        [
+          51.47,
+          27.74
+        ],
+        [
+          51.58,
+          27.7
+        ],
+        [
+          51.62,
+          27.54
+        ],
+        [
+          51.59,
+          27.25
+        ],
+        [
+          51.78,
+          27.2
+        ],
+        [
+          51.73,
+          26.93
+        ],
+        [
+          51.81,
+          26.69
+        ],
+        [
+          51.8,
+          26.48
+        ],
+        [
+          51.86,
+          26.34
+        ],
+        [
+          51.91,
+          26.02
+        ],
+        [
+          51.92,
+          25.41
+        ],
+        [
+          51.97,
+          25.24
+        ],
+        [
+          51.89,
+          24.93
+        ],
+        [
+          51.88,
+          24.35
+        ],
+        [
+          51.74,
+          24.27
+        ],
+        [
+          51.59,
+          23.97
+        ],
+        [
+          51.63,
+          23.85
+        ],
+        [
+          51.63,
+          23.63
+        ],
+        [
+          51.52,
+          23.61
+        ],
+        [
+          51.61,
+          23.54
+        ],
+        [
+          51.75,
+          23.56
+        ],
+        [
+          52.06,
+          23.68
+        ],
+        [
+          52.18,
+          23.46
+        ],
+        [
+          52.24,
+          23.19
+        ],
+        [
+          52.29,
+          23.17
+        ],
+        [
+          52.51,
+          23.39
+        ],
+        [
+          52.58,
+          23.54
+        ],
+        [
+          52.62,
+          23.76
+        ],
+        [
+          52.72,
+          23.93
+        ],
+        [
+          53.15,
+          23.89
+        ],
+        [
+          53.24,
+          23.8
+        ],
+        [
+          53.61,
+          23.59
+        ],
+        [
+          53.94,
+          23.49
+        ],
+        [
+          53.9,
+          23.63
+        ],
+        [
+          53.95,
+          23.92
+        ],
+        [
+          53.96,
+          24.17
+        ],
+        [
+          53.89,
+          24.26
+        ],
+        [
+          53.89,
+          24.38
+        ],
+        [
+          53.98,
+          24.58
+        ],
+        [
+          53.98,
+          24.81
+        ],
+        [
+          54.1,
+          24.78
+        ],
+        [
+          54.15,
+          24.9
+        ],
+        [
+          54.13,
+          25.03
+        ],
+        [
+          54.18,
+          25.16
+        ],
+        [
+          54.26,
+          25.21
+        ],
+        [
+          54.23,
+          25.55
+        ],
+        [
+          54.14,
+          25.52
+        ],
+        [
+          54.15,
+          25.74
+        ],
+        [
+          54.24,
+          25.79
+        ],
+        [
+          54.32,
+          25.7
+        ],
+        [
+          54.32,
+          25.53
+        ],
+        [
+          54.51,
+          25.63
+        ],
+        [
+          54.55,
+          25.73
+        ],
+        [
+          54.78,
+          25.72
+        ],
+        [
+          54.94,
+          25.87
+        ],
+        [
+          54.99,
+          26.17
+        ],
+        [
+          55.14,
+          26.26
+        ],
+        [
+          55.12,
+          26.6
+        ],
+        [
+          55.3,
+          26.77
+        ],
+        [
+          55.34,
+          26.45
+        ],
+        [
+          55.57,
+          26.6
+        ],
+        [
+          55.67,
+          26.59
+        ],
+        [
+          55.72,
+          26.84
+        ],
+        [
+          55.83,
+          26.98
+        ],
+        [
+          55.84,
+          27.11
+        ],
+        [
+          55.79,
+          27.26
+        ],
+        [
+          55.83,
+          27.35
+        ],
+        [
+          55.79,
+          27.59
+        ],
+        [
+          55.9,
+          27.63
+        ],
+        [
+          56.11,
+          27.94
+        ],
+        [
+          56.14,
+          28.15
+        ],
+        [
+          56.05,
+          28.29
+        ],
+        [
+          56.09,
+          28.39
+        ],
+        [
+          56.09,
+          28.59
+        ],
+        [
+          55.95,
+          28.73
+        ],
+        [
+          56.013,
+          29
+        ],
+        [
+          51.594,
+          29
+        ]
+      ],
+      "raw": "WSBY31 UMMS 152342\nUMMV SIGMET 6 VALID 160000/160300 UMMS-\nUMMV MINSK FIR SEV ICE (FZRA) OBS W OF E029 SFC/FL100 MOV SE 40KMH\nNC="
+    },
+    {
+      "id": "UMMV MINSK 7",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1797379200,
+      "to": 1797390000,
+      "dir": "SE",
+      "spd": "21",
+      "coords": [
+        [
+          51.594,
+          29
+        ],
+        [
+          51.64,
+          29.12
+        ],
+        [
+          51.37,
+          29.32
+        ],
+        [
+          51.52,
+          29.76
+        ],
+        [
+          51.45,
+          29.79
+        ],
+        [
+          51.51,
+          30.21
+        ],
+        [
+          51.25,
+          30.51
+        ],
+        [
+          51.36,
+          30.65
+        ],
+        [
+          51.67,
+          30.53
+        ],
+        [
+          52.08,
+          30.95
+        ],
+        [
+          52.11,
+          31.12
+        ],
+        [
+          52.05,
+          31.26
+        ],
+        [
+          52.11,
+          31.36
+        ],
+        [
+          52.1,
+          31.76
+        ],
+        [
+          52.3,
+          31.62
+        ],
+        [
+          52.67,
+          31.51
+        ],
+        [
+          52.81,
+          31.59
+        ],
+        [
+          53.02,
+          31.26
+        ],
+        [
+          53.2,
+          31.42
+        ],
+        [
+          53.2,
+          31.67
+        ],
+        [
+          53.1,
+          31.91
+        ],
+        [
+          53.1,
+          32.2
+        ],
+        [
+          53.14,
+          32.3
+        ],
+        [
+          53.33,
+          32.62
+        ],
+        [
+          53.33,
+          32.72
+        ],
+        [
+          53.44,
+          32.72
+        ],
+        [
+          53.56,
+          32.43
+        ],
+        [
+          53.72,
+          32.42
+        ],
+        [
+          53.8,
+          32.03
+        ],
+        [
+          53.79,
+          31.74
+        ],
+        [
+          53.99,
+          31.85
+        ],
+        [
+          54.09,
+          31.75
+        ],
+        [
+          54.25,
+          31.31
+        ],
+        [
+          54.43,
+          31.23
+        ],
+        [
+          54.5,
+          31.07
+        ],
+        [
+          54.62,
+          31.17
+        ],
+        [
+          54.79,
+          30.77
+        ],
+        [
+          54.92,
+          30.82
+        ],
+        [
+          55.02,
+          31.01
+        ],
+        [
+          55.13,
+          30.99
+        ],
+        [
+          55.27,
+          30.81
+        ],
+        [
+          55.39,
+          30.92
+        ],
+        [
+          55.57,
+          30.91
+        ],
+        [
+          55.59,
+          30.74
+        ],
+        [
+          55.72,
+          30.59
+        ],
+        [
+          55.82,
+          30.31
+        ],
+        [
+          55.84,
+          29.91
+        ],
+        [
+          55.68,
+          29.48
+        ],
+        [
+          55.79,
+          29.34
+        ],
+        [
+          55.95,
+          29.4
+        ],
+        [
+          56.02,
+          29.03
+        ],
+        [
+          56.013,
+          29
+        ],
+        [
+          51.594,
+          29
+        ]
+      ],
+      "raw": "WSBY31 UMMS 152343\nUMMV SIGMET 7 VALID 160000/160300 UMMS-\nUMMV MINSK FIR SEV ICE (FZRA) FCST E OF E029 SFC/FL100 MOV SE 40KMH\nNC="
+    },
+    {
+      "id": "LZBB BRATISLAVA F05",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 3000,
+      "from": 1797379200,
+      "to": 1797391800,
+      "dir": "SSE",
+      "spd": "0",
+      "coords": [
+        [
+          48.901,
+          22.403
+        ],
+        [
+          49.07,
+          22.54
+        ],
+        [
+          49.21,
+          22.01
+        ],
+        [
+          49.3,
+          21.98
+        ],
+        [
+          49.39,
+          21.81
+        ],
+        [
+          49.35,
+          21.76
+        ],
+        [
+          49.43,
+          21.62
+        ],
+        [
+          49.41,
+          21.44
+        ],
+        [
+          49.46,
+          21.28
+        ],
+        [
+          49.29,
+          20.95
+        ],
+        [
+          49.32,
+          20.79
+        ],
+        [
+          49.4,
+          20.69
+        ],
+        [
+          49.38,
+          20.56
+        ],
+        [
+          49.383,
+          20.483
+        ],
+        [
+          49.183,
+          20.583
+        ],
+        [
+          48.901,
+          22.403
+        ]
+      ],
+      "raw": "WSSQ31 LZIB 152320\nLZBB SIGMET F05 VALID 160000/160330 LZIB-\nLZBB BRATISLAVA FIR\nSEV ICE (FZRA) FCST WI N4911 E02035 - N4925 E02028 - N4937 E02042 -\nN4914 E02242 - N4853 E02231 - N4911 E02035 SFC/3000FT MOV SSE NC="
+    },
+    {
+      "id": "ULLL SANKT-PETERBURG 1",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1797379200,
+      "to": 1797393600,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          57.305,
+          27.817
+        ],
+        [
+          57.3,
+          27.83
+        ],
+        [
+          57.16,
+          27.84
+        ],
+        [
+          57.149,
+          27.817
+        ],
+        [
+          56.862,
+          27.817
+        ],
+        [
+          56.81,
+          27.92
+        ],
+        [
+          56.74,
+          27.87
+        ],
+        [
+          56.69,
+          27.98
+        ],
+        [
+          56.59,
+          28.01
+        ],
+        [
+          56.55,
+          28.13
+        ],
+        [
+          56.27,
+          28.22
+        ],
+        [
+          56.14,
+          28.15
+        ],
+        [
+          56.05,
+          28.29
+        ],
+        [
+          56.09,
+          28.39
+        ],
+        [
+          56.09,
+          28.59
+        ],
+        [
+          55.95,
+          28.73
+        ],
+        [
+          56.02,
+          29.03
+        ],
+        [
+          55.95,
+          29.4
+        ],
+        [
+          55.79,
+          29.34
+        ],
+        [
+          55.68,
+          29.48
+        ],
+        [
+          55.84,
+          29.91
+        ],
+        [
+          55.82,
+          30.31
+        ],
+        [
+          55.72,
+          30.59
+        ],
+        [
+          55.59,
+          30.74
+        ],
+        [
+          55.57,
+          30.91
+        ],
+        [
+          56.97,
+          31.15
+        ],
+        [
+          57.22,
+          32.34
+        ],
+        [
+          57.655,
+          33.283
+        ],
+        [
+          57.667,
+          33.283
+        ],
+        [
+          58.533,
+          29.9
+        ],
+        [
+          57.9,
+          27.817
+        ],
+        [
+          57.305,
+          27.817
+        ]
+      ],
+      "raw": "WSRS31 RUSP 152254\nULLL SIGMET 1 VALID 160000/160400 ULLI-\nULLL SANKT-PETERBURG FIR SEV ICE (FZRA) FCST S OF LINE N5754 E02749 -\nN5832 E02954 - N5740 E03317 SFC/FL100 STNR NC="
     }
   ],
   "vaac_active": [],
@@ -2221,18 +2441,6 @@
   "vaac_toulouse": [
     {
       "vaac": "TOULOUSE",
-      "volcano": "TERCEIRA 382050",
-      "psn": "N3843 W02719",
-      "lat": 38.717,
-      "lon": -27.317,
-      "status": "EXER",
-      "issued": "2026-12-09T12:45:03Z",
-      "text": "VA ADVISORY\nSTATUS: EXER\nDTG: 20261209/1245Z\nVAAC: TOULOUSE\nVOLCANO: TERCEIRA 382050\nPSN: N3843 W02719\nAREA: AZORES-TERCEIRA RIFT VOLCANIC PROVINCE\nSOURCE ELEV: 1023M\nADVISORY NR: 2026/5\nINFO SOURCE: END OF EXERCISE VOLCAZO 26.02 \nAVIATION COLOUR CODE: GREEN\nERUPTION DETAILS: ERUPTION AT 20261209/0630Z END OF EXERCISE  VOLCAZO 26.02 \nOBS VA DTG: 09/1245Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL030 180/20KT \nFCST VA CLD +6 HR: 09/1845Z NO VA EXP\nFCST VA CLD +12 HR: 10/0045Z NO VA EXP\nFCST VA CLD +18 HR: 10/0645Z NO VA EXP\nRMK:  END OF VOLCAZO 2026.02  EXERCISE PLEASE DISREGARD.  EXERCISE EXERCISE EXERCISE\nNXT ADVISORY: NO FURTHER ADVISORIES=",
-      "img_url": "https://vaac.meteo.fr/advisory/2026/382050_20261209124503/382050_20261209124503_vag.png",
-      "text_url": "https://vaac.meteo.fr/advisory/2026/382050_20261209124503/382050_20261209124503/"
-    },
-    {
-      "vaac": "TOULOUSE",
       "volcano": "TENERIFE 383030",
       "psn": "N2816 W01638",
       "lat": 28.267,
@@ -2266,6 +2474,18 @@
       "text": "VA ADVISORY\nSTATUS: EXER\nDTG: 20261118/1533Z\nVAAC: TOULOUSE\nVOLCANO: VESUVIUS 211020\nPSN: N4049 E01425\nAREA: ITALIAN PENINSULA VOLCANIC PROVINCES\nSOURCE ELEV: 1281M\nADVISORY NR: 2026/4\nINFO SOURCE: EXERCISE VOLCEX26 EXERCISE\nAVIATION COLOUR CODE: GREEN\nERUPTION DETAILS: ERUPTION AT 20261118/0800Z EXERCISE VOLCEX26  EXERCISE\nOBS VA DTG: 18/1545Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL100 270/25KT\nFCST VA CLD +6 HR: 18/2145Z NO VA EXP\nFCST VA CLD +12 HR: 19/0345Z NO VA EXP\nFCST VA CLD +18 HR: 19/0945Z NO VA EXP\nRMK:  END OF EXERCISE VOLCEX PLEASE  DISREGARD. EXERCISE EXERCISE  EXERCISE\nNXT ADVISORY: NO FURTHER ADVISORIES=",
       "img_url": "https://vaac.meteo.fr/advisory/2026/211020_20261118153356/211020_20261118153356_vag.png",
       "text_url": "https://vaac.meteo.fr/advisory/2026/211020_20261118153356/211020_20261118153356/"
+    },
+    {
+      "vaac": "TOULOUSE",
+      "volcano": "ETNA 211060",
+      "psn": "N3744 E01459",
+      "lat": 37.733,
+      "lon": 14.983,
+      "status": "",
+      "issued": "2026-10-30T15:41:27Z",
+      "text": "VA ADVISORY\nDTG: 20261030/1541Z\nVAAC: TOULOUSE\nVOLCANO: ETNA 211060\nPSN: N3744 E01459\nAREA: SICILY VOLCANIC PROVINCE\nSOURCE ELEV: 3357M\nADVISORY NR: 2026/211\nINFO SOURCE: VONA, SAT IMAGERY, WEBCAM\nAVIATION COLOUR CODE: ORANGE\nERUPTION DETAILS: ERUPTION AT 20261029/0600Z NO ASH CLOUD IS PRODUCED\nOBS VA DTG: 30/1530Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL100/130 265/10KT\nFCST VA CLD +6 HR: 30/2130Z NO VA EXP\nFCST VA CLD +12 HR: 31/0330Z NO VA EXP\nFCST VA CLD +18 HR: 31/0930Z NO VA EXP\nRMK:  VA NOT DETECTABLE IN SPITE OF GOOD VISIBILITY. ASH POSSIBLE IN THE VICINITY OF THE CRATER. NO ASH CLOUD IS PRODUCED\nNXT ADVISORY: NO FURTHER ADVISORIES=",
+      "img_url": "https://vaac.meteo.fr/advisory/2026/211060_20261030154127/211060_20261030154127_vag.png",
+      "text_url": "https://vaac.meteo.fr/advisory/2026/211060_20261030154127/211060_20261030154127/"
     }
   ]
 }
