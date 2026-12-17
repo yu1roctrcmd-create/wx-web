@@ -1,30 +1,30 @@
 {
-  "updated_utc": "2026-12-17T07:11Z",
+  "updated_utc": "2026-12-17T07:38Z",
   "metar": {
-    "RJAA": "METAR RJAA 170530Z 31006KT 270V340 4000 -RA BR BKN003 BKN017 07/06 Q1013 NOSIG",
+    "RJAA": "METAR RJAA 170600Z 32006KT 4000 VCSH BR BKN003 BKN017 07/06 Q1012 NOSIG",
     "PANC": "METAR PANC 170553Z 35011KT 10SM BKN065 OVC080 M04/M09 A2874 RMK AO2 SLP734 4/015 60007 T10441094 11044 21072 56022 $",
     "PAFA": "METAR PAFA 170553Z 00000KT 10SM BKN048 BKN110 BKN150 M19/M22 A2910 RMK AO2 SLP871 T11941222 11189 21206 56016 $",
     "PAED": "METAR PAED 170555Z 02011KT 6SM -SN BR BKN010 BKN015 OVC045 M04/M09 A2872 RMK AO2A SLP724 PRECP VRY LGT BKN010 STATIONARY E ALNG MTNS P0000 60002 4/012 T10451090 $",
     "KSEA": "METAR KSEA 170553Z 19012KT 10SM FEW022 07/05 A3013 RMK AO2 SLP211 60014 T00670050 10067 20056 51022",
-    "ZSPD": "METAR ZSPD 170530Z 28002MPS 220V320 7000 NSC 08/M01 Q1027 NOSIG",
-    "ZSSS": "METAR ZSSS 170530Z VRB02MPS CAVOK 08/M01 Q1028 NOSIG",
+    "ZSPD": "METAR ZSPD 170600Z 34002MPS 270V030 7000 NSC 09/M02 Q1027 NOSIG",
+    "ZSSS": "METAR ZSSS 170600Z 29003MPS 240V360 CAVOK 08/M02 Q1027 NOSIG",
     "RJFR": "METAR RJFR 170600Z 27021KT 9999 VCSH FEW010 SCT030 BKN035 13/08 Q1019",
-    "VHHH": "METAR VHHH 170530Z 34009KT 9999 FEW015 SCT018 18/14 Q1018 NOSIG",
-    "RCTP": "METAR RCTP 170530Z 07015KT 8000 -RA FEW012 BKN030 BKN050 21/19 Q1019 NOSIG RMK A3011",
-    "ZGSZ": "METAR ZGSZ 170530Z 36005MPS 9999 FEW017 OVC023 17/12 Q1018 NOSIG",
-    "WSSS": "METAR WSSS 170530Z 35007KT 9999 FEW018 BKN160 28/25 Q1009 NOSIG",
-    "WMKK": "METAR WMKK 170530Z VRB01KT 9999 FEW018 32/26 Q1008 NOSIG",
-    "WIDD": "METAR WIDD 170530Z 03006KT 9999 SCT014 29/25 Q1010 NOSIG",
-    "VTBS": "METAR VTBS 170530Z 09007KT 030V130 9999 FEW020 34/22 Q1011 NOSIG",
-    "VTBU": "METAR VTBU 170530Z 16006KT 8000 FEW020 34/28 Q1010 NOSIG",
-    "ROAH": "METAR ROAH 170530Z 01017KT 9999 FEW024 24/18 Q1019",
-    "VVDN": "METAR VVDN 170530Z 01006KT 9999 FEW021 SCT040 29/24 Q1013 NOSIG",
-    "RCKH": "METAR RCKH 170530Z 31007KT 280V350 9999 FEW030 SCT080 BKN180 29/18 Q1015 NOSIG RMK A3000",
+    "VHHH": "METAR VHHH 170600Z 34010KT 9999 FEW015 SCT018 18/14 Q1018 NOSIG",
+    "RCTP": "METAR RCTP 170600Z 06015KT 9999 -RA FEW012 BKN030 BKN050 21/19 Q1019 NOSIG RMK A3010 RA AMT 0.2MM",
+    "ZGSZ": "METAR ZGSZ 170600Z 01005MPS 9999 OVC023 17/12 Q1018 NOSIG",
+    "WSSS": "METAR WSSS 170600Z 34007KT 9999 FEW018 BKN150 28/25 Q1009 NOSIG",
+    "WMKK": "METAR WMKK 170600Z VRB04KT 9999 SCT018 33/25 Q1007 NOSIG",
+    "WIDD": "METAR WIDD 170600Z 36003KT 9999 SCT014 29/25 Q1010 NOSIG",
+    "VTBS": "METAR VTBS 170600Z 08007KT 360V150 9999 FEW020 34/22 Q1010 NOSIG",
+    "VTBU": "METAR VTBU 170600Z 15007KT 8000 FEW020 33/27 Q1010 NOSIG",
+    "ROAH": "METAR ROAH 170600Z 01016KT 9999 FEW024 23/17 Q1019",
+    "VVDN": "METAR VVDN 170600Z 11003KT 040V160 9999 FEW022 SCT070 29/23 Q1013 NOSIG",
+    "RCKH": "METAR RCKH 170600Z 31009KT 270V010 9999 FEW030 SCT080 BKN180 29/18 Q1015 NOSIG RMK A3000",
     "KLAX": "METAR KLAX 170553Z 08003KT 10SM CLR 16/06 A3009 RMK AO2 SLP186 T01560061 10206 20150 50010 $",
     "KONT": "METAR KONT 170553Z 29004KT 10SM FEW250 13/M01 A3011 RMK AO2 SLP191 T01331011 10239 20117 51010 $",
     "KSFO": "METAR KSFO 170556Z 01003KT 10SM CLR 12/10 A3022 RMK AO2 SLP232 T01220100 10150 20111 51006 $",
     "KOAK": "METAR KOAK 170553Z 11003KT 10SM CLR 08/07 A3022 RMK AO2 SLP232 T00780067 10150 20072 50005",
-    "KMHR": "METAR KMHR 170515Z AUTO 36003KT 8SM CLR 05/05 A3022 RMK AO2 T00500048 $",
+    "KMHR": "METAR KMHR 170555Z AUTO 05003KT 7SM CLR 05/05 A3022 RMK AO2 T00490046 10142 20026 51017 $",
     "KDFW": "METAR KDFW 170553Z 30016G23KT 10SM CLR 08/01 A3022 RMK AO2 SLP230 T00830011 10150 20083 401940039 51023",
     "KIAH": "METAR KIAH 170553Z 26004KT 10SM FEW042 BKN060 13/09 A3020 RMK AO2 SLP228 T01330089 10161 20106 401940006 53014",
     "KORD": "METAR KORD 170551Z 17006KT 10SM BKN130 OVC170 M01/M06 A3001 RMK AO2 SLP170 T10061056 11006 21022 400111072 58022 $",
@@ -34,45 +34,45 @@
     "KDTW": "METAR KDTW 170553Z 00000KT 10SM FEW140 BKN190 M07/M09 A3016 RMK AO2 SLP222 T10671094 11039 21067 58006",
     "KMSP": "METAR KMSP 170553Z 25004KT 4SM -FZDZ BR FEW005 BKN023 OVC036 M02/M03 A2994 RMK AO2 SLP151 4/001 P0000 60001 I1001 I6001 T10171028 11011 21022 410111106 50000 $",
     "CYEG": "METAR CYEG 170600Z 13011KT 20SM OVC099 M04/M08 A2977 RMK AC8 SLP124",
-    "EHAM": "METAR EHAM 170525Z 32008KT 9000 -DZ FEW007 BKN021 07/07 Q1009 TEMPO 7000 BKN018",
-    "EBBR": "METAR EBBR 170520Z 21012KT 9999 BKN011 08/06 Q1011 TEMPO BKN008",
-    "EDDF": "METAR EDDF 170520Z AUTO 28002KT 2200 0400 R25R/P2000N R25C/P2000N R25L/1000D R18/1700D BCFG NCD 01/00 Q1016 TEMPO 1500",
-    "EDFH": "METAR EDFH 170520Z 21015KT 9999 SCT022 BKN025 06/04 Q1015",
-    "EDDL": "METAR EDDL 170520Z AUTO 16011KT CAVOK 08/04 Q1011 NOSIG",
-    "EDDK": "METAR EDDK 170520Z AUTO 16008KT CAVOK 08/04 Q1012 NOSIG",
-    "EBLG": "METAR EBLG 170520Z 20014KT 9999 -RA BKN018 07/05 Q1012 NOSIG",
-    "LSZH": "METAR LSZH 170520Z 30003KT 0500 R14/0800U R16/0800U R28/0800D R34/1000D FZFG VV002 M02/M02 Q1020 TEMPO 0300 VV001",
-    "LIMC": "METAR LIMC 170520Z 04003KT 1800 BCFG BKN008 06/06 Q1025 NOSIG",
-    "LIRF": "METAR LIRF 170520Z 09005KT CAVOK 07/06 Q1026 NOSIG",
-    "EINN": "METAR EINN 170530Z 16015KT 9999 FEW048 BKN090 08/05 Q0996 NOSIG",
-    "EGLL": "METAR EGLL 170520Z COR AUTO 19002KT 9999 NCD 04/03 Q1011 NOSIG",
-    "EGSS": "METAR EGSS 170520Z AUTO 19006KT 0900 FG FEW001 03/03 Q1010",
-    "EPWA": "METAR EPWA 170530Z 18004KT 2100 BR OVC001 04/03 Q1018 TEMPO 1200 BR OVC002",
-    "UHPP": "METAR UHPP 170530Z 36001MPS 9999 FEW050 M14/M20 Q1015 R34L/CLRD62 NOSIG RMK MT OBSC QFE758/1011",
-    "EFHK": "METAR EFHK 170520Z 18004KT 4000 -RA BR SCT002 BKN003 02/02 Q1000 BECMG 5000 RA",
-    "LBBG": "METAR LBBG 170530Z AUTO 21007KT 7000 NSC M01/M02 Q1027 NOSIG",
-    "LTAC": "METAR LTAC 170520Z VRB02KT 9999 FEW040 M07/M10 Q1026 NOSIG RMK RWY21C 16003KT RWY03L 00000KT RWY21R VRB02KT RWY03R 00000KT RWY21L 13002KT",
-    "UBBB": "METAR UBBB 170530Z 35022G34KT 9999 -RA SCT015 OVC026 07/04 Q1021 NOSIG",
+    "EHAM": "METAR EHAM 170555Z 31005KT 9999 -DZ SCT007 BKN030 07/07 Q1009 TEMPO 7000 BKN018",
+    "EBBR": "METAR EBBR 170550Z 21011KT 9999 BKN011 08/06 Q1011 TEMPO BKN008",
+    "EDDF": "METAR EDDF 170550Z AUTO 26004KT 230V290 6000 0650 R25R/P2000N R25C/P2000N R25L/P2000N R18/P2000N BCFG NCD 00/M00 Q1016 TEMPO 4000",
+    "EDFH": "METAR EDFH 170550Z 21012KT 190V250 9999 SCT017 SCT022 06/04 Q1015",
+    "EDDL": "METAR EDDL 170550Z AUTO 16009KT 9999 -RA NSC 08/05 Q1011 NOSIG",
+    "EDDK": "METAR EDDK 170550Z AUTO 17009KT CAVOK 08/04 Q1013 NOSIG",
+    "EBLG": "METAR EBLG 170550Z 20013KT 9999 -RA BKN016 07/05 Q1012 BECMG BKN012",
+    "LSZH": "METAR LSZH 170550Z VRB01KT 0450 R14/2000U R16/0800D R28/0900D R34/0600N FZFG VV002 M02/M02 Q1020 TEMPO 0300 VV001",
+    "LIMC": "METAR LIMC 170550Z 06003KT 2000 BCFG BKN008 06/06 Q1025 NOSIG",
+    "LIRF": "METAR LIRF 170550Z 08006KT CAVOK 06/06 Q1026 NOSIG",
+    "EINN": "METAR EINN 170600Z 16015KT 9999 SCT037 BKN070 08/05 Q0996 NOSIG",
+    "EGLL": "METAR EGLL 170550Z COR AUTO 20003KT 9999 NCD 04/04 Q1011 NOSIG",
+    "EGSS": "METAR EGSS 170550Z 22006KT 1400 R22/P1500N BR FEW001 SCT005 02/02 Q1010",
+    "EPWA": "METAR EPWA 170600Z 19006KT 2800 BR OVC001 03/03 Q1018 TEMPO 1400 BR BKN002",
+    "UHPP": "METAR UHPP 170600Z VRB01MPS CAVOK M13/M19 Q1016 R34L/CLRD62 NOSIG RMK QFE758/1011",
+    "EFHK": "METAR EFHK 170550Z 14003KT 100V200 3500 RA BR BKN002 BKN020 02/02 Q1000 NOSIG",
+    "LBBG": "METAR LBBG 170600Z AUTO 21007KT 7000 NCD M00/M02 Q1027 NOSIG",
+    "LTAC": "METAR LTAC 170550Z VRB02KT CAVOK M06/M08 Q1026 NOSIG RMK RWY21C 15004KT RWY03L VRB02KT RWY21R VRB02KT RWY03R 00000KT RWY21L 11003KT",
+    "UBBB": "METAR UBBB 170600Z 35022G32KT 9999 -RA SCT016 OVC027 07/04 Q1021 NOSIG",
     "UTAA": "METAR UTAA 170600Z 07004KT 040V100 9999 SCT100 00/M03 Q1017 R88/CLRD70 NOSIG",
-    "UACC": "METAR UACC 170530Z 05002MPS 4000 BR NSC M22/M25 Q1046 NOSIG RMK QFE752/1003",
-    "UAAA": "METAR UAAA 170530Z VRB01MPS 5000 BR BKN014 M11/M15 Q1035 NOSIG",
-    "UZTT": "METAR UZTT 170530Z VRB02KT 5000 FU NSC 00/M08 Q1027 NOSIG",
-    "ZWWW": "METAR ZWWW 170530Z VRB01MPS 3000 BR FEW009 M14/M16 Q1043 NOSIG",
+    "UACC": "METAR UACC 170600Z VRB01MPS 4500 BR NSC M19/M22 Q1045 NOSIG RMK QFE752/1003",
+    "UAAA": "METAR UAAA 170600Z VRB01MPS 5000 BR BKN014 M11/M14 Q1035 NOSIG",
+    "UZTT": "METAR UZTT 170600Z VRB02KT 7000 NSC 01/M09 Q1027 NOSIG",
+    "ZWWW": "METAR ZWWW 170600Z VRB01MPS 3000 BR FEW010 M13/M16 Q1043 BECMG TL0630 2800",
     "ZLXY": "METAR ZLXY 170600Z 32002MPS 3200 BR SCT020 OVC040 M00/M01 Q1028 NOSIG",
-    "ZBAA": "METAR ZBAA 170530Z 29012G17MPS 270V330 CAVOK 03/M13 Q1025 NOSIG",
+    "ZBAA": "METAR ZBAA 170600Z 29012G19MPS CAVOK 03/M13 Q1026 NOSIG",
     "ZBHH": "METAR ZBHH 170600Z 18002MPS CAVOK M10/M15 Q1028 BECMG TL0730 30007MPS",
     "ZSQD": "METAR ZSQD 170600Z 28003MPS 240V320 7000 NSC 05/M07 Q1027 NOSIG",
-    "ZMCK": "METAR ZMCK 170530Z VRB01MPS CAVOK M21/M24 Q1023 NOSIG RMK QFE651.3 73",
-    "UUEE": "METAR UUEE 170530Z 20006MPS 8000 -SN OVC007 M04/M05 Q1016 R24L/450336 R24C/450336 TEMPO -FZDZ OVC003",
-    "UUDD": "METAR UUDD 170530Z 20007MPS 9999 OVC008 M04/M05 Q1018 R13R/420240 NOSIG",
-    "ULLI": "METAR ULLI 170530Z 24005MPS 9999 OVC007 03/02 Q1001 R88/520542 NOSIG RMK OBST OBSC",
-    "USSS": "METAR USSS 170530Z 19006MPS CAVOK M10/M16 Q1030 R26L/39//40 NOSIG RMK R26L/QFE751/1002",
-    "UNNT": "METAR UNNT 170530Z 20006MPS 9999 BKN010 M17/M21 Q1041 R25/810242 R34/////// NOSIG RMK QFE770/1027",
-    "UNKL": "METAR UNKL 170530Z 28006MPS 6000 -SHSN BKN040CB M12/M15 Q1032 R29/490232 NOSIG",
-    "UIBB": "METAR UIBB 170530Z 28004MPS CAVOK M18/M22 Q1028 R12/820245 NOSIG RMK QFE727/0970",
-    "UEEE": "METAR UEEE 170530Z 30003MPS CAVOK M32/M36 Q1014 R23/450350 NOSIG RMK QNH760 QFE751",
-    "UHHH": "METAR UHHH 170530Z 06002MPS CAVOK M09/M15 Q1013 R88/090060 NOSIG RMK R23R/QFE753/1005 R23L/QFE753/1005",
-    "UHSS": "METAR UHSS 170530Z 19003MPS 9999 BKN013CB 02/M01 Q1017 R19/CLRD70 NOSIG RMK MT OBSC QFE761/1015"
+    "ZMCK": "METAR ZMCK 170600Z VRB01MPS CAVOK M21/M25 Q1023 NOSIG RMK QFE651.4 73",
+    "UUEE": "METAR UUEE 170600Z 19007MPS 9999 -SN OVC007 M03/M05 Q1016 R24L/450336 R24C/450336 TEMPO -FZDZ OVC003",
+    "UUDD": "METAR UUDD 170600Z 20006MPS 8000 OVC008 M04/M05 Q1018 R13R/420240 NOSIG",
+    "ULLI": "METAR ULLI 170600Z 24005MPS 9999 BKN007 OVC017 03/02 Q1002 R88/520542 NOSIG",
+    "USSS": "METAR USSS 170600Z 15006MPS CAVOK M10/M16 Q1030 R26L/39//40 NOSIG RMK R26L/QFE751/1002",
+    "UNNT": "METAR UNNT 170600Z 20005MPS CAVOK M17/M21 Q1041 R25/810242 R34/////// NOSIG RMK QFE771/1028",
+    "UNKL": "METAR UNKL 170600Z 27006MPS 4200 -SHSN BKN032CB M11/M15 Q1032 R29/490232 NOSIG",
+    "UIBB": "METAR UIBB 170600Z 29003MPS 250V340 CAVOK M18/M22 Q1028 R12/820245 NOSIG RMK QFE727/0970",
+    "UEEE": "METAR UEEE 170600Z 30003MPS CAVOK M32/M36 Q1014 R23/450350 NOSIG RMK QNH760 QFE752",
+    "UHHH": "METAR UHHH 170600Z 04002MPS CAVOK M09/M15 Q1013 R88/090060 NOSIG RMK R23R/QFE753/1005 R23L/QFE753/1004",
+    "UHSS": "METAR UHSS 170600Z 21003MPS 9999 BKN014CB 02/M01 Q1016 R19/CLRD70 NOSIG RMK MT OBSC QFE761/1015"
   },
   "taf": {
     "RJAA": "TAF RJAA 170505Z 1706/1812 32006KT 8000 -RA FEW005 BKN012 TEMPO 1706/1710 4000 -RA BR FEW003 BKN005 TEMPO 1710/1715 4000 BR FEW005 BKN008 TEMPO 1715/1721 2000 BR",
@@ -150,342 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "ZSHA SHANGHAI 2",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 6000,
-      "top": 27000,
-      "from": 1797478200,
-      "to": 1797492600,
-      "dir": "E",
-      "spd": "10",
-      "coords": [
-        [
-          32,
-          124
-        ],
-        [
-          30.02,
-          124
-        ],
-        [
-          29,
-          124
-        ],
-        [
-          25.06,
-          120.04
-        ],
-        [
-          23,
-          117.5
-        ],
-        [
-          23.19,
-          117.32
-        ],
-        [
-          23.46,
-          117.46
-        ],
-        [
-          23.68,
-          117.1
-        ],
-        [
-          24.37,
-          116.69
-        ],
-        [
-          24.69,
-          115.4
-        ],
-        [
-          25.11,
-          115.41
-        ],
-        [
-          25.76,
-          114.9
-        ],
-        [
-          26.03,
-          114.13
-        ],
-        [
-          26.64,
-          113.96
-        ],
-        [
-          29.06,
-          114.57
-        ],
-        [
-          30.06,
-          115.95
-        ],
-        [
-          31.28,
-          115.88
-        ],
-        [
-          32,
-          115.819
-        ],
-        [
-          32,
-          124
-        ]
-      ],
-      "raw": "WSCI34 ZSSS 170307\nZSHA SIGMET 2 VALID 170330/170730 ZSSS-\nZSHA SHANGHAI FIR SEV ICE FCST\nS OF N32 FL060/270\nMOV E 20KMH NC="
-    },
-    {
-      "id": "SBBS BRASILIA 3",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 15000,
-      "top": 24000,
-      "from": 1797478200,
-      "to": 1797492600,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -22.112,
-          -50.085
-        ],
-        [
-          -21.197,
-          -50.72
-        ],
-        [
-          -20.917,
-          -50.033
-        ],
-        [
-          -21.267,
-          -48.8
-        ],
-        [
-          -22.75,
-          -47.017
-        ],
-        [
-          -22.683,
-          -46.55
-        ],
-        [
-          -23.386,
-          -46.207
-        ],
-        [
-          -23.62,
-          -46.64
-        ],
-        [
-          -23.1,
-          -47.59
-        ],
-        [
-          -22.85,
-          -48.367
-        ],
-        [
-          -22.333,
-          -49.917
-        ],
-        [
-          -22.112,
-          -50.085
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 170325\nSBBS SIGMET 3 VALID 170330/170730 SBBS - SBBS BRASILIA FIR SEV ICE FCST WI S2113 W05046 - S2220 W04955 - S2307 W04734 - S2338 W04639 - S2314 W04552 - S2324 W04612 - S2241 W04633 - S2245 W04701 - S2116 W04848 - S2055 W05002 - S2113 W05046 FL150/240 STNR NC="
-    },
-    {
-      "id": "SBCW CURITIBA 2",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 15000,
-      "top": 24000,
-      "from": 1797478200,
-      "to": 1797492600,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -27.473,
-          -44.364
-        ],
-        [
-          -26.971,
-          -43.931
-        ],
-        [
-          -26.75,
-          -43.75
-        ],
-        [
-          -25.717,
-          -42.408
-        ],
-        [
-          -24.266,
-          -40.537
-        ],
-        [
-          -22.817,
-          -45.767
-        ],
-        [
-          -22.8,
-          -45.767
-        ],
-        [
-          -23.233,
-          -45.867
-        ],
-        [
-          -23.633,
-          -46.65
-        ],
-        [
-          -23.117,
-          -47.567
-        ],
-        [
-          -22.85,
-          -48.367
-        ],
-        [
-          -22.35,
-          -49.92
-        ],
-        [
-          -22.112,
-          -50.085
-        ],
-        [
-          -21.217,
-          -50.767
-        ],
-        [
-          -21.417,
-          -51.233
-        ],
-        [
-          -22.433,
-          -50.367
-        ],
-        [
-          -25.467,
-          -47.2
-        ],
-        [
-          -27.473,
-          -44.364
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 170325\nSBCW SIGMET 2 VALID 170330/170730 SBCW - SBCW CURITIBA FIR SEV ICE FCST WI S2125 W05114 - S2226 W05022 - S2528 W04712 - S2729 W04421 - S2645 W04345 - S2321 W03920 - S2321 W03920 - S2416 W04032 - S2249 W04546 - S2248 W04546 - S2314 W04552 - S2338 W04639 - S2307 W04734 - S2220 W04955 - S2113 W05046 - S2125 W05114 FL150/240 STNR NC="
-    },
-    {
-      "id": "SBAO ATLANTICO 4",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 15000,
-      "top": 24000,
-      "from": 1797478200,
-      "to": 1797492600,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -25.717,
-          -42.408
-        ],
-        [
-          -26.75,
-          -43.74
-        ],
-        [
-          -26.971,
-          -43.931
-        ],
-        [
-          -27.483,
-          -44.35
-        ],
-        [
-          -28.883,
-          -42.383
-        ],
-        [
-          -31.483,
-          -36.3
-        ],
-        [
-          -34,
-          -32.315
-        ],
-        [
-          -34,
-          -19.818
-        ],
-        [
-          -32.067,
-          -19.767
-        ],
-        [
-          -31.183,
-          -22.483
-        ],
-        [
-          -30.183,
-          -26.083
-        ],
-        [
-          -32.167,
-          -27.967
-        ],
-        [
-          -31.317,
-          -32.533
-        ],
-        [
-          -27.883,
-          -34.267
-        ],
-        [
-          -27.067,
-          -36.05
-        ],
-        [
-          -27.417,
-          -35.733
-        ],
-        [
-          -28.417,
-          -37.317
-        ],
-        [
-          -26.083,
-          -40.25
-        ],
-        [
-          -25.117,
-          -38.583
-        ],
-        [
-          -23.35,
-          -39.333
-        ],
-        [
-          -25.717,
-          -42.408
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 170325\nSBAO SIGMET 4 VALID 170330/170730 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S2729 W04421 - S2853 W04223 - S3129 W03618 - S3541 W02939 - S3542 W02854 - S3531 W02341 - S3511 W01951 - S3204 W01946 - S3111 W02229 - S3011 W02605 - S3210 W02758 - S3119 W03232 - S2753 W03416 - S2704 W03603 - S2725 W03544 - S2825 W03719 - S2605 W04015 - S2507 W03835 - S2321 W03920 - S2645 W04345 - S2729 W04421 FL150/240 STNR NC="
-    },
     {
       "id": "ZYSH SHENYANG 1",
       "src": "isigmet",
@@ -1403,6 +1067,462 @@
         ]
       ],
       "raw": "WSRS31 RURD 170644\nURRV SIGMET 3 VALID 170700/170900 URRR-\nURRV ROSTOV-NA-DONU FIR SEV ICE (FZRA) FCST S OF LINE N4231 E04403 -\nN4355 E04359 - N4355 E04701 - N4151 E04616 SFC/FL150 MOV E 30KMH NC="
+    },
+    {
+      "id": "ZSHA SHANGHAI 4",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 6000,
+      "top": 27000,
+      "from": 1797492600,
+      "to": 1797507000,
+      "dir": "E",
+      "spd": "10",
+      "coords": [
+        [
+          32,
+          124
+        ],
+        [
+          30.02,
+          124
+        ],
+        [
+          29,
+          124
+        ],
+        [
+          25.06,
+          120.04
+        ],
+        [
+          23,
+          117.5
+        ],
+        [
+          23.19,
+          117.32
+        ],
+        [
+          23.46,
+          117.46
+        ],
+        [
+          23.68,
+          117.1
+        ],
+        [
+          24.37,
+          116.69
+        ],
+        [
+          24.69,
+          115.4
+        ],
+        [
+          25.11,
+          115.41
+        ],
+        [
+          25.76,
+          114.9
+        ],
+        [
+          26.03,
+          114.13
+        ],
+        [
+          26.64,
+          113.96
+        ],
+        [
+          29.06,
+          114.57
+        ],
+        [
+          30.06,
+          115.95
+        ],
+        [
+          31.28,
+          115.88
+        ],
+        [
+          32,
+          115.819
+        ],
+        [
+          32,
+          124
+        ]
+      ],
+      "raw": "WSCI34 ZSSS 170703\nZSHA SIGMET 4 VALID 170730/171130 ZSSS-\nZSHA SHANGHAI FIR SEV ICE FCST\nS OF N32 FL060/270\nMOV E 20KMH NC="
+    },
+    {
+      "id": "SBCW CURITIBA 5",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 15000,
+      "top": 24000,
+      "from": 1797492600,
+      "to": 1797507000,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -27.473,
+          -44.364
+        ],
+        [
+          -27.449,
+          -44.344
+        ],
+        [
+          -21.467,
+          -43.233
+        ],
+        [
+          -22.65,
+          -44.15
+        ],
+        [
+          -22.083,
+          -45.2
+        ],
+        [
+          -22.8,
+          -45.767
+        ],
+        [
+          -23.233,
+          -45.867
+        ],
+        [
+          -23.633,
+          -46.65
+        ],
+        [
+          -23.117,
+          -47.567
+        ],
+        [
+          -22.85,
+          -48.367
+        ],
+        [
+          -22.35,
+          -49.92
+        ],
+        [
+          -22.112,
+          -50.085
+        ],
+        [
+          -21.217,
+          -50.767
+        ],
+        [
+          -21.417,
+          -51.233
+        ],
+        [
+          -22.433,
+          -50.367
+        ],
+        [
+          -25.467,
+          -47.2
+        ],
+        [
+          -27.473,
+          -44.364
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 170725\nSBCW SIGMET 5 VALID 170730/171130 SBCW - SBCW CURITIBA FIR SEV ICE FCST WI S2128 W04314 - S2239 W04409 - S2205 W04512 - S2248 W04546 - S2314 W04552 - S2338 W04639 - S2307 W04734 - S2220 W04955 - S2113 W05046 - S2125 W05114 - S2226 W05022 - S2528 W04712 - S2729 W04421 - S2128 W04314 FL150/240 STNR NC="
+    },
+    {
+      "id": "SBCW CURITIBA 6",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 15000,
+      "top": 24000,
+      "from": 1797492600,
+      "to": 1797507000,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -26.971,
+          -43.931
+        ],
+        [
+          -27.449,
+          -44.344
+        ],
+        [
+          -21.467,
+          -43.233
+        ],
+        [
+          -20.905,
+          -44.258
+        ],
+        [
+          -20.54,
+          -43.96
+        ],
+        [
+          -20.305,
+          -43.62
+        ],
+        [
+          -20.35,
+          -43.45
+        ],
+        [
+          -20.45,
+          -43.433
+        ],
+        [
+          -21,
+          -43.433
+        ],
+        [
+          -21.317,
+          -40.533
+        ],
+        [
+          -21.25,
+          -40.55
+        ],
+        [
+          -21.267,
+          -40.5
+        ],
+        [
+          -23.333,
+          -39.35
+        ],
+        [
+          -23.34,
+          -39.343
+        ],
+        [
+          -25.717,
+          -42.408
+        ],
+        [
+          -26.75,
+          -43.75
+        ],
+        [
+          -26.971,
+          -43.931
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 170725\nSBCW SIGMET 6 VALID 170730/171130 SBCW - SBCW CURITIBA FIR SEV ICE FCST WI S2729 W04421 - S2645 W04345 - S2321 W03920 - S2320 W03921 - S2116 W04030 - S2115 W04033 - S2119 W04032 - S2100 W04326 - S2027 W04326 - S2021 W04327 - S2016 W04346 - S2054 W04416 - S2128 W04314 - S2729 W04421 FL150/240 STNR NC="
+    },
+    {
+      "id": "SBAO ATLANTICO 10",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 15000,
+      "top": 24000,
+      "from": 1797492600,
+      "to": 1797507000,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -26.971,
+          -43.931
+        ],
+        [
+          -26.753,
+          -43.742
+        ],
+        [
+          -34,
+          -23.204
+        ],
+        [
+          -34,
+          -32.315
+        ],
+        [
+          -31.483,
+          -36.3
+        ],
+        [
+          -28.883,
+          -42.383
+        ],
+        [
+          -27.483,
+          -44.35
+        ],
+        [
+          -26.971,
+          -43.931
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 170725\nSBAO SIGMET 10 VALID 170730/171130 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S2645 W04345 - S2729 W04421 - S2853 W04223 - S3129 W03618 - S3541 W02939 - S3542 W02854 - S3531 W02341 - S3511 W01951 - S2645 W04345 FL150/240 STNR NC="
+    },
+    {
+      "id": "SBAO ATLANTICO 9",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 15000,
+      "top": 24000,
+      "from": 1797492600,
+      "to": 1797507000,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -25.717,
+          -42.408
+        ],
+        [
+          -26.75,
+          -43.74
+        ],
+        [
+          -26.753,
+          -43.742
+        ],
+        [
+          -34,
+          -23.204
+        ],
+        [
+          -34,
+          -19.818
+        ],
+        [
+          -32.067,
+          -19.767
+        ],
+        [
+          -31.183,
+          -22.483
+        ],
+        [
+          -30.183,
+          -26.083
+        ],
+        [
+          -30.167,
+          -27.6
+        ],
+        [
+          -29.433,
+          -30.1
+        ],
+        [
+          -27.883,
+          -34.267
+        ],
+        [
+          -27.067,
+          -36.05
+        ],
+        [
+          -26.967,
+          -36.167
+        ],
+        [
+          -26.867,
+          -36.233
+        ],
+        [
+          -27.25,
+          -36.633
+        ],
+        [
+          -26.133,
+          -38.117
+        ],
+        [
+          -25.767,
+          -37.717
+        ],
+        [
+          -25.117,
+          -38.583
+        ],
+        [
+          -23.35,
+          -39.333
+        ],
+        [
+          -25.717,
+          -42.408
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 170725\nSBAO SIGMET 9 VALID 170730/171130 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S3511 W01951 - S3204 W01946 - S3111 W02229 - S3011 W02605 - S3010 W02736 - S2926 W03006 - S2753 W03416 - S2704 W03603 - S2658 W03610 - S2652 W03614 - S2715 W03638 - S2608 W03807 - S2546 W03743 - S2546 W03743 - S2507 W03835 - S2321 W03920 - S2645 W04345 - S3511 W01951 FL150/240 STNR NC="
+    },
+    {
+      "id": "SBBS BRASILIA 7",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 15000,
+      "top": 24000,
+      "from": 1797492600,
+      "to": 1797507000,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -22.112,
+          -50.085
+        ],
+        [
+          -21.197,
+          -50.72
+        ],
+        [
+          -20.917,
+          -50.033
+        ],
+        [
+          -21.267,
+          -48.8
+        ],
+        [
+          -22.75,
+          -47.017
+        ],
+        [
+          -22.683,
+          -46.55
+        ],
+        [
+          -23.386,
+          -46.207
+        ],
+        [
+          -23.62,
+          -46.64
+        ],
+        [
+          -23.1,
+          -47.59
+        ],
+        [
+          -22.85,
+          -48.367
+        ],
+        [
+          -22.333,
+          -49.917
+        ],
+        [
+          -22.112,
+          -50.085
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 170725\nSBBS SIGMET 7 VALID 170730/171130 SBBS - SBBS BRASILIA FIR SEV ICE FCST WI S2113 W05046 - S2220 W04955 - S2307 W04734 - S2338 W04639 - S2314 W04552 - S2324 W04612 - S2241 W04633 - S2245 W04701 - S2116 W04848 - S2055 W05002 - S2113 W05046 FL150/240 STNR NC="
     }
   ],
   "vaac_active": [
