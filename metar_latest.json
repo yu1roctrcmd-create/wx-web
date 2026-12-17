@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-17T19:08Z",
+  "updated_utc": "2026-12-17T19:18Z",
   "metar": {
     "RJAA": "METAR RJAA 171730Z AUTO 26003KT 220V300 0300 R16R/0650N R16L/0550N FG OVC000 06/05 Q1011 NOSIG",
-    "PANC": "SPECI PANC 171711Z 01009KT 9SM -SN BKN049 OVC070 M03/M08 A2864 RMK AO2 FZRAE11SNB11 P0000 I1000 T10281078 $",
+    "PANC": "SPECI PANC 171736Z 34004KT 10SM FEW050 SCT060 BKN110 M03/M08 A2863 RMK AO2 FZRAE11SNB11E26 P0000 I1000 T10281083 $",
     "PAFA": "METAR PAFA 171753Z 05005KT 10SM OVC100 M11/M14 A2896 RMK AO2 SLP820 T11111139 11106 21128 56006 $",
     "PAED": "METAR PAED 171755Z 06006KT 10SM FEW050 SCT060 M05/M08 A2861 RMK AO2A RASNB1646RASNE22 SLP687 P0000 60000 4/011 T10511079 11025 21051 53002 $",
     "KSEA": "METAR KSEA 171753Z 17006KT 10SM BKN037 BKN050 OVC100 08/06 A3026 RMK AO2 SLP255 60000 T00780056 10083 20061 51019",
@@ -10,7 +10,7 @@
     "ZSSS": "METAR ZSSS 171730Z 04002MPS CAVOK 05/M00 Q1030 NOSIG",
     "RJFR": "METAR RJFR 171800Z AUTO 26009KT 9999 FEW035 11/05 Q1024",
     "VHHH": "METAR VHHH 171730Z 34013KT 9999 -RA FEW007 SCT012 19/17 Q1018 NOSIG",
-    "RCTP": "SPECI RCTP 171717Z 04022KT 9999 FEW012 SCT025 BKN080 20/19 Q1019 NOSIG RMK A3010",
+    "RCTP": "METAR RCTP 171730Z 04020KT 9999 FEW012 SCT025 BKN080 20/19 Q1019 NOSIG RMK A3010",
     "ZGSZ": "METAR ZGSZ 171730Z 36004MPS 9999 OVC016 16/12 Q1018 NOSIG",
     "WSSS": "METAR WSSS 171730Z 33004KT 290V360 9999 FEW016 BKN160 27/25 Q1010 NOSIG",
     "WMKK": "METAR WMKK 171730Z VRB02KT 9999 FEW017CB 28/25 Q1009 NOSIG",
@@ -24,12 +24,12 @@
     "KONT": "METAR KONT 171753Z 00000KT 10SM CLR 17/M03 A3014 RMK AO2 SLP202 T01671033 10167 20067 52007",
     "KSFO": "METAR KSFO 171756Z 00000KT 10SM FEW005 OVC008 11/09 A3030 RMK AO2 SLP259 T01110094 10111 20100 51005 $",
     "KOAK": "METAR KOAK 171753Z 17006KT 10SM FEW008 11/09 A3030 RMK AO2 SLP261 T01110089 10122 20072 51004",
-    "KMHR": "METAR KMHR 171715Z AUTO 00000KT 10SM CLR 06/06 A3029 RMK AO2 T00580057 $",
+    "KMHR": "METAR KMHR 171735Z AUTO 00000KT 10SM CLR 08/05 A3029 RMK AO2 T00760054 $",
     "KDFW": "METAR KDFW 171753Z 33006KT 10SM FEW250 11/00 A3035 RMK AO2 SLP277 T01110000 10111 20039 50006",
     "KIAH": "METAR KIAH 171753Z 34006KT 10SM FEW250 16/04 A3033 RMK AO2 SLP271 T01560039 10156 20067 58005",
     "KORD": "SPECI KORD 171719Z 29006KT 2 1/2SM -SN BR BKN008 OVC016 01/M01 A2994 RMK AO2 P0000 T00061011",
     "KJFK": "METAR KJFK 171751Z 19006KT 10SM FEW250 06/M03 A3025 RMK AO2 SLP242 T00611033 10067 20017 56020",
-    "KRFD": "SPECI KRFD 171714Z 31008KT 7SM FEW009 BKN031 OVC043 M01/M02 A2999 RMK AO2 SNE13 P0000 T10061017 $",
+    "KRFD": "METAR KRFD 171754Z 33006KT 7SM FEW009 FEW042 OVC065 01/M02 A2999 RMK AO2 SNE13 SLP164 4/001 P0000 60005 T00061017 10006 21017 50006 $",
     "KIND": "SPECI KIND 171735Z 22007KT 10SM OVC008 03/01 A2998 RMK AO2 SNE08 P0000 T00280011",
     "KDTW": "SPECI KDTW 171740Z 17008KT 4SM -SN BR BKN017 BKN055 OVC085 01/M01 A3000 RMK AO2 P0000 T00061011",
     "KMSP": "SPECI KMSP 171745Z 33011G22KT 10SM SCT019 BKN033 OVC060 01/M03 A3005 RMK AO2 T00111028",
@@ -55,7 +55,7 @@
     "UBBB": "METAR UBBB 171730Z 33028G40KT 9999 -RA FEW013 OVC022 05/02 Q1024 NOSIG",
     "UTAA": "METAR UTAA 171800Z 33006KT 9999 FEW050CB BKN050 OVC100 03/00 Q1016 R88/CLRD70 NOSIG",
     "UACC": "METAR UACC 171730Z 08003MPS 3000 FU NSC M24/M26 Q1040 NOSIG RMK QFE748/0997",
-    "UAAA": "SPECI UAAA 171711Z VRB01MPS 1200 R23L/P2000 BR OVC003 M12/M14 Q1030 NOSIG RMK QBB100",
+    "UAAA": "METAR UAAA 171730Z 29002MPS 1300 R23L/P2000 BR OVC003 M12/M14 Q1030 TEMPO 0200 FZFG VV002 RMK QBB100",
     "UZTT": "METAR UZTT 171730Z VRB02KT 2900 BR NSC M02/M04 Q1022 NOSIG",
     "ZWWW": "METAR ZWWW 171730Z 00000MPS 0800 R26L/1800D R26R/P2000D -SN FZFG SCT009 M18/M20 Q1043 NOSIG",
     "ZLXY": "METAR ZLXY 171800Z 30002MPS 260V330 5000 -SN BR OVC050 00/M01 Q1033 NOSIG",
@@ -109,7 +109,7 @@
     "CYEG": "TAF CYEG 171740Z 1718/1818 VRB03KT P6SM SCT060 SCT200 TEMPO 1718/1720 BKN060 FM172000 24006KT P6SM SKC BECMG 1722/1724 16010KT FM180100 16010KT P6SM SCT080 SCT180 FM181000 20010KT P6SM SKC FM181500 24010KT P6SM SCT100 SCT180 RMK NXT FCST BY 172100Z",
     "EHAM": "TAF EHAM 171703Z 1718/1824 15007KT CAVOK BECMG 1718/1722 BKN015 PROB30 1720/1802 4000 BR FEW004 BKN005 BECMG 1803/1806 16012KT 9999 NSW SCT018 BKN020 TEMPO 1820/1824 7000 -RA SCT012 BKN015",
     "EBBR": "TAF EBBR 171700Z 1718/1824 14005KT 9999 BKN030 PROB30 TEMPO 1718/1721 BKN014 BECMG 1800/1802 SCT008 BKN012 BECMG 1808/1810 BKN025",
-    "EDDF": "TAF EDDF 171700Z 1718/1824 07004KT 9999 BKN025 OVC030 BECMG 1722/1801 NSC",
+    "EDDF": "TAF AMD EDDF 171910Z 1719/1824 07004KT 9999 SCT040 PROB30 TEMPO 1719/1806 BKN035",
     "EDFH": "TAF EDFH 171700Z 1718/1818 15010G20KT 6000 BKN015 TEMPO 1718/1807 2000 -RADZ BKN001 PROB30 TEMPO 1814/1818 3000 -SHRA BKN010TCU",
     "EDDL": "TAF EDDL 171700Z 1718/1824 14006KT 9999 BKN020 TEMPO 1718/1721 BKN014 BECMG 1719/1722 15012KT",
     "EDDK": "TAF EDDK 171700Z 1718/1824 11004KT 9999 BKN040 BECMG 1718/1721 13009KT",
@@ -150,92 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "SAVF COMODORO RIVADAVIA B1",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 8000,
-      "top": 18000,
-      "from": 1797520440,
-      "to": 1797534840,
-      "dir": "NE",
-      "spd": "8",
-      "coords": [
-        [
-          -41.898,
-          -71.788
-        ],
-        [
-          -42.1,
-          -71.75
-        ],
-        [
-          -42.18,
-          -71.92
-        ],
-        [
-          -42.17,
-          -71.932
-        ],
-        [
-          -42.267,
-          -71.983
-        ],
-        [
-          -43.1,
-          -71.902
-        ],
-        [
-          -43.1,
-          -71.9
-        ],
-        [
-          -43.17,
-          -71.75
-        ],
-        [
-          -43.264,
-          -71.743
-        ],
-        [
-          -43.367,
-          -71.633
-        ],
-        [
-          -44.317,
-          -71.367
-        ],
-        [
-          -44.617,
-          -68.6
-        ],
-        [
-          -42.85,
-          -66.017
-        ],
-        [
-          -40.233,
-          -66.2
-        ],
-        [
-          -41.567,
-          -70.367
-        ],
-        [
-          -41.967,
-          -70.967
-        ],
-        [
-          -41.7,
-          -71.683
-        ],
-        [
-          -41.898,
-          -71.788
-        ]
-      ],
-      "raw": "WSAG31 SAVC 171514\nSAVF SIGMET B1 VALID 171514/171914 SAVC-\nSAVF COMODORO RIVADAVIA FIR SEV ICE FCST AT 1514Z\nWI S4014 W06612 - S4251 W06601 - S4437 W06836 - S4419 W07122 - S4322 W07138 - S4307 W07154 - S4216 W07159 - S4142 W07141 - S4158 W07058 - S4134 W07022 - S4014 W06612 FL080/180 MOV NE 08KT NC="
-    },
     {
       "id": "SBRE RECIFE 25",
       "src": "isigmet",
@@ -1825,6 +1739,168 @@
         ]
       ],
       "raw": "WSRS31 RUMA 171730\nUUWV SIGMET 5 VALID 171800/172100 UUWV-\nUUWV MOSCOW FIR SEV ICE (FZRA) FCST NW OF LINE N5811 E04650 - N5025\nE03728 AND SE OF LINE N5845 E04126 - N5203 E03406 SFC/FL100 MOV SE\n20KMH NC="
+    },
+    {
+      "id": "SAVF COMODORO RIVADAVIA B2",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": null,
+      "top": 20000,
+      "from": 1797534840,
+      "to": 1797549240,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -41.552,
+          -70.568
+        ],
+        [
+          -41.57,
+          -70.58
+        ],
+        [
+          -41.596,
+          -70.624
+        ],
+        [
+          -41.8,
+          -70.883
+        ],
+        [
+          -41.95,
+          -71.767
+        ],
+        [
+          -41.975,
+          -71.774
+        ],
+        [
+          -42.1,
+          -71.75
+        ],
+        [
+          -42.133,
+          -71.82
+        ],
+        [
+          -42.983,
+          -72.067
+        ],
+        [
+          -43.086,
+          -72.04
+        ],
+        [
+          -43.1,
+          -71.9
+        ],
+        [
+          -43.17,
+          -71.75
+        ],
+        [
+          -43.31,
+          -71.74
+        ],
+        [
+          -43.32,
+          -71.9
+        ],
+        [
+          -43.44,
+          -71.94
+        ],
+        [
+          -43.52,
+          -71.78
+        ],
+        [
+          -43.62,
+          -71.69
+        ],
+        [
+          -43.84,
+          -71.75
+        ],
+        [
+          -43.93,
+          -71.63
+        ],
+        [
+          -44.06,
+          -71.76
+        ],
+        [
+          -44.072,
+          -71.784
+        ],
+        [
+          -44.333,
+          -71.717
+        ],
+        [
+          -44.4,
+          -71.701
+        ],
+        [
+          -44.4,
+          -71.48
+        ],
+        [
+          -44.43,
+          -71.21
+        ],
+        [
+          -44.53,
+          -71.12
+        ],
+        [
+          -44.59,
+          -71.2
+        ],
+        [
+          -44.75,
+          -71.24
+        ],
+        [
+          -44.8,
+          -71.34
+        ],
+        [
+          -44.74,
+          -71.5
+        ],
+        [
+          -44.776,
+          -71.616
+        ],
+        [
+          -44.917,
+          -71.583
+        ],
+        [
+          -43.7,
+          -69.033
+        ],
+        [
+          -42.233,
+          -66.4
+        ],
+        [
+          -40.217,
+          -65.617
+        ],
+        [
+          -41.25,
+          -70.183
+        ],
+        [
+          -41.552,
+          -70.568
+        ]
+      ],
+      "raw": "WSAG31 SAVC 171914\nSAVF SIGMET B2 VALID 171914/172314 SAVC-\nSAVF COMODORO RIVADAVIA FIR SEV ICE FCST AT 1914Z\nWI S4455 W07135 - S4342 W06902 - S4214 W06624 - S4013 W06537 - S4115 W07011 - S4148 W07053 - S4157 W07146 - S4259 W07204 - S4420 W07143 - S4455 W07135 TOP FL200 STNR NC="
     }
   ],
   "vaac_active": [],
