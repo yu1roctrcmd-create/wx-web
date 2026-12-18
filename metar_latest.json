@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T06:08Z",
+  "updated_utc": "2026-12-18T06:38Z",
   "metar": {
     "RJAA": "METAR RJAA 180430Z 31012KT 280V340 9999 FEW030 17/01 Q1014 NOSIG",
     "PANC": "METAR PANC 180453Z 02007KT 10SM CLR M02/M07 A2875 RMK AO2 SLP737 T10221072",
@@ -78,7 +78,7 @@
     "RJAA": "TAF RJAA 180505Z 1806/1912 33008KT 9999 FEW030 BECMG 1903/1906 09006KT BECMG 1909/1912 01006KT",
     "PANC": "TAF PANC 180533Z 1806/1912 36007KT P6SM SCT060 BKN120 FM181200 36005KT P6SM FEW045 BKN080 PROB30 1814/1819 5SM -SHSN BKN030",
     "PAFA": "TAF PAFA 180530Z 1806/1912 23005KT P6SM -SHSN SCT025 OVC035 FM180900 23005KT 3SM -SN BR SCT015 OVC025 FM181800 27003KT P6SM SCT015 OVC025 FM190000 36003KT P6SM SCT020 OVC035",
-    "PAED": "TAF PAED 172200Z 1722/1904 05006KT 9999 FEW010 SCT035 BKN120 QNH2865INS BECMG 1816/1817 02006KT 4800 -SN BR SCT010 BKN015 BKN050 640159 QNH2901INS BECMG 1821/1822 03009KT 3600 BR BKN010 OVC030 640109 QNH2924INS TXM04/1801Z TNM09/1813Z",
+    "PAED": "TAF PAED 180600Z 1806/1912 36006KT 9999 FEW055 BKN080 OVC120 QNH2875INS BECMG 1816/1817 36006KT 8000 -SN SCT008 BKN015 OVC025 620208 QNH2918INS BECMG 1823/1824 36006KT 6000 BR VCSH BKN008 OVC015 610208 QNH2927INS BECMG 1904/1905 36006KT 4800 -SN BKN005 BKN008 OVC015 620109 QNH2934INS TXM04/1823Z TNM09/1906Z",
     "KSEA": "TAF KSEA 180520Z 1806/1912 18014G24KT P6SM -RA OVC025 FM180800 17013G22KT 5SM -RA BR OVC017 FM181200 20012KT P6SM -SHRA OVC022 FM181900 21010KT P6SM VCSH BKN035 FM190400 20012KT 6SM -RA BR OVC022",
     "ZSPD": "TAF ZSPD 180312Z 1806/1912 02007MPS 5000 -RA BR BKN015 TX09/1806Z TX09/1906Z TN05/1822Z",
     "ZSSS": "TAF ZSSS 180312Z 1806/1912 03004MPS 3500 -RA BR BKN015 TX09/1806Z TX09/1906Z TN04/1822Z",
@@ -833,40 +833,6 @@
       "raw": "WSRS31 RUMA 180353\nUUWV SIGMET 2 VALID 180430/180800 UUWV-\nUUWV MOSCOW FIR SEV ICE (FZRA) FCST S OF N5150 AND W OF E04044\nSFC/FL100 MOV SE 20KMH NC="
     },
     {
-      "id": "ENOR POLARIS F03",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 3000,
-      "from": 1797568560,
-      "to": 1797575400,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          59.333,
-          8.8
-        ],
-        [
-          60.283,
-          10.717
-        ],
-        [
-          59.733,
-          11.883
-        ],
-        [
-          58.883,
-          9.85
-        ],
-        [
-          59.333,
-          8.8
-        ]
-      ],
-      "raw": "WSNO31 ENMI 180435\nENOR SIGMET F03 VALID 180436/180630 ENMI-\nENOR POLARIS FIR SEV ICE (FZRA) FCST WI N5920 E00848 - N6017 E01043 -\nN5944 E01153 - N5853 E00951 - N5920 E00848 SFC/3000FT STNR NC="
-    },
-    {
       "id": "ZHWH WUHAN 2",
       "src": "isigmet",
       "qual": "SEV",
@@ -1207,40 +1173,6 @@
       "raw": "WSAG31 SABE 180512\nSAVF SIGMET A1 VALID 180512/180912 SABE-\nSAVF COMODORO RIVADAVIA FIR SEV ICE FCST AT 0512Z\nWI S4710 W07151 - S4213 W05846 - S4046 W06150 - S4347 W07140 - S4710\nW07151 FL090/170 STNR NC="
     },
     {
-      "id": "CZEG EDMONTON B1",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 5000,
-      "from": 1797570900,
-      "to": 1797585300,
-      "dir": "ENE",
-      "spd": "20",
-      "coords": [
-        [
-          55.703,
-          -118.001
-        ],
-        [
-          56.264,
-          -116.899
-        ],
-        [
-          55.097,
-          -114.999
-        ],
-        [
-          54.536,
-          -116.101
-        ],
-        [
-          55.703,
-          -118.001
-        ]
-      ],
-      "raw": "WSCN02 CWAO 180515\nCZEG SIGMET B1 VALID 180515/180915 CWEG-\nCZEG EDMONTON FIR SEV ICE (FZRA) FCST WI 50NM WID LINE BTN N5559 W11727 - N5449\nW11533 SFC/FL050 MOV ENE 20KT NC="
-    },
-    {
       "id": "LIMM MILANO 1",
       "src": "isigmet",
       "qual": "SEV",
@@ -1551,6 +1483,130 @@
         ]
       ],
       "raw": "WSCI36 ZUUU 180506\nZPKM SIGMET 2 VALID 180600/181000 ZUUU- ZPKM KUNMING FIR SEV ICE\n FCST\n WI N3149 E10930-N2640 E10911-N2525 E10753-N2519 E10509-N2858\n E10247-N3145 E10403-N3149 E10930 FL050/160 STNR NC="
+    },
+    {
+      "id": "ENOR POLARIS F04",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 3000,
+      "from": 1797575400,
+      "to": 1797582600,
+      "dir": "N",
+      "spd": "5",
+      "coords": [
+        [
+          60.255,
+          12.492
+        ],
+        [
+          60.29,
+          12.48
+        ],
+        [
+          60.48,
+          12.62
+        ],
+        [
+          60.69,
+          12.42
+        ],
+        [
+          60.898,
+          12.293
+        ],
+        [
+          59.683,
+          8.617
+        ],
+        [
+          59,
+          9.967
+        ],
+        [
+          60.255,
+          12.492
+        ]
+      ],
+      "raw": "WSNO31 ENMI 180556\nENOR SIGMET F04 VALID 180630/180830 ENMI-\nENOR POLARIS FIR SEV ICE (FZRA) OBS WI N5941 E00837 - N6057 E01227 -\nN6031 E01243 - N6020 E01239 - N5900 E00958 - N5941 E00837 SFC/3000FT\nMOV N 5KT NC="
+    },
+    {
+      "id": "ULLL SANKT-PETERBURG 5",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1797575400,
+      "to": 1797584400,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          61.415,
+          29.472
+        ],
+        [
+          61.22,
+          29.17
+        ],
+        [
+          61.11,
+          28.8
+        ],
+        [
+          60.96,
+          28.65
+        ],
+        [
+          60.94,
+          28.52
+        ],
+        [
+          60.75,
+          28.15
+        ],
+        [
+          60.5,
+          27.74
+        ],
+        [
+          60.21,
+          27.31
+        ],
+        [
+          60.14,
+          26.54
+        ],
+        [
+          59.88,
+          25.85
+        ],
+        [
+          59.61,
+          27.64
+        ],
+        [
+          59.55,
+          27.815
+        ],
+        [
+          59.55,
+          27.833
+        ],
+        [
+          60.3,
+          35.083
+        ],
+        [
+          60.817,
+          35.45
+        ],
+        [
+          61.415,
+          29.472
+        ]
+      ],
+      "raw": "WSRS31 RUSP 180626\nULLL SIGMET 5 VALID 180630/180900 ULLI-\nULLL SANKT-PETERBURG FIR SEV ICE (FZRA) OBS W OF LINE N6125 E02927 -\nN6049 E03527 - N6018 E03505 - N5933 E02750 SFC/FL100 STNR NC="
     },
     {
       "id": "KKCI XRAY 1",
