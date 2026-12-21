@@ -1,90 +1,90 @@
 {
-  "updated_utc": "2026-12-21T16:38Z",
+  "updated_utc": "2026-12-21T17:08Z",
   "metar": {
-    "RJAA": "METAR RJAA 211500Z AUTO 33007KT 9999 NCD 01/M01 Q1026 NOSIG",
-    "PANC": "METAR PANC 211453Z 01004KT 10SM FEW004 M17/M19 A2975 RMK AO2 SLP079 60000 I3000 T11721189 58012 $",
-    "PAFA": "METAR PAFA 211453Z 00000KT 10SM CLR M33/M37 A2984 RMK AO2 SLP125 T13331372 58010 $",
-    "PAED": "METAR PAED 211455Z 03004KT 4SM IC BR SCT002 OVC004 M16/M19 A2974 RMK AO2A SNE30ICB30 SLP072 P0000 60000 T11591186 57009 $",
-    "KSEA": "METAR KSEA 211453Z 22009G18KT 10SM BKN012 OVC021 03/01 A2959 RMK AO2 SLP029 T00280011 51019 $",
-    "ZSPD": "METAR ZSPD 211500Z VRB01MPS CAVOK 02/M02 Q1031 NOSIG",
-    "ZSSS": "METAR ZSSS 211500Z VRB01MPS CAVOK 02/M03 Q1031 NOSIG",
-    "RJFR": "METAR RJFR 211500Z AUTO 29007KT 9999 -RA FEW020 SCT043 OVC044 09/05 Q1028",
-    "VHHH": "METAR VHHH 211500Z 08006KT 9999 FEW035 14/06 Q1025 NOSIG",
-    "RCTP": "METAR RCTP 211500Z 07013KT 9999 FEW015 SCT040 BKN060 17/12 Q1025 NOSIG RMK A3027",
-    "ZGSZ": "METAR ZGSZ 211500Z 04004MPS 9999 BKN040 12/04 Q1025 NOSIG",
-    "WSSS": "METAR WSSS 211500Z 33005KT 9999 FEW018 BKN300 28/25 Q1011 NOSIG",
-    "WMKK": "METAR WMKK 211500Z VRB02KT 7000 -RA FEW008 FEW017CB SCT028 25/24 Q1011 RETSRA NOSIG",
-    "WIDD": "METAR WIDD 211500Z 01004KT 9999 SCT014 27/25 Q1011 NOSIG",
-    "VTBS": "METAR VTBS 211500Z 04009KT 9999 FEW030 27/17 Q1015 NOSIG",
-    "VTBU": "METAR VTBU 211500Z 36006KT 8000 NSC 25/20 Q1013 NOSIG",
-    "ROAH": "METAR ROAH 211500Z AUTO 06006KT 9999 FEW038 SCT040 BKN043 17/09 Q1026",
-    "VVDN": "METAR VVDN 211500Z 35004KT 9999 SCT017 BKN036 21/16 Q1020 NOSIG",
-    "RCKH": "METAR RCKH 211500Z 35007KT 320V020 CAVOK 18/11 Q1022 NOSIG RMK A3019",
-    "KLAX": "METAR KLAX 211453Z 30004KT 10SM FEW038 SCT048 BKN075 BKN140 14/12 A2991 RMK AO2 SLP125 60001 T01440122 53009 $",
-    "KONT": "METAR KONT 211453Z 00000KT 10SM -RA FEW028 BKN037 OVC046 13/11 A2990 RMK AO2 SLP119 OVC V BKN P0000 60000 T01330111 55000 $",
-    "KSFO": "METAR KSFO 211456Z 00000KT 5SM +RA BR SCT016 BKN028 OVC035 08/06 A3000 RMK AO2 RAE06B12E31B55 SLP157 P0004 60018 T00780061 53020",
-    "KOAK": "METAR KOAK 211453Z 04004KT 7SM RA FEW024 SCT036 OVC042 07/06 A3001 RMK AO2 SLP160 P0005 60011 T00720061 53021",
-    "KMHR": "METAR KMHR 211455Z AUTO 17008KT 10SM CLR 06/05 A2993 RMK AO2 T00570052 53014 $",
-    "KDFW": "METAR KDFW 211453Z 17008KT 6SM BR OVC004 16/15 A2996 RMK AO2 SLP143 T01560150 53007",
-    "KIAH": "METAR KIAH 211453Z 08006KT 1/2SM FG OVC002 14/14 A3004 RMK AO2 SLP172 T01440139 53015",
-    "KORD": "METAR KORD 211451Z 00000KT 10SM FEW120 BKN250 02/M03 A3003 RMK AO2 SLP174 T00171028 53017",
-    "KJFK": "METAR KJFK 211451Z 28013G21KT 10SM SCT065 SCT250 10/M01 A2983 RMK AO2 SLP100 T01001011 53022",
-    "KRFD": "METAR KRFD 211454Z 00000KT 8SM FEW100 BKN250 M02/M03 A3003 RMK AO2 SLP178 I1000 I3000 T10171028 51012",
-    "KIND": "METAR KIND 211454Z 06005KT 10SM FEW060 BKN250 04/01 A3004 RMK AO2 SLP175 T00390011 51013",
-    "KDTW": "METAR KDTW 211453Z 26008KT 10SM SCT250 02/M02 A3000 RMK AO2 SLP166 T00171017 53025 $",
-    "KMSP": "METAR KMSP 211453Z 11006KT 10SM FEW140 OVC250 M01/M07 A2992 RMK AO2 SLP142 T10111067 58013",
-    "CYEG": "METAR CYEG 211500Z 05008KT 3SM -SN OVC032 M08/M10 A2957 RMK SC8 SLP062",
-    "EHAM": "METAR EHAM 211455Z 23008KT 200V260 9999 FEW010 BKN040 08/06 Q1003 NOSIG",
-    "EBBR": "METAR EBBR 211450Z 23007KT 9999 FEW014 BKN045 08/06 Q1004 NOSIG",
-    "EDDF": "METAR EDDF 211450Z AUTO 18004KT 9999 -SHRA BKN006 BKN010 OVC047 FEW///TCU 07/06 Q1006 NOSIG",
-    "EDFH": "METAR EDFH 211450Z 23003KT 190V260 9999 FEW011 BKN030 05/04 Q1006",
-    "EDDL": "METAR EDDL 211450Z AUTO 18004KT 9999 -SHRA BKN012 FEW///TCU 08/06 Q1004 TEMPO BKN009",
-    "EDDK": "METAR EDDK 211450Z AUTO 15003KT 9999 FEW047 08/05 Q1005 NOSIG",
-    "EBLG": "METAR EBLG 211450Z 19006KT 3000 -RA BR SCT004 BKN007 07/06 Q1005 TEMPO 2000 -RADZ BKN004",
-    "LSZH": "METAR LSZH 211450Z 25004KT 9999 FEW018 BKN028 06/04 Q1008 NOSIG",
-    "LIMC": "METAR LIMC 211450Z 23004KT 9999 FEW015 10/06 Q1004 NOSIG",
-    "LIRF": "METAR LIRF 211450Z 22013KT 9999 SCT030 14/07 Q1005 NOSIG",
-    "EINN": "METAR EINN 211500Z 28021G31KT 250V310 7000 -SHRA SCT018CB BKN034 07/03 Q1001 NOSIG",
-    "EGLL": "METAR EGLL 211450Z AUTO 17013KT 150V220 9999 -RA OVC012 08/07 Q0998 TEMPO RA",
-    "EGSS": "METAR EGSS 211450Z AUTO 16011KT 9999 -RA FEW019 SCT038 07/06 Q0999",
-    "EPWA": "METAR EPWA 211500Z VRB02KT 7000 SCT035 07/06 Q1007 BECMG BKN007",
-    "UHPP": "METAR UHPP 211500Z 32004MPS CAVOK M16/M22 Q1005 R34L/410262 NOSIG RMK QFE750/1000",
-    "EFHK": "METAR EFHK 211450Z 14010KT 5000 -RA FEW003 BKN004 03/03 Q1000 TEMPO 4500 DZRA",
-    "LBBG": "METAR LBBG 211500Z AUTO 20013KT 9999 NCD 16/07 Q1016 NOSIG",
-    "LTAC": "METAR LTAC 211450Z 01003KT 310V030 9999 FEW040 BKN200 05/01 Q1024 NOSIG RMK RWY21C 05003KT 020V150 RWY03L VRB01KT RWY21R 01004KT RWY03R VRB01KT RWY21L 10003KT 340V150",
-    "UBBB": "METAR UBBB 211500Z 31004KT 9999 BKN019 06/05 Q1032 NOSIG",
-    "UTAA": "METAR UTAA 211500Z 03002KT 9999 FEW033 04/02 Q1034 R88/CLRD70 NOSIG",
-    "UACC": "SPECI UACC 211444Z 03005MPS 5000 -SN SCT011 BKN030 M16/M19 Q1027 NOSIG RMK QFE739/0985",
-    "UAAA": "SPECI UAAA 211446Z 01004MPS 1300 R23L/P2000N -SHSN BR BKN003 BKN031CB OVC100 M02/M03 Q1025 NOSIG RMK QBB090",
-    "UZTT": "METAR UZTT 211500Z 31008KT 9999 OVC027 01/M06 Q1034 NOSIG",
-    "ZWWW": "METAR ZWWW 211500Z 33002MPS 2000 BR NSC M15/M17 Q1027 NOSIG",
-    "ZLXY": "METAR ZLXY 211500Z 32002MPS 8000 NSC M04/M06 Q1025 NOSIG",
-    "ZBAA": "METAR ZBAA 211500Z VRB01MPS CAVOK M08/M10 Q1027 NOSIG",
-    "ZBHH": "METAR ZBHH 211500Z 08001MPS 6000 NSC M22/M24 Q1022 NOSIG",
-    "ZSQD": "METAR ZSQD 211500Z 17002MPS 5000 BR NSC M03/M06 Q1029 NOSIG",
-    "ZMCK": "METAR ZMCK 211500Z 00000MPS CAVOK M23/M27 Q1012 NOSIG RMK QFE644.1 69",
-    "UUEE": "METAR UUEE 211500Z 16004MPS 4200 -DZ BR OVC005 02/01 Q1022 R24L/510240 R24C/510240 NOSIG",
-    "UUDD": "METAR UUDD 211500Z 15005MPS 2600 BR OVC003 00/00 Q1023 R13R/520240 NOSIG",
-    "ULLI": "METAR ULLI 211500Z 15006MPS 9999 BKN005 03/02 Q1007 R88/290050 NOSIG RMK OBST OBSC",
-    "USSS": "METAR USSS 211500Z 26003MPS CAVOK M20/M23 Q1039 R26L/420250 NOSIG RMK R26L/QFE758/1011",
-    "UNNT": "SPECI UNNT 211454Z 32002MPS 5000 -SN OVC017 M15/M16 Q1026 R25/490240 R34/////// NOSIG RMK QFE760/1013",
-    "UNKL": "METAR UNKL 211500Z 28003MPS 9000 -SHSN SCT040CB M11/M14 Q1021 R29/450242 NOSIG",
-    "UIBB": "METAR UIBB 211500Z AUTO 36002MPS 6000 // ///029/// M19/M21 Q1018 RMK QFE720/0960",
-    "UEEE": "METAR UEEE 211500Z 04001MPS 0200 0150SW R23/0750N FG VV002 M52/M56 Q1025 R23/450272 NOSIG RMK QBB080 QNH768 QFE760",
-    "UHHH": "METAR UHHH 211500Z 24005MPS 9999 -SN SCT036 M17/M20 Q1020 R88/490545 NOSIG RMK R23R/QFE758/1011 R23L/QFE758/1011",
-    "UHSS": "METAR UHSS 211500Z 00000MPS 9999 SCT025CB M17/M19 Q1019 R01/820353 NOSIG RMK MT OBSC QFE763/1018"
+    "RJAA": "METAR RJAA 211530Z AUTO 33007KT 9999 NCD 00/M01 Q1026 NOSIG",
+    "PANC": "METAR PANC 211553Z 02007KT 10SM FEW004 SCT220 M17/M19 A2974 RMK AO2 SLP075 T11671189 $",
+    "PAFA": "METAR PAFA 211553Z 00000KT 10SM CLR M33/M37 A2982 RMK AO2 SLP122 T13281367 $",
+    "PAED": "METAR PAED 211555Z 02004KT 5SM IC BR BKN003 M16/M19 A2972 RMK AO2A SLP065 PCPN VRY LGT P0000 T11601187 $",
+    "KSEA": "SPECI KSEA 211518Z 20008G21KT 10SM FEW006 BKN014 OVC021 02/01 A2959 RMK AO2 T00220011 $",
+    "ZSPD": "METAR ZSPD 211530Z VRB01MPS CAVOK 02/M03 Q1031 NOSIG",
+    "ZSSS": "METAR ZSSS 211530Z VRB01MPS CAVOK 02/M03 Q1031 NOSIG",
+    "RJFR": "METAR RJFR 211600Z AUTO 24005KT 9999 FEW050 BKN060 09/06 Q1028",
+    "VHHH": "METAR VHHH 211530Z 01007KT 9999 FEW030 14/05 Q1025 NOSIG",
+    "RCTP": "METAR RCTP 211530Z 06013KT 9999 FEW015 SCT040 BKN060 17/13 Q1025 NOSIG RMK A3027",
+    "ZGSZ": "METAR ZGSZ 211530Z 04004MPS 9999 BKN036 12/04 Q1025 NOSIG",
+    "WSSS": "METAR WSSS 211530Z 34005KT 9999 FEW018 BKN300 28/25 Q1011 NOSIG",
+    "WMKK": "METAR WMKK 211530Z VRB01KT 8000 FEW010 FEW017CB 25/24 Q1011 NOSIG",
+    "WIDD": "METAR WIDD 211530Z 01005KT 9999 SCT014 27/25 Q1011 NOSIG",
+    "VTBS": "METAR VTBS 211530Z 06006KT 9999 FEW030 26/17 Q1015 NOSIG",
+    "VTBU": "METAR VTBU 211530Z 36007KT 8000 NSC 25/20 Q1013 NOSIG",
+    "ROAH": "METAR ROAH 211530Z AUTO 05007KT 9999 FEW040 SCT044 BKN050 16/09 Q1025",
+    "VVDN": "METAR VVDN 211530Z 35004KT 9999 SCT017 BKN035 20/16 Q1020 NOSIG",
+    "RCKH": "METAR RCKH 211530Z 01005KT 330V040 CAVOK 18/12 Q1022 NOSIG RMK A3018",
+    "KLAX": "METAR KLAX 211553Z 27018G26KT 10SM FEW038 SCT060 BKN140 15/05 A2992 RMK AO2 PK WND 27027/1537 SLP130 T01500050 $",
+    "KONT": "SPECI KONT 211532Z 00000KT 10SM -RA BKN027 BKN047 OVC070 13/11 A2990 RMK AO2 RAE02B32 P0000 T01330111",
+    "KSFO": "SPECI KSFO 211519Z 22007KT 2 1/2SM -RA BR FEW009 BKN019 OVC030 08/07 A3002 RMK AO2 P0006 T00780067",
+    "KOAK": "METAR KOAK 211553Z 18003KT 7SM RA FEW022 BKN039 08/06 A3003 RMK AO2 SLP168 P0011 T00780061",
+    "KMHR": "METAR KMHR 211515Z AUTO 17009KT 10SM CLR 06/05 A2993 RMK AO2 T00560051 $",
+    "KDFW": "METAR KDFW 211553Z 18009KT 10SM BKN006 BKN012 BKN023 17/16 A2997 RMK AO2 SLP144 T01670156",
+    "KIAH": "SPECI KIAH 211525Z 10005KT 2SM BR OVC003 15/14 A3005 RMK AO2 T01500144",
+    "KORD": "METAR KORD 211551Z 02005KT 10SM FEW120 BKN250 04/M04 A3003 RMK AO2 SLP175 T00391044",
+    "KJFK": "METAR KJFK 211551Z 28016KT 10SM FEW060 FEW250 11/M01 A2984 RMK AO2 SLP104 T01061011",
+    "KRFD": "METAR KRFD 211554Z COR 19003KT 9SM BKN170 BKN200 01/M01 A3006 RMK AO2 SLP187 T00111011",
+    "KIND": "METAR KIND 211554Z 09004KT 10SM BKN250 06/01 A3006 RMK AO2 SLP183 T00610011",
+    "KDTW": "METAR KDTW 211553Z 29009KT 10SM SCT250 04/M03 A3002 RMK AO2 SLP170 T00391028 $",
+    "KMSP": "METAR KMSP 211553Z 13007KT 10SM FEW140 OVC250 00/M07 A2992 RMK AO2 SLP141 T00001072",
+    "CYEG": "SPECI CYEG 211515Z 06007KT 4SM -SN OVC033 M08/M10 A2958 RMK SC8 SLP063",
+    "EHAM": "METAR EHAM 211525Z 23008KT 9999 FEW010 BKN040 08/06 Q1002 NOSIG",
+    "EBBR": "METAR EBBR 211520Z 21007KT 9999 FEW014 BKN040 08/06 Q1004 NOSIG",
+    "EDDF": "METAR EDDF 211520Z AUTO 20003KT 9999 -SHRA FEW006 BKN012 BKN035 SCT///TCU 07/06 Q1006 TEMPO BKN006",
+    "EDFH": "METAR EDFH 211520Z 25006KT 210V280 9999 FEW023 SCT036 BKN047 05/03 Q1006",
+    "EDDL": "METAR EDDL 211520Z AUTO 19006KT 9999 -RA OVC012 08/06 Q1004 TEMPO BKN009",
+    "EDDK": "METAR EDDK 211520Z AUTO VRB01KT 9999 -RA FEW022 BKN034 BKN046 07/05 Q1005 NOSIG",
+    "EBLG": "METAR EBLG 211520Z 20007KT 3000 -RA BR SCT005 BKN028 07/06 Q1005 TEMPO BKN005",
+    "LSZH": "METAR LSZH 211520Z 24003KT 9999 FEW022 BKN030 06/04 Q1008 NOSIG",
+    "LIMC": "METAR LIMC 211520Z 23005KT CAVOK 09/06 Q1004 NOSIG",
+    "LIRF": "METAR LIRF 211520Z 23014KT 9999 SCT030 14/07 Q1005 NOSIG",
+    "EINN": "METAR EINN 211530Z 29008KT 9999 FEW018CB 06/03 Q1001 NOSIG",
+    "EGLL": "METAR EGLL 211520Z AUTO 18017G31KT 9999 -RADZ BKN011 09/07 Q0997 TEMPO 4000 RADZ BKN008",
+    "EGSS": "METAR EGSS 211520Z AUTO 15011KT 9999 -RA SCT012 BKN020 BKN037 07/06 Q0998",
+    "EPWA": "METAR EPWA 211530Z 28003KT 7000 NSC 07/06 Q1007 TEMPO 4500 BR BKN007",
+    "UHPP": "METAR UHPP 211600Z 34006MPS CAVOK M15/M21 Q1005 R34L/410262 NOSIG RMK QFE750/1000",
+    "EFHK": "METAR EFHK 211520Z 14010KT 5000 -RA SCT003 BKN004 04/03 Q1000 TEMPO 4500 DZRA",
+    "LBBG": "METAR LBBG 211530Z AUTO 20010KT 9999 NCD 15/07 Q1016 NOSIG",
+    "LTAC": "METAR LTAC 211520Z 04004KT 9999 FEW040 BKN200 02/M00 Q1024 NOSIG RMK RWY21C 03004KT RWY03L 03004KT RWY21R 01006KT RWY03R 00000KT RWY21L VRB01KT",
+    "UBBB": "METAR UBBB 211530Z 32004KT 9999 BKN020 06/05 Q1032 NOSIG",
+    "UTAA": "METAR UTAA 211600Z VRB02KT 9999 FEW032 04/03 Q1034 R88/CLRD70 NOSIG",
+    "UACC": "METAR UACC 211530Z 03005MPS 5000 -SN DRSN SCT013 BKN033 M16/M19 Q1028 NOSIG RMK QFE739/0985",
+    "UAAA": "SPECI UAAA 211510Z 01004MPS 0750 R23L/2000 -SHSN FZFG BKN003 BKN025CB OVC100 M02/M03 Q1026 NOSIG RMK QBB100",
+    "UZTT": "METAR UZTT 211530Z 30010KT 9999 -SHSN BKN030CB 01/M05 Q1034 NOSIG",
+    "ZWWW": "METAR ZWWW 211530Z 33003MPS 2000 BR NSC M16/M18 Q1027 NOSIG",
+    "ZLXY": "METAR ZLXY 211600Z VRB01MPS 8000 NSC M04/M06 Q1025 NOSIG",
+    "ZBAA": "METAR ZBAA 211530Z 06001MPS CAVOK M08/M10 Q1027 NOSIG",
+    "ZBHH": "METAR ZBHH 211600Z 08003MPS 6000 NSC M23/M25 Q1022 NOSIG",
+    "ZSQD": "METAR ZSQD 211600Z 15002MPS 120V180 5000 BR NSC M03/M05 Q1029 NOSIG",
+    "ZMCK": "METAR ZMCK 211530Z 08004MPS CAVOK M26/M30 Q1012 NOSIG RMK QFE644.3 71",
+    "UUEE": "METAR UUEE 211530Z 17005MPS 4100 -DZ BR OVC005 02/01 Q1022 R24L/510240 R24C/510240 NOSIG",
+    "UUDD": "METAR UUDD 211530Z 16007MPS 3700 BR OVC003 00/00 Q1023 R13R/520240 NOSIG",
+    "ULLI": "METAR ULLI 211530Z 15005MPS 100V180 9999 -RA BKN005 03/02 Q1007 R88/290050 NOSIG RMK OBST OBSC",
+    "USSS": "METAR USSS 211530Z 25003MPS CAVOK M20/M22 Q1039 R26L/420250 NOSIG RMK R26L/QFE758/1011",
+    "UNNT": "METAR UNNT 211530Z 34004MPS 9000 -SN BKN018 M15/M17 Q1027 R25/490240 R34/////// NOSIG RMK QFE760/1014",
+    "UNKL": "METAR UNKL 211530Z 30002MPS 9000 -SN NSC M11/M14 Q1022 R29/450242 NOSIG",
+    "UIBB": "METAR UIBB 211530Z AUTO 36002MPS 320V040 5000 // ///012/// M19/M22 Q1018 RMK MT OBSC QFE720/0960",
+    "UEEE": "METAR UEEE 211530Z 03001MPS 0150 0100NE R23/0450N FG VV002 M52/M56 Q1025 R23/450272 NOSIG RMK QBB080 QNH769 QFE760",
+    "UHHH": "METAR UHHH 211530Z 23005MPS 8000 -SN SCT026 M17/M19 Q1020 R88/490545 NOSIG RMK R23R/QFE758/1011 R23L/QFE758/1011",
+    "UHSS": "METAR UHSS 211600Z 36001MPS 9999 SCT025CB M16/M18 Q1019 R01/820353 NOSIG RMK MT OBSC QFE763/1017"
   },
   "taf": {
     "RJAA": "TAF RJAA 211105Z 2112/2218 35010KT 9999 FEW030",
     "PANC": "TAF PANC 211122Z 2112/2218 02004KT 6SM BR VCFG SCT004 SCT250 TEMPO 2112/2116 3SM -SN BR BKN004 FM212200 01009KT P6SM FEW010 BKN120 FM220600 01010G20KT P6SM OVC090 FM221400 36012G22KT P6SM VCSH SCT060 OVC080",
     "PAFA": "TAF PAFA 211136Z 2112/2218 04002KT P6SM FEW200 FM220000 04008KT P6SM SCT200",
-    "PAED": "TAF PAED 211400Z 2114/2220 03006KT 0800 -SN FZFG OVC001 620018 QNH2963INS TEMPO 2114/2118 4800 BR VCFG BKN005 BECMG 2121/2122 36012KT 9999 NSW FEW005 SCT015 BKN060 620603 520303 QNH2938INS TEMPO 2200/2204 4800 -SN BKN010 610103 BECMG 2205/2206 36010G15KT 9999 FEW015 SCT040 BKN120 530406 QNH2923INS BECMG 2211/2212 01010G15KT 9999 SCT010 BKN050 620503 530408 QNH2914INS BECMG 2216/2217 36012KT 9999 BKN010 BKN030 620103 530408 QNH2908INS TXM08/2214Z TNM18/2118Z",
+    "PAED": "TAF AMD PAED 211640Z 2116/2220 01006KT 4800 BR VCFG BKN005 BKN180 620051 QNH2963INS TEMPO 2118/2121 0400 FZFG VV001 620008 BECMG 2121/2122 36012KT 9999 NSW FEW005 SCT015 BKN060 BKN150 620603 520303 QNH2938INS TEMPO 2200/2204 4800 -SN BKN010 610103 BECMG 2205/2206 36010G15KT 9999 FEW015 SCT040 BKN120 530406 QNH2923INS BECMG 2211/2212 01010G15KT 9999 SCT010 BKN050 620503 530408 QNH2914INS BECMG 2216/2217 36012KT 9999 BKN010 BKN030 620103 530408 QNH2908INS TXM08/2214Z TNM18/2118Z",
     "KSEA": "TAF KSEA 211400Z 2114/2218 22012G19KT P6SM BKN016 BKN150 FM212000 19009KT P6SM OVC030 FM220000 16006KT P6SM BKN025 FM220600 14006KT P6SM OVC025",
     "ZSPD": "TAF ZSPD 210912Z 2112/2218 13004MPS 6000 SCT030 TX12/2206Z TN01/2122Z TN09/2218Z",
     "ZSSS": "TAF ZSSS 210912Z 2112/2218 13004MPS 6000 SCT030 TX13/2206Z TN00/2122Z TN09/2218Z",
     "RJFR": "TAF RJFR 211105Z 2112/2218 33008KT 9999 FEW010 BKN030",
-    "VHHH": "TAF VHHH 211400Z 2115/2221 03010KT 9999 FEW025 TX18/2206Z TN13/2122Z TEMPO 2204/2209 33010KT",
-    "RCTP": "TAF RCTP 211100Z 2112/2218 07013KT 9999 FEW016 BKN032 TEMPO 2118/2124 09009KT FEW010 BKN017 BECMG 2200/2202 10010KT TEMPO 2203/2209 05010KT BECMG 2209/2211 06010KT",
+    "VHHH": "TAF VHHH 211700Z 2118/2224 03010KT 9999 FEW025 TX18/2206Z TN13/2122Z TN17/2222Z TEMPO 2204/2209 33010KT",
+    "RCTP": "TAF RCTP 211700Z 2118/2224 07012KT 9999 FEW015 BKN032 BECMG 2200/2202 10010KT TEMPO 2203/2209 05010KT TEMPO 2210/2216 17005KT TEMPO 2217/2223 13005KT",
     "ZGSZ": "TAF ZGSZ 210902Z 2112/2218 03004MPS 8000 SCT035 TX11/2112Z TX17/2206Z TN09/2122Z",
     "WSSS": "TAF WSSS 211100Z 2112/2218 34008KT 9999 FEW015 SCT020 TEMPO 2206/2210 3000 TSRA FEW012CB BKN015",
     "WMKK": "TAF AMD WMKK 211333Z 2113/2218 VRB03KT 9999 FEW018 TEMPO 2114/2116 33008KT 5000 TSRA FEW017CB SCT018",
@@ -92,7 +92,7 @@
     "VTBU": "TAF VTBU 211100Z 2112/2212 36006KT 8000 NSC BECMG 2205/2207 16008KT",
     "ROAH": "TAF ROAH 211105Z 2112/2218 01016KT 9999 FEW030 SCT040 BECMG 2212/2215 07010KT",
     "VVDN": "TAF VVDN 211400Z 2115/2215 35006KT 9999 SCT017 BKN050 TEMPO 2120/2124 4000 RA BR",
-    "RCKH": "TAF RCKH 211100Z 2112/2218 01005KT 9999 FEW016 BKN032 TEMPO 2120/2202 05005KT 5000 HZ TEMPO 2203/2209 30008KT TEMPO 2209/2212 34007KT",
+    "RCKH": "TAF RCKH 211700Z 2118/2224 01005KT 9999 FEW015 BKN032 TEMPO 2120/2202 05005KT 5000 HZ TEMPO 2203/2209 30008KT TEMPO 2209/2212 34007KT TEMPO 2218/2224 05005KT",
     "KLAX": "TAF KLAX 211519Z 2115/2218 28015G23KT P6SM SCT050 BKN080 FM211800 28022G30KT P6SM SCT050 FM220200 36025G32KT P6SM SCT050 FM220600 31015G25KT P6SM SCT050 FM221000 31015KT P6SM SCT250",
     "KONT": "TAF KONT 211120Z 2112/2218 VRB05KT P6SM VCSH SCT018 TEMPO 2112/2116 5SM -SHRA BKN015 FM211600 24010G20KT P6SM SCT040 FM220000 25008KT P6SM FEW050 FM220700 VRB04KT P6SM SKC",
     "KSFO": "TAF KSFO 211459Z 2115/2218 29009KT P6SM VCSH BKN050 TEMPO 2115/2119 4SM SHRA BKN025 OVC035 FM211900 31015KT P6SM VCSH SCT050 FM212300 32023KT P6SM VCSH SCT050 FM220900 31015KT P6SM SCT050 FM221400 30012KT P6SM FEW050",
@@ -124,18 +124,18 @@
     "UHPP": "TAF UHPP 211401Z 2115/2221 36003G12MPS 9999 SCT040CB TEMPO 2120/2208 30006G14MPS",
     "EFHK": "TAF AMD EFHK 211547Z 2115/2215 14010KT 8000 -RA FEW003 BKN004 TEMPO 2115/2118 2500 DZRA BR BKN005 BECMG 2118/2120 20010KT TEMPO 2118/2201 1200 -DZ BR SCT002 OVC005 PROB30 TEMPO 2120/2123 0500 FG BECMG 2201/2203 26006KT BKN012 TEMPO 2203/2209 4000 BR BKN004 TEMPO 2212/2215 2000 BR BKN002",
     "LBBG": "TAF LBBG 211100Z 2112/2212 22020KT 9999 FEW030 TEMPO 2112/2116 23016G32KT BECMG 2117/2119 08008KT TEMPO 2203/2207 5000 RA BKN015 OVC030 BECMG 2208/2210 14018KT",
-    "LTAC": "TAF LTAC 211040Z 2112/2212 VRB02KT 8000 FEW040 BKN200 BECMG 2116/2119 4000 BR NSC PROB30 TEMPO 2122/2202 2000 PROB30 TEMPO 2202/2206 1200 BCFG BKN010 BECMG 2206/2208 9999 NSW SCT040 SCT100 PROB30 TEMPO 2208/2212 -SHRA BKN030 BKN080",
-    "UBBB": "TAF UBBB 211106Z 2112/2212 VRB04KT 9999 SCT020 TX09/2112Z TN01/2202Z TEMPO 2112/2117 03005KT 6000 SCT008 BECMG 2117/2119 4000 BR SCT008 TEMPO 2121/2202 13005KT 0800 FG BKN003 BECMG 2203/2205 12008KT TEMPO 2205/2212 16016KT",
-    "UTAA": "TAF UTAA 211045Z 2112/2212 06014KT 6000 SCT050 TX04/2209Z TNM01/2201Z BECMG 2115/2117 13014KT BKN020 SCT030CB TEMPO 2122/2204 20012KT 2000 BR BKN010",
+    "LTAC": "TAF LTAC 211640Z 2118/2218 VRB02KT 8000 FEW040 SCT200 BECMG 2118/2121 4000 BR NSC PROB30 TEMPO 2122/2202 2000 PROB30 TEMPO 2202/2206 2000 BECMG 2206/2208 9999 NSW SCT040 SCT100 PROB30 TEMPO 2210/2214 -SHRA BKN030 BKN080 BECMG 2215/2218 CAVOK",
+    "UBBB": "TAF UBBB 211702Z 2118/2218 30005KT 9999 BKN030 TX09/2210Z TN03/2202Z TEMPO 2118/2124 6000 -RA SCT008 OVC017 BECMG 2200/2202 13005KT TEMPO 2200/2206 3000 -RA BR BKN006 OVC015 TEMPO 2206/2212 15012KT",
+    "UTAA": "TAF UTAA 211645Z 2118/2218 12014KT 6000 BKN020 SCT030CB TX04/2209Z TNM01/2201Z TEMPO 2120/2204 18012KT 2000 BR BKN010 TEMPO 2106/2114 08014G24KT",
     "UACC": "TAF UACC 211100Z 2112/2212 28003MPS 6000 BKN011 BKN030 TXM17/2112Z TNM25/2201Z TEMPO 2112/2114 32005MPS 3100 -SN BKN007 TEMPO 2114/2124 36009MPS 2000 SHSN BLSN BKN005 BKN015CB BECMG 2200/2202 33004MPS TEMPO 2200/2212 3100 IC BR BKN005",
-    "UAAA": "TAF UAAA 211103Z 2112/2212 04003G08MPS 1200 -SHSN BR BKN011CB OVC020 TXM07/2208Z TNM09/2202Z TEMPO 2112/2118 26007G15MPS 0600 SHSN BLSN FZFG BKN003 OVC011CB BECMG 2118/2119 22003G08MPS TEMPO 2118/2122 28006G12MPS 0300 +SHSN FZFG BLSN BKN002 OVC011CB TEMPO 2122/2206 28005MPS 0600 SHSN FZFG BKN003 OVC011CB TEMPO 2206/2212 33003G08MPS 3100 BR",
+    "UAAA": "TAF AMD UAAA 211646Z 2117/2212 34003G08MPS 1200 -SHSN BR BKN011CB OVC020 TXM07/2208Z TNM09/2202Z TEMPO 2117/2122 28007G13MPS 0300 +SHSN BLSN FZFG BKN002 OVC011CB TEMPO 2122/2206 28005MPS 0600 SHSN FZFG BKN003 OVC011CB TEMPO 2206/2212 33003G08MPS 3100 BR",
     "UZTT": "TAF COR UZTT 211100Z 2112/2212 24010KT 5000 BR SCT020 BKN040CB TEMPO 2112/2124 32010G20KT 0800 SHSN FZFG BKN003 OVC020CB",
     "ZWWW": "TAF ZWWW 210902Z 2112/2218 36002MPS 2000 BR NSC TXM10/2209Z TNM19/2123Z TNM13/2216Z BECMG 2113/2114 18002MPS BECMG 2203/2204 34004MPS BECMG 2208/2209 1400 -SN BR BKN011 OVC020 TEMPO 2212/2218 0700 SN BKN003 OVC020",
     "ZLXY": "TAF ZLXY 210906Z 2112/2212 24003MPS 6000 NSC TX04/2207Z TNM06/2123Z",
     "ZBAA": "TAF ZBAA 210901Z 2112/2218 35004MPS CAVOK TX04/2206Z TNM10/2121Z TNM08/2218Z",
     "ZBHH": "TAF ZBHH 210908Z 2112/2212 09004MPS 2800 BR NSC TXM07/2206Z TNM25/2123Z BECMG 2202/2204 6000",
     "ZSQD": "TAF ZSQD 210902Z 2112/2212 19003MPS 3500 BR NSC TX08/2206Z TNM03/2118Z",
-    "ZMCK": "TAF ZMCK 211037Z 2112/2218 VRB02MPS 9999 SCT100 TNM30/2123Z TXM19/2207Z",
+    "ZMCK": "TAF ZMCK 211640Z 2118/2224 VRB02MPS 9999 SCT100 TNM29/2123Z TXM19/2207Z",
     "UUEE": "TAF UUEE 211409Z 2115/2215 15003MPS 3000 BR OVC004 TX03/2212Z TN00/2121Z TEMPO 2115/2203 0500 FG OVC001 TEMPO 2203/2209 2100 -RA BR OVC006 TEMPO 2209/2215 1000 BR OVC001",
     "UUDD": "TAF UUDD 211412Z 2115/2221 16005MPS 3000 BR OVC004 TX02/2209Z TN00/2121Z TEMPO 2115/2204 1000 BR OVC002 TEMPO 2204/2209 2100 -RA BR OVC006 BECMG 2209/2211 6000 NSW FEW004 OVC007",
     "ULLI": "TAF ULLI 211409Z 2115/2215 13005G10MPS 6000 BKN006 TEMPO 2115/2204 3100 -SHRA BR BKN004 BKN016CB BECMG 2116/2118 19008G13MPS TEMPO 2204/2215 25003MPS 2100 -DZ BR OVC003",
@@ -150,638 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "ZSHA SHANGHAI 6",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 18000,
-      "top": 30000,
-      "from": 1797858000,
-      "to": 1797872400,
-      "dir": "E",
-      "spd": "10",
-      "coords": [
-        [
-          32,
-          124
-        ],
-        [
-          38,
-          124
-        ],
-        [
-          38.25,
-          123
-        ],
-        [
-          38.25,
-          120
-        ],
-        [
-          37.8,
-          118.49
-        ],
-        [
-          37.46,
-          117.49
-        ],
-        [
-          36.95,
-          116.18
-        ],
-        [
-          36.67,
-          115.35
-        ],
-        [
-          35.9,
-          115.4
-        ],
-        [
-          35.14,
-          115.42
-        ],
-        [
-          34.5,
-          115.93
-        ],
-        [
-          32.57,
-          115.77
-        ],
-        [
-          32,
-          115.819
-        ],
-        [
-          32,
-          124
-        ]
-      ],
-      "raw": "WSCI34 ZSSS 211241\nZSHA SIGMET 6 VALID 211300/211700 ZSSS-\nZSHA SHANGHAI FIR SEV ICE FCST\nN OF N32 FL180/300\nMOV E 20KMH NC="
-    },
-    {
-      "id": "UATT AKTOBE 1",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 13000,
-      "from": 1797860520,
-      "to": 1797872400,
-      "dir": "NE",
-      "spd": "10",
-      "coords": [
-        [
-          50.38,
-          47.44
-        ],
-        [
-          50.29,
-          47.31
-        ],
-        [
-          50.19,
-          47.27
-        ],
-        [
-          50.07,
-          47.33
-        ],
-        [
-          49.95,
-          47.18
-        ],
-        [
-          49.88,
-          46.96
-        ],
-        [
-          49.82,
-          46.9
-        ],
-        [
-          49.33,
-          46.78
-        ],
-        [
-          49.2,
-          47.03
-        ],
-        [
-          49.06,
-          46.99
-        ],
-        [
-          48.92,
-          46.75
-        ],
-        [
-          48.41,
-          46.48
-        ],
-        [
-          48.27,
-          47.1
-        ],
-        [
-          48.09,
-          47.12
-        ],
-        [
-          47.99,
-          47.04
-        ],
-        [
-          47.87,
-          47.16
-        ],
-        [
-          47.82,
-          47.12
-        ],
-        [
-          47.68,
-          47.36
-        ],
-        [
-          47.84,
-          47.41
-        ],
-        [
-          47.74,
-          48.14
-        ],
-        [
-          47.45,
-          48.41
-        ],
-        [
-          47.41,
-          48.53
-        ],
-        [
-          47.19,
-          48.65
-        ],
-        [
-          46.77,
-          49.01
-        ],
-        [
-          46.7,
-          48.92
-        ],
-        [
-          46.69,
-          48.74
-        ],
-        [
-          46.78,
-          48.59
-        ],
-        [
-          46.66,
-          48.46
-        ],
-        [
-          46.57,
-          48.54
-        ],
-        [
-          46.55,
-          48.71
-        ],
-        [
-          46.48,
-          48.9
-        ],
-        [
-          46.4,
-          49.03
-        ],
-        [
-          46.33,
-          49.23
-        ],
-        [
-          46.18,
-          49.42
-        ],
-        [
-          45.92,
-          49.5
-        ],
-        [
-          42.86,
-          49.5
-        ],
-        [
-          42.63,
-          50.05
-        ],
-        [
-          42,
-          51.49
-        ],
-        [
-          41.76,
-          52.45
-        ],
-        [
-          42.12,
-          52.98
-        ],
-        [
-          42.34,
-          54.07
-        ],
-        [
-          41.91,
-          54.95
-        ],
-        [
-          41.23,
-          55.42
-        ],
-        [
-          41.32,
-          55.97
-        ],
-        [
-          42.93,
-          55.98
-        ],
-        [
-          44.08,
-          55.98
-        ],
-        [
-          45,
-          55.98
-        ],
-        [
-          45.38,
-          57.69
-        ],
-        [
-          45.56,
-          58.55
-        ],
-        [
-          44.8,
-          60.16
-        ],
-        [
-          45.56,
-          60.98
-        ],
-        [
-          46.2,
-          61.73
-        ],
-        [
-          46.7,
-          63.18
-        ],
-        [
-          47.16,
-          64.55
-        ],
-        [
-          47.92,
-          63.63
-        ],
-        [
-          48.63,
-          62.68
-        ],
-        [
-          49.25,
-          62.59
-        ],
-        [
-          50.04,
-          62.48
-        ],
-        [
-          50.38,
-          62.42
-        ],
-        [
-          50.97,
-          61.46
-        ],
-        [
-          50.78,
-          61.37
-        ],
-        [
-          50.66,
-          60.82
-        ],
-        [
-          50.68,
-          60.3
-        ],
-        [
-          50.74,
-          60.18
-        ],
-        [
-          50.84,
-          60.14
-        ],
-        [
-          50.84,
-          59.98
-        ],
-        [
-          50.53,
-          59.77
-        ],
-        [
-          50.47,
-          59.52
-        ],
-        [
-          50.63,
-          59.44
-        ],
-        [
-          50.66,
-          59.2
-        ],
-        [
-          50.67,
-          58.88
-        ],
-        [
-          50.89,
-          58.55
-        ],
-        [
-          50.96,
-          58.6
-        ],
-        [
-          51.05,
-          58.56
-        ],
-        [
-          51.06,
-          58.4
-        ],
-        [
-          51.15,
-          58.31
-        ],
-        [
-          51.1,
-          57.75
-        ],
-        [
-          50.91,
-          57.72
-        ],
-        [
-          50.87,
-          57.42
-        ],
-        [
-          51.1,
-          57.15
-        ],
-        [
-          51.09,
-          56.49
-        ],
-        [
-          50.88,
-          56.32
-        ],
-        [
-          50.91,
-          56.16
-        ],
-        [
-          50.72,
-          56.08
-        ],
-        [
-          50.53,
-          55.66
-        ],
-        [
-          50.66,
-          55.47
-        ],
-        [
-          50.66,
-          55.33
-        ],
-        [
-          50.8,
-          55.08
-        ],
-        [
-          50.88,
-          55.05
-        ],
-        [
-          51.03,
-          54.66
-        ],
-        [
-          50.93,
-          54.5
-        ],
-        [
-          50.89,
-          54.64
-        ],
-        [
-          50.6,
-          54.68
-        ],
-        [
-          50.52,
-          54.5
-        ],
-        [
-          50.6,
-          54.38
-        ],
-        [
-          50.85,
-          54.49
-        ],
-        [
-          50.97,
-          54.18
-        ],
-        [
-          51.1,
-          54.11
-        ],
-        [
-          51.24,
-          53.65
-        ],
-        [
-          51.39,
-          53.61
-        ],
-        [
-          51.5,
-          53.35
-        ],
-        [
-          51.47,
-          52.58
-        ],
-        [
-          51.76,
-          52.33
-        ],
-        [
-          51.59,
-          51.76
-        ],
-        [
-          51.49,
-          51.78
-        ],
-        [
-          51.45,
-          51.65
-        ],
-        [
-          51.49,
-          51.51
-        ],
-        [
-          51.47,
-          51.3
-        ],
-        [
-          51.64,
-          51.35
-        ],
-        [
-          51.68,
-          51.21
-        ],
-        [
-          51.68,
-          50.93
-        ],
-        [
-          51.74,
-          50.86
-        ],
-        [
-          51.74,
-          50.74
-        ],
-        [
-          51.63,
-          50.79
-        ],
-        [
-          51.64,
-          50.58
-        ],
-        [
-          51.47,
-          50.53
-        ],
-        [
-          51.42,
-          50.37
-        ],
-        [
-          51.3,
-          50.33
-        ],
-        [
-          51.23,
-          49.99
-        ],
-        [
-          51.1,
-          49.78
-        ],
-        [
-          51.12,
-          49.46
-        ],
-        [
-          50.96,
-          49.35
-        ],
-        [
-          50.88,
-          49.42
-        ],
-        [
-          50.83,
-          49.37
-        ],
-        [
-          50.78,
-          49.14
-        ],
-        [
-          50.6,
-          48.83
-        ],
-        [
-          50.64,
-          48.57
-        ],
-        [
-          50.48,
-          48.67
-        ],
-        [
-          50.33,
-          48.7
-        ],
-        [
-          50.02,
-          48.89
-        ],
-        [
-          49.93,
-          48.78
-        ],
-        [
-          49.81,
-          48.4
-        ],
-        [
-          49.95,
-          48.16
-        ],
-        [
-          50.11,
-          48.07
-        ],
-        [
-          50.37,
-          47.73
-        ],
-        [
-          50.45,
-          47.54
-        ],
-        [
-          50.38,
-          47.44
-        ]
-      ],
-      "raw": "WSKZ31 UATT 211342\nUATT SIGMET 1 VALID 211342/211700 UATT-\nUATT AKTOBE FIR SEV ICE (FZRA) FCST N OF N43 AND E OF E050 AND S OF\nN45 AND W OF E052 SFC/FL130 MOV NE 20KMH NC="
-    },
     {
       "id": "CZQX GANDER DOMESTIC J5",
       "src": "isigmet",
@@ -2603,6 +1971,568 @@
         ]
       ],
       "raw": "WSRS31 RURD 211618\nURRV SIGMET 6 VALID 211630/212030 URRR-\nURRV ROSTOV-NA-DONU FIR SEV ICE (FZRA) FCST NE OF LINE N5046 E04303\n- N4550 E04415 - N4605 E04926 SFC/FL100 MOV E 20KMH NC="
+    },
+    {
+      "id": "UATT AKTOBE 2",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 13000,
+      "from": 1797872400,
+      "to": 1797886800,
+      "dir": "NE",
+      "spd": "10",
+      "coords": [
+        [
+          50.38,
+          47.44
+        ],
+        [
+          50.29,
+          47.31
+        ],
+        [
+          50.19,
+          47.27
+        ],
+        [
+          50.07,
+          47.33
+        ],
+        [
+          49.95,
+          47.18
+        ],
+        [
+          49.88,
+          46.96
+        ],
+        [
+          49.82,
+          46.9
+        ],
+        [
+          49.33,
+          46.78
+        ],
+        [
+          49.2,
+          47.03
+        ],
+        [
+          49.06,
+          46.99
+        ],
+        [
+          48.92,
+          46.75
+        ],
+        [
+          48.41,
+          46.48
+        ],
+        [
+          48.27,
+          47.1
+        ],
+        [
+          48.09,
+          47.12
+        ],
+        [
+          47.99,
+          47.04
+        ],
+        [
+          47.87,
+          47.16
+        ],
+        [
+          47.82,
+          47.12
+        ],
+        [
+          47.68,
+          47.36
+        ],
+        [
+          47.84,
+          47.41
+        ],
+        [
+          47.74,
+          48.14
+        ],
+        [
+          47.45,
+          48.41
+        ],
+        [
+          47.41,
+          48.53
+        ],
+        [
+          47.19,
+          48.65
+        ],
+        [
+          46.77,
+          49.01
+        ],
+        [
+          46.7,
+          48.92
+        ],
+        [
+          46.69,
+          48.74
+        ],
+        [
+          46.78,
+          48.59
+        ],
+        [
+          46.66,
+          48.46
+        ],
+        [
+          46.57,
+          48.54
+        ],
+        [
+          46.55,
+          48.71
+        ],
+        [
+          46.48,
+          48.9
+        ],
+        [
+          46.4,
+          49.03
+        ],
+        [
+          46.33,
+          49.23
+        ],
+        [
+          46.18,
+          49.42
+        ],
+        [
+          45.92,
+          49.5
+        ],
+        [
+          42.86,
+          49.5
+        ],
+        [
+          42.63,
+          50.05
+        ],
+        [
+          42,
+          51.49
+        ],
+        [
+          41.76,
+          52.45
+        ],
+        [
+          42.12,
+          52.98
+        ],
+        [
+          42.34,
+          54.07
+        ],
+        [
+          41.91,
+          54.95
+        ],
+        [
+          41.23,
+          55.42
+        ],
+        [
+          41.32,
+          55.97
+        ],
+        [
+          42.93,
+          55.98
+        ],
+        [
+          44.08,
+          55.98
+        ],
+        [
+          45,
+          55.98
+        ],
+        [
+          45.38,
+          57.69
+        ],
+        [
+          45.56,
+          58.55
+        ],
+        [
+          44.8,
+          60.16
+        ],
+        [
+          45.56,
+          60.98
+        ],
+        [
+          46.2,
+          61.73
+        ],
+        [
+          46.7,
+          63.18
+        ],
+        [
+          47.16,
+          64.55
+        ],
+        [
+          47.92,
+          63.63
+        ],
+        [
+          48.63,
+          62.68
+        ],
+        [
+          49.25,
+          62.59
+        ],
+        [
+          50.04,
+          62.48
+        ],
+        [
+          50.38,
+          62.42
+        ],
+        [
+          50.97,
+          61.46
+        ],
+        [
+          50.78,
+          61.37
+        ],
+        [
+          50.66,
+          60.82
+        ],
+        [
+          50.68,
+          60.3
+        ],
+        [
+          50.74,
+          60.18
+        ],
+        [
+          50.84,
+          60.14
+        ],
+        [
+          50.84,
+          59.98
+        ],
+        [
+          50.53,
+          59.77
+        ],
+        [
+          50.47,
+          59.52
+        ],
+        [
+          50.63,
+          59.44
+        ],
+        [
+          50.66,
+          59.2
+        ],
+        [
+          50.67,
+          58.88
+        ],
+        [
+          50.89,
+          58.55
+        ],
+        [
+          50.96,
+          58.6
+        ],
+        [
+          51.05,
+          58.56
+        ],
+        [
+          51.06,
+          58.4
+        ],
+        [
+          51.15,
+          58.31
+        ],
+        [
+          51.1,
+          57.75
+        ],
+        [
+          50.91,
+          57.72
+        ],
+        [
+          50.87,
+          57.42
+        ],
+        [
+          51.1,
+          57.15
+        ],
+        [
+          51.09,
+          56.49
+        ],
+        [
+          50.88,
+          56.32
+        ],
+        [
+          50.91,
+          56.16
+        ],
+        [
+          50.72,
+          56.08
+        ],
+        [
+          50.53,
+          55.66
+        ],
+        [
+          50.66,
+          55.47
+        ],
+        [
+          50.66,
+          55.33
+        ],
+        [
+          50.8,
+          55.08
+        ],
+        [
+          50.88,
+          55.05
+        ],
+        [
+          51.03,
+          54.66
+        ],
+        [
+          50.93,
+          54.5
+        ],
+        [
+          50.89,
+          54.64
+        ],
+        [
+          50.6,
+          54.68
+        ],
+        [
+          50.52,
+          54.5
+        ],
+        [
+          50.6,
+          54.38
+        ],
+        [
+          50.85,
+          54.49
+        ],
+        [
+          50.97,
+          54.18
+        ],
+        [
+          51.1,
+          54.11
+        ],
+        [
+          51.24,
+          53.65
+        ],
+        [
+          51.39,
+          53.61
+        ],
+        [
+          51.5,
+          53.35
+        ],
+        [
+          51.47,
+          52.58
+        ],
+        [
+          51.76,
+          52.33
+        ],
+        [
+          51.59,
+          51.76
+        ],
+        [
+          51.49,
+          51.78
+        ],
+        [
+          51.45,
+          51.65
+        ],
+        [
+          51.49,
+          51.51
+        ],
+        [
+          51.47,
+          51.3
+        ],
+        [
+          51.64,
+          51.35
+        ],
+        [
+          51.68,
+          51.21
+        ],
+        [
+          51.68,
+          50.93
+        ],
+        [
+          51.74,
+          50.86
+        ],
+        [
+          51.74,
+          50.74
+        ],
+        [
+          51.63,
+          50.79
+        ],
+        [
+          51.64,
+          50.58
+        ],
+        [
+          51.47,
+          50.53
+        ],
+        [
+          51.42,
+          50.37
+        ],
+        [
+          51.3,
+          50.33
+        ],
+        [
+          51.23,
+          49.99
+        ],
+        [
+          51.1,
+          49.78
+        ],
+        [
+          51.12,
+          49.46
+        ],
+        [
+          50.96,
+          49.35
+        ],
+        [
+          50.88,
+          49.42
+        ],
+        [
+          50.83,
+          49.37
+        ],
+        [
+          50.78,
+          49.14
+        ],
+        [
+          50.6,
+          48.83
+        ],
+        [
+          50.64,
+          48.57
+        ],
+        [
+          50.48,
+          48.67
+        ],
+        [
+          50.33,
+          48.7
+        ],
+        [
+          50.02,
+          48.89
+        ],
+        [
+          49.93,
+          48.78
+        ],
+        [
+          49.81,
+          48.4
+        ],
+        [
+          49.95,
+          48.16
+        ],
+        [
+          50.11,
+          48.07
+        ],
+        [
+          50.37,
+          47.73
+        ],
+        [
+          50.45,
+          47.54
+        ],
+        [
+          50.38,
+          47.44
+        ]
+      ],
+      "raw": "WSKZ31 UATT 211656\nUATT SIGMET 2 VALID 211700/212100 UATT-\nUATT AKTOBE FIR SEV ICE (FZRA) FCST N OF N43 AND E OF E050 AND S OF\nN45 AND W OF E052 SFC/FL130 MOV NE 20KMH NC="
     }
   ],
   "vaac_active": [
@@ -2616,17 +2546,6 @@
       "lat": 56.65,
       "lon": 161.367,
       "text": "FVFE01 RJTD 211200\nVA ADVISORY\nDTG: 20261221/1200Z\nVAAC: TOKYO\nVOLCANO: SHEVELUCH 300270\nPSN: N5639 E16122\nAREA: RUSSIA\nSOURCE ELEV: 3283M AMSL\nADVISORY NR: 2026/434\nINFO SOURCE: HIMAWARI-9\nERUPTION DETAILS: VA CONTINUOUSLY OBS IN SATELLITE IMAGERY\nOBS VA DTG: 21/1120Z\nOBS VA CLD: SFC/FL250 N5707 E16045 - N5701 E16116 - N5650 E16111 - \nN5649 E16051 MOV NW 10KT\nFCST VA CLD +6 HR: 21/1720Z SFC/FL260 N5704 E16116 - N5701 E16101 - \nN5742 E15919 - N5843 E15739 - N5852 E15823\nFCST VA CLD +12 HR: 21/2320Z SFC/FL260 N5733 E16120 - N5720 E15936 - \nN6145 E15210 - N6155 E15305\nFCST VA CLD +18 HR: NO VA EXP\nRMK: SOME PART OF VA OBSCURED BY MET CLOUD.\nNXT ADVISORY: 20261221/1800Z="
-    },
-    {
-      "volcano": "SHEVELUCH",
-      "volcano_jp": "シベルチ",
-      "advisory_nr": "2026/433",
-      "obs_time": "2026-12-21 09:50Z",
-      "issued_time": "2026-12-21 10:41Z",
-      "text_url": "https://www.data.jma.go.jp/vaac/data/TextData/2026/20261221_30027000_0433_Text.html",
-      "lat": 56.65,
-      "lon": 161.367,
-      "text": "FVFE01 RJTD 211041\nVA ADVISORY\nDTG: 20261221/1041Z\nVAAC: TOKYO\nVOLCANO: SHEVELUCH 300270\nPSN: N5639 E16122\nAREA: RUSSIA\nSOURCE ELEV: 3283M AMSL\nADVISORY NR: 2026/433\nINFO SOURCE: HIMAWARI-9\nERUPTION DETAILS: POSS ERUPTION OBS AT 20261221/0950Z FL250 EXTD NW\nOBS VA DTG: 21/1010Z\nOBS VA CLD: SFC/FL250 N5639 E16114 - N5654 E16115 - N5654 E16125 - \nN5640 E16122 MOV NW 10KT\nFCST VA CLD +6 HR: 21/1610Z SFC/FL260 N5640 E16151 - N5408 E16312 - \nN5825 E15817 - N5835 E15905\nFCST VA CLD +12 HR: 21/2210Z SFC/FL260 N6126 E15427 - N5745 E16119 - \nN5155 E16646 - N5228 E16434 - N5705 E16001 - N6053 E15312\nFCST VA CLD +18 HR: NO VA EXP\nRMK: SOME PART OF VA OBSCURED BY MET CLOUD.\nNXT ADVISORY: 20261221/1200Z="
     }
   ],
   "vaac_tokyo": [
