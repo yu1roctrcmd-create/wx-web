@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T18:08Z",
+  "updated_utc": "2026-12-24T18:38Z",
   "metar": {
     "RJAA": "METAR RJAA 241630Z AUTO 35002KT 9999 NCD 06/03 Q1020 NOSIG",
     "PANC": "METAR PANC 241653Z 15003KT 10SM OVC090 M03/M03 A2889 RMK AO2 SLP786 I1000 T10281033 $",
@@ -101,7 +101,7 @@
     "KDFW": "TAF KDFW 241720Z 2418/2524 28013KT P6SM BKN070 FM250000 25009KT P6SM FEW250 FM250600 19009KT P6SM SKC FM251700 19018G28KT P6SM FEW250",
     "KIAH": "TAF KIAH 241720Z 2418/2524 33008KT P6SM FEW120 FM242000 30007KT P6SM SKC FM250000 VRB03KT P6SM SKC FM251700 17009KT P6SM SKC",
     "KORD": "TAF KORD 241720Z 2418/2524 23018G30KT P6SM -SHSN BKN025 OVC035 TEMPO 2418/2421 2SM -SN FM250300 25016G26KT P6SM SCT025 BKN035 FM251200 26015G23KT P6SM FEW035 FM252100 22013G20KT P6SM SCT100",
-    "KJFK": "TAF KJFK 241720Z 2418/2524 18024G39KT 2SM -RA BR OVC005 WS020/16060KT FM241900 17020G35KT 2SM -RA BR OVC005 WS020/17050KT TEMPO 2419/2421 3/4SM -RA BR OVC004 FM242100 17015G23KT 2SM -RA BR OVC005 TEMPO 2421/2501 3/4SM -RA BR OVC004 FM250100 19011KT 2SM RA BR OVC005 FM250400 28011KT 2SM RA BR OVC007 FM251000 29016G23KT 5SM -RA BR SCT007 OVC012 FM251400 28017G29KT P6SM BKN020 OVC050 FM251800 27020G30KT P6SM SCT050",
+    "KJFK": "TAF KJFK 241809Z 2418/2524 18021G33KT 1SM -RA BR OVC004 WS020/16055KT FM242100 17015G23KT 2SM -RA BR OVC005 TEMPO 2421/2501 3/4SM -RA BR OVC004 FM250100 19011KT 2SM RA BR OVC005 FM250400 28011KT 2SM RA BR OVC007 FM251000 29016G23KT 5SM -RA BR SCT007 OVC012 FM251400 28017G29KT P6SM BKN020 OVC050 FM251800 27020G30KT P6SM SCT050",
     "KRFD": "TAF KRFD 241720Z 2418/2518 24018G29KT P6SM -SHSN BKN025 OVC035 TEMPO 2418/2420 3SM -SN OVC025 FM250100 26015G23KT P6SM SCT025 BKN035 FM250800 25013G20KT P6SM FEW030",
     "KIND": "TAF KIND 241725Z 2418/2524 24023G31KT P6SM VCSH BKN040 TEMPO 2418/2421 4SM -SN OVC020 FM250000 25012G22KT P6SM OVC040 FM250300 25013G24KT P6SM SCT040 FM251600 25011G22KT P6SM SCT100",
     "KDTW": "TAF KDTW 241740Z 2418/2524 23025G37KT 6SM -SHSN BKN028 OVC035 FM242000 23019G30KT 6SM -SHSN BKN035 FM250600 24017G25KT P6SM BKN035 FM251600 24020G32KT P6SM SCT035",
@@ -150,48 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "SCCZ PUNTA ARENAS B2",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 8000,
-      "top": 16000,
-      "from": 1798121400,
-      "to": 1798135800,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -47.001,
-          -73
-        ],
-        [
-          -47.002,
-          -76
-        ],
-        [
-          -55,
-          -76
-        ],
-        [
-          -54,
-          -70
-        ],
-        [
-          -53,
-          -72
-        ],
-        [
-          -50,
-          -74
-        ],
-        [
-          -47.001,
-          -73
-        ]
-      ],
-      "raw": "WSCH31 SCCI 241408\nSCCZ SIGMET B2 VALID 241410/241810 SCCI-\nSCCZ PUNTA ARENAS FIR SEV ICE FCST WI S4700 W07600 - S4700 W07300 - \nS5000 W07400 - S5300 W07200 - S5400 W07000 - S5500 W07600 FL080/160 \nSTNR NC="
-    },
     {
       "id": "ZHWH WUHAN 7",
       "src": "isigmet",
@@ -277,40 +235,6 @@
         ]
       ],
       "raw": "WSCI45 ZHWH 241231\nZHWH SIGMET 7 VALID 241455/241855 ZHHH-\nZHWH WUHAN FIR SEV ICE FCST N OF N29 FL060/180 STNR NC="
-    },
-    {
-      "id": "NZZO AUCKLAND OCEANIC 33",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 12000,
-      "top": 28000,
-      "from": 1798124220,
-      "to": 1798138620,
-      "dir": "NE",
-      "spd": "20",
-      "coords": [
-        [
-          -45.167,
-          172.167
-        ],
-        [
-          -46.667,
-          173.833
-        ],
-        [
-          -47.333,
-          172.667
-        ],
-        [
-          -45.667,
-          171.667
-        ],
-        [
-          -45.167,
-          172.167
-        ]
-      ],
-      "raw": "WSPS21 NZKL 241454\nNZZO SIGMET 33 VALID 241457/241857 NZKL-\nNZZO AUCKLAND OCEANIC FIR SEV ICE FCST WI S4510 E17210 - S4640\nE17350 - S4720 E17240 - S4540 E17140 - S4510 E17210 FL120/280 MOV NE\n20KT NC="
     },
     {
       "id": "NZZC NEW ZEALAND 32",
@@ -835,346 +759,6 @@
         ]
       ],
       "raw": "WSKZ31 UACC 241402\nUACN SIGMET 4 VALID 241500/241900 UACC-\nUACN ASTANA FIR SEV ICE FCST N OF N49 2000/10000FT MOV NE 20KMH NC="
-    },
-    {
-      "id": "CZUL MONTREAL Q5",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 4000,
-      "from": 1798124700,
-      "to": 1798139100,
-      "dir": "NE",
-      "spd": "15",
-      "coords": [
-        [
-          48.313,
-          -66.605
-        ],
-        [
-          48.34,
-          -66.51
-        ],
-        [
-          48.3,
-          -66.19
-        ],
-        [
-          48.15,
-          -66
-        ],
-        [
-          48.01,
-          -65.93
-        ],
-        [
-          47.98,
-          -65.697
-        ],
-        [
-          48.865,
-          -62.394
-        ],
-        [
-          54.702,
-          -66.855
-        ],
-        [
-          59.658,
-          -79.137
-        ],
-        [
-          59.158,
-          -80.004
-        ],
-        [
-          55.665,
-          -80.008
-        ],
-        [
-          56.442,
-          -78.663
-        ],
-        [
-          53.031,
-          -70.212
-        ],
-        [
-          48.313,
-          -66.605
-        ]
-      ],
-      "raw": "WSCN05 CWAO 241506\nCZUL SIGMET Q5 VALID 241505/241905 CWUL-\nCZUL MONTREAL FIR SEV ICE (FZRA) FCST WI 150NM WID LINE BTN N5341 W08628 - N5803\nW07854 - N5352 W06832 - N4821 W06419 SFC/FL040 MOV NE 15KT NC="
-    },
-    {
-      "id": "CZWG WINNIPEG X1",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 4000,
-      "from": 1798124700,
-      "to": 1798139100,
-      "dir": "NE",
-      "spd": "15",
-      "coords": [
-        [
-          59.158,
-          -80.004
-        ],
-        [
-          55.665,
-          -80.008
-        ],
-        [
-          52.788,
-          -84.994
-        ],
-        [
-          54.579,
-          -87.94
-        ],
-        [
-          59.158,
-          -80.004
-        ]
-      ],
-      "raw": "WSCN03 CWAO 241506\nCZWG SIGMET X1 VALID 241505/241905 CWUL-\nCZWG WINNIPEG FIR SEV ICE (FZRA) FCST WI 150NM WID LINE BTN N5341 W08628 - N5803\nW07854 - N5352 W06832 - N4821 W06419 SFC/FL040 MOV NE 15KT NC="
-    },
-    {
-      "id": "NZZC NEW ZEALAND 33",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 12000,
-      "top": 28000,
-      "from": 1798124940,
-      "to": 1798139340,
-      "dir": "NE",
-      "spd": "20",
-      "coords": [
-        [
-          -43.333,
-          171.167
-        ],
-        [
-          -45,
-          172.333
-        ],
-        [
-          -45.5,
-          171.667
-        ],
-        [
-          -43.667,
-          170.833
-        ],
-        [
-          -43.333,
-          171.167
-        ]
-      ],
-      "raw": "WSNZ21 NZKL 241507\nNZZC SIGMET 33 VALID 241509/241909 NZKL-\nNZZC NEW ZEALAND FIR SEV ICE FCST WI S4320 E17110 - S4500 E17220 -\nS4530 E17140 - S4340 E17050 - S4320 E17110 FL120/280 MOV NE 20KT NC="
-    },
-    {
-      "id": "LOVV WIEN I01",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 6000,
-      "top": 18000,
-      "from": 1798126200,
-      "to": 1798137000,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          47.519,
-          9.573
-        ],
-        [
-          47.45,
-          9.65
-        ],
-        [
-          47.39,
-          9.64
-        ],
-        [
-          47.371,
-          9.623
-        ],
-        [
-          47.035,
-          9.791
-        ],
-        [
-          47.02,
-          9.86
-        ],
-        [
-          46.94,
-          9.86
-        ],
-        [
-          46.922,
-          9.91
-        ],
-        [
-          47.233,
-          13.567
-        ],
-        [
-          47.917,
-          13.583
-        ],
-        [
-          48.283,
-          13.15
-        ],
-        [
-          48.1,
-          12.767
-        ],
-        [
-          47.883,
-          12.983
-        ],
-        [
-          47.866,
-          12.974
-        ],
-        [
-          47.85,
-          12.99
-        ],
-        [
-          47.72,
-          12.89
-        ],
-        [
-          47.71,
-          13.03
-        ],
-        [
-          47.65,
-          13.07
-        ],
-        [
-          47.49,
-          13.04
-        ],
-        [
-          47.5,
-          12.88
-        ],
-        [
-          47.57,
-          12.78
-        ],
-        [
-          47.67,
-          12.76
-        ],
-        [
-          47.63,
-          12.52
-        ],
-        [
-          47.658,
-          12.473
-        ],
-        [
-          47.639,
-          12.183
-        ],
-        [
-          47.61,
-          12.17
-        ],
-        [
-          47.61,
-          11.94
-        ],
-        [
-          47.58,
-          11.82
-        ],
-        [
-          47.59,
-          11.62
-        ],
-        [
-          47.53,
-          11.57
-        ],
-        [
-          47.51,
-          11.41
-        ],
-        [
-          47.4,
-          11.26
-        ],
-        [
-          47.394,
-          11.155
-        ],
-        [
-          47.383,
-          11.133
-        ],
-        [
-          47.391,
-          11.107
-        ],
-        [
-          47.39,
-          11.08
-        ],
-        [
-          47.424,
-          11.001
-        ],
-        [
-          47.558,
-          10.571
-        ],
-        [
-          47.55,
-          10.45
-        ],
-        [
-          47.4,
-          10.43
-        ],
-        [
-          47.3,
-          10.31
-        ],
-        [
-          47.3,
-          10.19
-        ],
-        [
-          47.31,
-          10.19
-        ],
-        [
-          47.485,
-          10.015
-        ],
-        [
-          47.54,
-          9.95
-        ],
-        [
-          47.536,
-          9.777
-        ],
-        [
-          47.519,
-          9.573
-        ]
-      ],
-      "raw": "WSOS31 LOWW 241530\nLOVV SIGMET I01 VALID 241530/241830 LOWW-\nLOVV WIEN FIR SEV ICE FCST AT 1530Z WI N4817 E01309 - N4755 E01335 -\nN4714 E01334 - N4655 E00951 - N4731 E00933 - N4733 E00957 - N4718\nE01012 - N4736 E01026 - N4723 E01108 - N4736 E01134 - N4741 E01252 -\nN4753 E01259 - N4806 E01246 - N4817 E01309 6000FT/FL180 STNR WKN="
     },
     {
       "id": "YBBB BRISBANE W05",
@@ -2305,6 +1889,452 @@
       "raw": "WSRS31 RUMA 241736\nUUWV SIGMET 5 VALID 241800/242200 UUWV-\nUUWV MOSCOW FIR SEV ICE (FZRA) FCST E OF E03640 SFC/FL100 STNR NC="
     },
     {
+      "id": "SCCZ PUNTA ARENAS B3",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 8000,
+      "top": 16000,
+      "from": 1798135800,
+      "to": 1798150200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -53,
+          -68.63
+        ],
+        [
+          -52.64,
+          -68.63
+        ],
+        [
+          -52.35,
+          -68.45
+        ],
+        [
+          -52.3,
+          -68.45
+        ],
+        [
+          -52.24,
+          -68.82
+        ],
+        [
+          -52.14,
+          -69.21
+        ],
+        [
+          -52.13,
+          -69.49
+        ],
+        [
+          -52.01,
+          -69.95
+        ],
+        [
+          -52,
+          -70.63
+        ],
+        [
+          -51.99,
+          -71.92
+        ],
+        [
+          -51.87,
+          -71.96
+        ],
+        [
+          -51.79,
+          -72.05
+        ],
+        [
+          -51.7,
+          -72.28
+        ],
+        [
+          -51.58,
+          -72.35
+        ],
+        [
+          -51.47,
+          -72.35
+        ],
+        [
+          -51.22,
+          -72.27
+        ],
+        [
+          -51.1,
+          -72.41
+        ],
+        [
+          -51.01,
+          -72.28
+        ],
+        [
+          -50.84,
+          -72.26
+        ],
+        [
+          -50.73,
+          -72.35
+        ],
+        [
+          -50.65,
+          -72.3
+        ],
+        [
+          -50.6,
+          -72.51
+        ],
+        [
+          -50.67,
+          -72.62
+        ],
+        [
+          -50.62,
+          -72.76
+        ],
+        [
+          -50.77,
+          -73.09
+        ],
+        [
+          -50.75,
+          -73.18
+        ],
+        [
+          -50.64,
+          -73.19
+        ],
+        [
+          -50.57,
+          -73.26
+        ],
+        [
+          -50.36,
+          -73.27
+        ],
+        [
+          -50.23,
+          -73.37
+        ],
+        [
+          -50.14,
+          -73.53
+        ],
+        [
+          -50.01,
+          -73.48
+        ],
+        [
+          -49.92,
+          -73.57
+        ],
+        [
+          -49.76,
+          -73.47
+        ],
+        [
+          -49.68,
+          -73.55
+        ],
+        [
+          -49.61,
+          -73.52
+        ],
+        [
+          -49.53,
+          -73.59
+        ],
+        [
+          -49.31,
+          -73.46
+        ],
+        [
+          -49.3,
+          -73.15
+        ],
+        [
+          -49.21,
+          -73.18
+        ],
+        [
+          -49.06,
+          -73.08
+        ],
+        [
+          -48.96,
+          -72.95
+        ],
+        [
+          -48.95,
+          -72.81
+        ],
+        [
+          -48.79,
+          -72.59
+        ],
+        [
+          -48.49,
+          -72.6
+        ],
+        [
+          -48.42,
+          -72.52
+        ],
+        [
+          -48.33,
+          -72.3
+        ],
+        [
+          -48.14,
+          -72.32
+        ],
+        [
+          -48.02,
+          -72.4
+        ],
+        [
+          -47.92,
+          -72.54
+        ],
+        [
+          -47.75,
+          -72.46
+        ],
+        [
+          -47.62,
+          -72.35
+        ],
+        [
+          -47.41,
+          -72.29
+        ],
+        [
+          -47.42,
+          -72.19
+        ],
+        [
+          -47.27,
+          -72.03
+        ],
+        [
+          -47.2,
+          -72.03
+        ],
+        [
+          -47.22,
+          -71.88
+        ],
+        [
+          -47.14,
+          -71.87
+        ],
+        [
+          -47.04,
+          -72
+        ],
+        [
+          -47,
+          -71.91
+        ],
+        [
+          -47.003,
+          -77
+        ],
+        [
+          -53,
+          -77
+        ],
+        [
+          -53,
+          -68.63
+        ]
+      ],
+      "raw": "WSCH31 SCCI 241807\nSCCZ SIGMET B3 VALID 241810/242210 SCCI-\nSCCZ PUNTA ARENAS FIR SEV ICE FCST E OF LINE S4700 W07700 - S5300 \nW07700 FL080/160 STNR WKN="
+    },
+    {
+      "id": "CZUL MONTREAL Q6",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 4000,
+      "from": 1798135800,
+      "to": 1798150200,
+      "dir": "NE",
+      "spd": "15",
+      "coords": [
+        [
+          51.087,
+          -62.882
+        ],
+        [
+          51.44,
+          -64
+        ],
+        [
+          53.74,
+          -64.94
+        ],
+        [
+          54.43,
+          -65.34
+        ],
+        [
+          54.692,
+          -64.949
+        ],
+        [
+          55.362,
+          -65.333
+        ],
+        [
+          59.679,
+          -77.983
+        ],
+        [
+          58.074,
+          -80.005
+        ],
+        [
+          57.379,
+          -80.006
+        ],
+        [
+          53.772,
+          -69.434
+        ],
+        [
+          49.326,
+          -66.885
+        ],
+        [
+          50.041,
+          -62.282
+        ],
+        [
+          51.087,
+          -62.882
+        ]
+      ],
+      "raw": "WSCN05 CWAO 241814\nCZUL SIGMET Q6 VALID 241810/242210 CWUL-\nCZUL MONTREAL FIR SEV ICE (FZRA) FCST WI 150NM WID LINE BTN N5838 W07918 - N5434\nW06723 - N4941 W06435 SFC/FL040 MOV NE 15KT NC="
+    },
+    {
+      "id": "CZQX GANDER DOMESTIC K1",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 4000,
+      "from": 1798135800,
+      "to": 1798150200,
+      "dir": "NE",
+      "spd": "15",
+      "coords": [
+        [
+          57.588,
+          -80.617
+        ],
+        [
+          59.679,
+          -77.983
+        ],
+        [
+          55.362,
+          -65.333
+        ],
+        [
+          50.041,
+          -62.282
+        ],
+        [
+          49.326,
+          -66.885
+        ],
+        [
+          53.772,
+          -69.434
+        ],
+        [
+          57.588,
+          -80.617
+        ]
+      ],
+      "raw": "WSCN07 CWAO 241814\nCZQX SIGMET K1 VALID 241810/242210 CWUL-\nCZQX GANDER DOMESTIC FIR SEV ICE (FZRA) FCST WI 150NM WID LINE BTN N5838 W07918\n- N5434 W06723 - N4941 W06435 SFC/FL040 MOV NE 15KT NC="
+    },
+    {
+      "id": "NZZO AUCKLAND OCEANIC 38",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 12000,
+      "top": 28000,
+      "from": 1798136940,
+      "to": 1798151340,
+      "dir": "NE",
+      "spd": "20",
+      "coords": [
+        [
+          -44.5,
+          173.167
+        ],
+        [
+          -45.5,
+          175
+        ],
+        [
+          -47,
+          173
+        ],
+        [
+          -45.667,
+          171.667
+        ],
+        [
+          -44.5,
+          173.167
+        ]
+      ],
+      "raw": "WSPS21 NZKL 241827\nNZZO SIGMET 38 VALID 241829/242229 NZKL-\nNZZO AUCKLAND OCEANIC FIR SEV ICE FCST WI S4430 E17310 - S4530\nE17500 - S4700 E17300 - S4540 E17140 - S4430 E17310 FL120/280 MOV NE\n20KT NC="
+    },
+    {
+      "id": "NZZC NEW ZEALAND 39",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 12000,
+      "top": 24000,
+      "from": 1798137180,
+      "to": 1798151580,
+      "dir": "NE",
+      "spd": "15",
+      "coords": [
+        [
+          -42.667,
+          172.333
+        ],
+        [
+          -43.333,
+          172.333
+        ],
+        [
+          -44.333,
+          173.167
+        ],
+        [
+          -44.667,
+          172.833
+        ],
+        [
+          -43.5,
+          171.667
+        ],
+        [
+          -42.667,
+          172.333
+        ]
+      ],
+      "raw": "WSNZ21 NZKL 241831\nNZZC SIGMET 39 VALID 241833/242233 NZKL-\nNZZC NEW ZEALAND FIR SEV ICE FCST WI S4240 E17220 - S4320 E17220 -\nS4420 E17310 - S4440 E17250 - S4330 E17140 - S4240 E17220 FL120/240\nMOV NE 15KT NC="
+    },
+    {
       "id": "KKCI NOVEMBER 1",
       "src": "airsigmet",
       "qual": "SEV",
@@ -2451,6 +2481,18 @@
   "vaac_toulouse": [
     {
       "vaac": "TOULOUSE",
+      "volcano": "TERCEIRA 382050",
+      "psn": "N3843 W02719",
+      "lat": 38.717,
+      "lon": -27.317,
+      "status": "EXER",
+      "issued": "2026-12-09T12:45:03Z",
+      "text": "VA ADVISORY\nSTATUS: EXER\nDTG: 20261209/1245Z\nVAAC: TOULOUSE\nVOLCANO: TERCEIRA 382050\nPSN: N3843 W02719\nAREA: AZORES-TERCEIRA RIFT VOLCANIC PROVINCE\nSOURCE ELEV: 1023M\nADVISORY NR: 2026/5\nINFO SOURCE: END OF EXERCISE VOLCAZO 26.02 \nAVIATION COLOUR CODE: GREEN\nERUPTION DETAILS: ERUPTION AT 20261209/0630Z END OF EXERCISE  VOLCAZO 26.02 \nOBS VA DTG: 09/1245Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL030 180/20KT \nFCST VA CLD +6 HR: 09/1845Z NO VA EXP\nFCST VA CLD +12 HR: 10/0045Z NO VA EXP\nFCST VA CLD +18 HR: 10/0645Z NO VA EXP\nRMK:  END OF VOLCAZO 2026.02  EXERCISE PLEASE DISREGARD.  EXERCISE EXERCISE EXERCISE\nNXT ADVISORY: NO FURTHER ADVISORIES=",
+      "img_url": "https://vaac.meteo.fr/advisory/2026/382050_20261209124503/382050_20261209124503_vag.png",
+      "text_url": "https://vaac.meteo.fr/advisory/2026/382050_20261209124503/382050_20261209124503/"
+    },
+    {
+      "vaac": "TOULOUSE",
       "volcano": "TENERIFE 383030",
       "psn": "N2816 W01638",
       "lat": 28.267,
@@ -2484,18 +2526,6 @@
       "text": "VA ADVISORY\nSTATUS: EXER\nDTG: 20261118/1533Z\nVAAC: TOULOUSE\nVOLCANO: VESUVIUS 211020\nPSN: N4049 E01425\nAREA: ITALIAN PENINSULA VOLCANIC PROVINCES\nSOURCE ELEV: 1281M\nADVISORY NR: 2026/4\nINFO SOURCE: EXERCISE VOLCEX26 EXERCISE\nAVIATION COLOUR CODE: GREEN\nERUPTION DETAILS: ERUPTION AT 20261118/0800Z EXERCISE VOLCEX26  EXERCISE\nOBS VA DTG: 18/1545Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL100 270/25KT\nFCST VA CLD +6 HR: 18/2145Z NO VA EXP\nFCST VA CLD +12 HR: 19/0345Z NO VA EXP\nFCST VA CLD +18 HR: 19/0945Z NO VA EXP\nRMK:  END OF EXERCISE VOLCEX PLEASE  DISREGARD. EXERCISE EXERCISE  EXERCISE\nNXT ADVISORY: NO FURTHER ADVISORIES=",
       "img_url": "https://vaac.meteo.fr/advisory/2026/211020_20261118153356/211020_20261118153356_vag.png",
       "text_url": "https://vaac.meteo.fr/advisory/2026/211020_20261118153356/211020_20261118153356/"
-    },
-    {
-      "vaac": "TOULOUSE",
-      "volcano": "ETNA 211060",
-      "psn": "N3744 E01459",
-      "lat": 37.733,
-      "lon": 14.983,
-      "status": "",
-      "issued": "2026-10-30T15:41:27Z",
-      "text": "VA ADVISORY\nDTG: 20261030/1541Z\nVAAC: TOULOUSE\nVOLCANO: ETNA 211060\nPSN: N3744 E01459\nAREA: SICILY VOLCANIC PROVINCE\nSOURCE ELEV: 3357M\nADVISORY NR: 2026/211\nINFO SOURCE: VONA, SAT IMAGERY, WEBCAM\nAVIATION COLOUR CODE: ORANGE\nERUPTION DETAILS: ERUPTION AT 20261029/0600Z NO ASH CLOUD IS PRODUCED\nOBS VA DTG: 30/1530Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL100/130 265/10KT\nFCST VA CLD +6 HR: 30/2130Z NO VA EXP\nFCST VA CLD +12 HR: 31/0330Z NO VA EXP\nFCST VA CLD +18 HR: 31/0930Z NO VA EXP\nRMK:  VA NOT DETECTABLE IN SPITE OF GOOD VISIBILITY. ASH POSSIBLE IN THE VICINITY OF THE CRATER. NO ASH CLOUD IS PRODUCED\nNXT ADVISORY: NO FURTHER ADVISORIES=",
-      "img_url": "https://vaac.meteo.fr/advisory/2026/211060_20261030154127/211060_20261030154127_vag.png",
-      "text_url": "https://vaac.meteo.fr/advisory/2026/211060_20261030154127/211060_20261030154127/"
     }
   ]
 }
