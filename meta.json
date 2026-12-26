@@ -1,0 +1,23 @@
+{
+ "now": {
+  "base": "2026122606",
+  "file": "asas.png",
+  "sha1": "70b86d889341eb22c51febe6260ed97a5f484fed",
+  "w": 2647,
+  "h": 1872
+ },
+ "ft24": {
+  "base": "2026122600",
+  "file": "fsas24.png",
+  "sha1": "c499be03fbaa908c4b97c3f868d68c47443bdbe4",
+  "w": 2647,
+  "h": 1872
+ },
+ "ft48": {
+  "base": "2026122600",
+  "file": "fsas48.png",
+  "sha1": "8706a79a9a797fede077106d8eaaa5b86fb1f5ec",
+  "w": 2647,
+  "h": 1872
+ }
+}
