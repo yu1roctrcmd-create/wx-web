@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-29T09:59Z",
+  "updated_utc": "2026-12-29T10:08Z",
   "metar": {
-    "RJAA": "METAR RJAA 290800Z 03004KT 350V050 9999 FEW030 08/03 Q1014 NOSIG",
+    "RJAA": "METAR RJAA 290830Z 03005KT 350V070 9999 FEW030 09/04 Q1014 NOSIG",
     "PANC": "METAR PANC 290853Z 34006KT 1SM R07R/4500VP6000FT -SN BR OVC002 M13/M14 A2899 RMK AO2 SNB03E35B51 SLP821 P0000 60001 I3001 T11331144 411001178 51010 $",
     "PAFA": "SPECI PAFA 290824Z 04004KT 10SM SCT006 BKN009 M32/M36 A2912 RMK AO2 T13171356 $",
     "PAED": "METAR PAED 290852Z 02005KT 1/4SM FZFG VV002 M12/M14 A2898 RMK AO2A SLP814 T11221145 410981212 52013 $",
     "KSEA": "METAR KSEA 290853Z 11007KT 10SM -RA BKN035 OVC055 06/04 A2949 RMK AO2 RAE12B36 SLP993 P0001 60005 T00610039 58017 $",
-    "ZSPD": "METAR ZSPD 290800Z 03005MPS CAVOK 09/02 Q1028 NOSIG",
-    "ZSSS": "METAR ZSSS 290800Z 07003MPS 050V110 CAVOK 11/M03 Q1028 NOSIG",
-    "RJFR": "METAR RJFR 290800Z 32009KT 9999 FEW040 BKN050 08/00 Q1025",
-    "VHHH": "METAR VHHH 290800Z 31009KT 9999 FEW035 19/06 Q1019 NOSIG",
-    "RCTP": "METAR RCTP 290800Z 03015KT 8000 -RA SCT005 BKN008 OVC020 17/16 Q1021 RERA NOSIG RMK A3016 RA AMT 2.4MM",
-    "ZGSZ": "METAR ZGSZ 290800Z 31006MPS 9999 SCT033 18/07 Q1019 NOSIG",
-    "WSSS": "METAR WSSS 290800Z 36010KT 9999 FEW018 BKN150 28/25 Q1011 NOSIG",
-    "WMKK": "METAR WMKK 290800Z 08005KT 010V150 9999 SCT018 32/25 Q1010 NOSIG",
-    "WIDD": "METAR WIDD 290800Z 02006KT 9999 SCT014 28/24 Q1011 NOSIG",
-    "VTBS": "METAR VTBS 290800Z 04008KT 330V080 9999 FEW030 31/14 Q1013 NOSIG",
-    "VTBU": "METAR VTBU 290800Z 22004KT CAVOK 32/21 Q1012 NOSIG",
-    "ROAH": "METAR ROAH 290800Z 04008KT 9999 -RA FEW032 BKN070 18/12 Q1023",
-    "VVDN": "METAR VVDN 290800Z 11004KT 070V150 CAVOK 25/18 Q1017 NOSIG",
-    "RCKH": "METAR RCKH 290800Z 34011KT 300V010 9999 FEW020 SCT058 BKN080 23/16 Q1017 NOSIG RMK A3005",
+    "ZSPD": "METAR ZSPD 290830Z 04004MPS 360V070 CAVOK 09/03 Q1028 NOSIG",
+    "ZSSS": "METAR ZSSS 290830Z 08004MPS CAVOK 10/M03 Q1028 NOSIG",
+    "RJFR": "METAR RJFR 290900Z 34010KT 9999 FEW040 BKN050 08/M01 Q1026",
+    "VHHH": "METAR VHHH 290830Z 30004KT 9999 FEW035 19/08 Q1019 NOSIG",
+    "RCTP": "METAR RCTP 290830Z 03016KT 9999 -RA FEW005 BKN008 OVC018 17/16 Q1021 NOSIG RMK A3017",
+    "ZGSZ": "METAR ZGSZ 290830Z 31005MPS CAVOK 17/08 Q1019 NOSIG",
+    "WSSS": "METAR WSSS 290830Z 35006KT 300V020 9999 FEW018 SCT150 BKN270 28/25 Q1010 NOSIG",
+    "WMKK": "METAR WMKK 290830Z 07007KT 020V140 9999 SCT018 31/24 Q1010 NOSIG",
+    "WIDD": "METAR WIDD 291000Z 36006KT 9999 BKN014 27/25 Q1011 NOSIG",
+    "VTBS": "METAR VTBS 290830Z 02008KT 350V050 CAVOK 31/15 Q1013 NOSIG",
+    "VTBU": "METAR VTBU 290830Z 22004KT CAVOK 32/21 Q1012 NOSIG",
+    "ROAH": "METAR ROAH 290830Z 03011KT 9999 -RA FEW031 BKN080 17/10 Q1023",
+    "VVDN": "METAR VVDN 290830Z VRB02KT CAVOK 25/18 Q1017 NOSIG",
+    "RCKH": "METAR RCKH 290830Z 34008KT 300V010 9999 FEW020 SCT042 BKN058 23/16 Q1018 NOSIG RMK A3006",
     "KLAX": "METAR KLAX 290853Z 20007KT 10SM -RA FEW016 BKN050 OVC150 15/12 A2984 RMK AO2 RAB23 SLP103 P0001 60005 T01500122 58006 $",
     "KONT": "SPECI KONT 290838Z 07004KT 10SM SCT022 BKN037 BKN075 BKN160 12/09 A2985 RMK AO2 P0003 T01170094 $",
     "KSFO": "METAR KSFO 290856Z 14008KT 10SM FEW008 SCT025 BKN042 11/08 A2979 RMK AO2 RAB24E49 SLP088 P0000 60000 T01060083 58000 $",
@@ -33,7 +33,7 @@
     "KIND": "METAR KIND 290854Z COR 01006KT 1/8SM R05L/P6000FT FG OVC002 00/M01 A3007 RMK AO2 SFC VIS 1 3/4 SLP188 T00001006 55008",
     "KDTW": "METAR KDTW 290853Z 35008KT 10SM FEW250 M01/M02 A3006 RMK AO2 SLP185 T10061022 58013",
     "KMSP": "METAR KMSP 290853Z 15005KT 7SM OVC006 01/M01 A3009 RMK AO2 SLP198 T00061006 55003",
-    "CYEG": "METAR CYEG 290800Z VRB05KT 20SM BKN250 M03/M10 A2937 RMK CI5 SLP979",
+    "CYEG": "METAR CYEG 290900Z VRB02KT 20SM BKN250 M08/M11 A2938 RMK CI6 SLP985",
     "EHAM": "METAR EHAM 290825Z 25014KT 9999 FEW025 09/03 Q1016 NOSIG",
     "EBBR": "METAR EBBR 290820Z 23010KT 9999 BKN042 08/04 Q1020 NOSIG",
     "EDDF": "METAR EDDF 290820Z AUTO 21009KT 9999 OVC039 08/04 Q1021 NOSIG",
@@ -44,35 +44,35 @@
     "LSZH": "METAR LSZH 290820Z 24004KT 9999 BKN045 06/04 Q1025 NOSIG",
     "LIMC": "METAR LIMC 290820Z 36003KT 4000 BR NSC 03/02 Q1022 NOSIG",
     "LIRF": "METAR LIRF 290820Z 06003KT 020V090 CAVOK 05/03 Q1022 NOSIG",
-    "EINN": "METAR EINN 290800Z 24017G27KT 9999 -RA FEW008 BKN012 BKN022 11/09 Q1015 NOSIG",
+    "EINN": "METAR EINN 290830Z COR 24012KT 9999 -SHRA FEW008 SCT014 10/09 Q1015 NOSIG",
     "EGLL": "METAR EGLL 290820Z COR AUTO 24013KT 9999 OVC038 09/05 Q1019 NOSIG",
     "EGSS": "METAR EGSS 290820Z 25009KT 9999 OVC036 08/04 Q1018",
-    "EPWA": "METAR EPWA 290800Z 27015KT 9999 BKN014 05/03 Q1009 TEMPO BKN018",
-    "UHPP": "METAR UHPP 290800Z 33003MPS 9999 BKN120 M09/M16 Q1008 R34L/190062 NOSIG RMK QNH756 QFE752/1003",
+    "EPWA": "METAR EPWA 290830Z 26015KT 9999 BKN014 05/03 Q1009 TEMPO BKN017",
+    "UHPP": "METAR UHPP 290900Z 36004MPS 9999 BKN120 M10/M16 Q1008 R34L/190062 NOSIG RMK QNH756 QFE752/1003",
     "EFHK": "METAR EFHK 290820Z 13007KT 4000 -DZ SCT003 BKN004 03/03 Q0988 TEMPO 3000",
-    "LBBG": "METAR LBBG 290800Z AUTO 25009KT 9999 NCD 07/02 Q1017 NOSIG",
+    "LBBG": "METAR LBBG 290830Z AUTO 27009KT 9999 NSC 08/02 Q1017 NOSIG",
     "LTAC": "METAR LTAC 290820Z 27004KT 220V300 9999 -RA SCT007 BKN020 03/01 Q1013 NOSIG",
-    "UBBB": "METAR UBBB 290800Z 33008KT 9999 BKN024 10/07 Q1012 NOSIG",
-    "UTAA": "METAR UTAA 290800Z 32006KT 9999 FEW050CB SCT050 BKN100 01/M03 Q1013 R88/CLRD70 NOSIG",
-    "UACC": "METAR UACC 290800Z 06001MPS 3300 -SN SCT011 OVC023 M06/M07 Q1033 NOSIG RMK QFE743/0991",
-    "UAAA": "METAR UAAA 290800Z 35003MPS 320V020 1700 R05R/1700N FU BKN200 M08/M13 Q1025 NOSIG",
-    "UZTT": "METAR UZTT 290800Z 17004KT 130V230 7000 NSC 05/M06 Q1024 NOSIG",
-    "ZWWW": "METAR ZWWW 290800Z 35002MPS 310V010 2000 HZ NSC M08/M16 Q1028 NOSIG",
-    "ZLXY": "METAR ZLXY 290800Z 07005MPS CAVOK 06/M11 Q1021 NOSIG",
-    "ZBAA": "METAR ZBAA 290800Z 18003MPS CAVOK 05/M15 Q1026 NOSIG",
-    "ZBHH": "METAR ZBHH 290800Z 11002MPS CAVOK M07/M15 Q1021 NOSIG",
-    "ZSQD": "METAR ZSQD 290800Z 12002MPS CAVOK 06/M14 Q1029 NOSIG",
-    "ZMCK": "METAR ZMCK 290800Z VRB02MPS 9999 SCT100 M15/M18 Q1007 NOSIG RMK QFE641.0 77 MOP",
-    "UUEE": "METAR UUEE 290800Z 15004MPS 3200 -SN BKN007 M01/M02 Q1007 R24L/550336 R24C/550336 NOSIG",
-    "UUDD": "METAR UUDD 290800Z 16004MPS 1500 1100N R13R/1100 SN BKN004 OVC036 M01/M02 Q1008 R13R/550230 NOSIG",
-    "ULLI": "METAR ULLI 290800Z 15007MPS 9000 -SHRASN SCT010 BKN020CB 01/M01 Q0995 R88/290050 NOSIG",
-    "USSS": "METAR USSS 290800Z 16002MPS CAVOK M07/M12 Q1031 R26L/82//50 NOSIG RMK R26L/QFE752/1003",
-    "UNNT": "METAR UNNT 290800Z 02003MPS 9999 -SN SCT011 OVC046 M06/M08 Q1033 R25/250147 R34/////// NOSIG RMK QFE765/1020",
-    "UNKL": "METAR UNKL 290800Z 30004MPS 9999 SCT041 M11/M15 Q1030 R29/420140 NOSIG",
-    "UIBB": "METAR UIBB 290800Z 31008MPS 9000 4200SE DRSN SCT020CB M19/M24 Q1018 R30/820245 NOSIG RMK QFE720/0960",
-    "UEEE": "METAR UEEE 290800Z 30002MPS 2100 1200SW BR NSC M43/M47 Q1021 R23/490358 NOSIG RMK QNH766 QFE757",
-    "UHHH": "METAR UHHH 290800Z 25004MPS CAVOK M21/M26 Q1018 R88/090060 NOSIG RMK R23R/QFE757/1009 R23L/QFE757/1009",
-    "UHSS": "METAR UHSS 290800Z 09001MPS 9999 NSC M15/M17 Q1013 R01/810370 NOSIG RMK QFE758/1011"
+    "UBBB": "METAR UBBB 290830Z 34012KT 9999 SCT018 10/07 Q1012 NOSIG",
+    "UTAA": "METAR UTAA 290900Z 32006KT 280V350 9999 FEW050CB BKN050 OVC100 02/M03 Q1013 R88/CLRD70 NOSIG",
+    "UACC": "METAR UACC 290830Z 06002MPS 4000 -SN SCT011 OVC023 M06/M07 Q1033 NOSIG RMK QFE743/0991",
+    "UAAA": "METAR UAAA 290830Z 01002MPS 1700 R05R/1700N FU BKN200 M07/M13 Q1025 NOSIG",
+    "UZTT": "METAR UZTT 290830Z 17004KT 130V210 7000 NSC 04/M06 Q1024 NOSIG",
+    "ZWWW": "METAR ZWWW 290830Z VRB01MPS 1600 HZ NSC M09/M16 Q1028 NOSIG",
+    "ZLXY": "METAR ZLXY 290900Z 05003MPS CAVOK 04/M11 Q1020 NOSIG",
+    "ZBAA": "METAR ZBAA 290830Z 18003MPS CAVOK 04/M14 Q1026 NOSIG",
+    "ZBHH": "METAR ZBHH 290900Z 11001MPS CAVOK M09/M15 Q1021 NOSIG",
+    "ZSQD": "METAR ZSQD 290900Z 17002MPS CAVOK 04/M12 Q1028 NOSIG",
+    "ZMCK": "METAR ZMCK 290830Z VRB02MPS 9999 SCT100 M13/M17 Q1007 NOSIG RMK QFE640.8 71 MOP",
+    "UUEE": "METAR UUEE 290830Z 15004MPS 3400 -SN BKN007 OVC035 M01/M02 Q1007 R24L/550336 R24C/550336 NOSIG",
+    "UUDD": "METAR UUDD 290830Z 16004MPS 1300 1100E R13R/1100 SN BKN003 OVC036 M01/M01 Q1008 R13R/550230 NOSIG",
+    "ULLI": "METAR ULLI 290830Z 15008MPS 9999 -SHSNRA SCT010 BKN020CB 01/M01 Q0995 R88/290050 NOSIG",
+    "USSS": "METAR USSS 290830Z 14002MPS 130V190 CAVOK M06/M12 Q1031 R26L/82//50 NOSIG RMK R26L/QFE752/1003",
+    "UNNT": "METAR UNNT 290830Z 36003MPS 9999 FEW011 M06/M08 Q1033 R25/250147 R34/////// NOSIG RMK QFE765/1020",
+    "UNKL": "METAR UNKL 290830Z 30003MPS CAVOK M12/M16 Q1031 R29/420140 NOSIG",
+    "UIBB": "METAR UIBB 290830Z 32007G12MPS 290V360 7000 DRSN SCT020CB M20/M25 Q1019 R30/820245 NOSIG RMK QFE721/0961",
+    "UEEE": "METAR UEEE 290830Z 31002MPS 2100 BR NSC M43/M47 Q1021 R23/450362 NOSIG RMK QNH766 QFE757",
+    "UHHH": "METAR UHHH 290830Z 24004MPS CAVOK M22/M26 Q1018 R88/090060 NOSIG RMK R23R/QFE757/1009 R23L/QFE757/1009",
+    "UHSS": "METAR UHSS 290830Z 32001MPS 9999 NSC M15/M17 Q1012 R01/810370 NOSIG RMK QFE758/1011"
   },
   "taf": {
     "RJAA": "TAF RJAA 290505Z 2906/3012 33006KT 9999 FEW030 BECMG 3006/3009 08006KT",
@@ -105,7 +105,7 @@
     "KRFD": "TAF KRFD 290900Z 2909/3006 VRB03KT 6SM BR SCT010 BKN200 TEMPO 2909/2913 3SM BR SCT005 BKN010 FM291600 01007KT P6SM SCT020 BKN200 FM300300 VRB05KT P6SM BKN200",
     "KIND": "TAF KIND 290945Z 2910/3012 31005KT 4SM BR OVC004 TEMPO 2910/2912 1SM BR FM291400 04005KT P6SM SCT004 BKN200 TEMPO 2914/2916 2SM BR OVC004 FM291600 32008KT P6SM BKN150",
     "KDTW": "TAF KDTW 290914Z 2909/3012 36008KT P6SM FEW015 BKN200 FM291500 01010KT P6SM BKN150 FM291800 34012KT P6SM OVC150 FM300200 36006KT P6SM BKN150",
-    "KMSP": "TAF KMSP 290848Z 2909/3012 17004KT 6SM BR OVC005 FM291000 17003KT 1 1/2SM BR OVC004 FM291700 15003KT 6SM BR OVC008 FM300300 15004KT 1 1/2SM BR OVC004",
+    "KMSP": "TAF KMSP 291006Z 2910/3012 17004KT 6SM BR OVC005 TEMPO 2910/2914 3SM BR OVC005 FM291700 15003KT 6SM BR OVC008 FM300300 15004KT 1 1/2SM BR OVC004",
     "CYEG": "TAF CYEG 290840Z 2909/3006 VRB03KT P6SM BKN240 BECMG 2910/2912 14006KT FM291800 14010KT P6SM SCT150 BKN200 RMK NXT FCST BY 291200Z",
     "EHAM": "TAF EHAM 290518Z 2906/3012 25015KT 9999 FEW025 TEMPO 2920/2924 7000 -RADZ BKN013 BECMG 2921/2924 23017KT BECMG 3000/3003 7000 -RADZ SCT008 BKN012 TEMPO 3001/3009 4000 RADZ BKN008 BECMG 3007/3010 9999 NSW SCT020",
     "EBBR": "TAF EBBR 290500Z 2906/3012 23012KT 9999 FEW015 SCT035 PROB30 TEMPO 2916/2919 BKN012 TEMPO 2919/3012 SCT007 BKN012 PROB40 TEMPO 2920/2924 4000 -RADZ BKN007 PROB40 TEMPO 3000/3012 22015G25KT PROB40 TEMPO 3008/3012 3500 RA",
@@ -150,678 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "UACN ASTANA 3",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": null,
-      "top": null,
-      "from": 1798524000,
-      "to": 1798538400,
-      "dir": null,
-      "spd": null,
-      "coords": [
-        [
-          53,
-          78.123
-        ],
-        [
-          51.49,
-          79.54
-        ],
-        [
-          50.97,
-          77.97
-        ],
-        [
-          49.76,
-          76.19
-        ],
-        [
-          48.82,
-          76.18
-        ],
-        [
-          48.46,
-          75.18
-        ],
-        [
-          48.12,
-          74.28
-        ],
-        [
-          48.07,
-          73.01
-        ],
-        [
-          48.01,
-          71.82
-        ],
-        [
-          46.54,
-          71.88
-        ],
-        [
-          45.07,
-          71.93
-        ],
-        [
-          45.25,
-          70.59
-        ],
-        [
-          45.41,
-          69.42
-        ],
-        [
-          45.98,
-          67.89
-        ],
-        [
-          46.319,
-          67
-        ],
-        [
-          53,
-          67
-        ],
-        [
-          53,
-          78.123
-        ]
-      ],
-      "raw": "WSKZ31 UACC 290545\nUACN SIGMET 3 VALID 290600/291000 UACC-\nUACN ASTANA FIR SEV ICE FCST S OF N53 AND E OF E067 2000/8000FT MOV\nESE 10KMH NC="
-    },
-    {
-      "id": "FAJO JOHANNESBURG OCEANIC I01",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 4000,
-      "top": 17000,
-      "from": 1798526580,
-      "to": 1798538400,
-      "dir": null,
-      "spd": null,
-      "coords": [
-        [
-          -46.667,
-          36.817
-        ],
-        [
-          -47.967,
-          44.35
-        ],
-        [
-          -53.767,
-          36.35
-        ],
-        [
-          -54.067,
-          21.45
-        ],
-        [
-          -51.2,
-          21.417
-        ],
-        [
-          -50.4,
-          29.85
-        ],
-        [
-          -46.667,
-          36.817
-        ]
-      ],
-      "raw": "WSZA21 FAOR 290659\nFAJO SIGMET I01 VALID 290643/291000 FAOR-\nFAJO JOHANNESBURG OCEANIC FIR SEV ICE (FZRA) FCST WI\nS4640 E03649 - S4758 E04421 - S5346 E03621 - S5404 E02127 -\nS5112 E02125 - S5024 E02951 FL040/170="
-    },
-    {
-      "id": "FACA CAPE TOWN C01",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 12000,
-      "top": 22000,
-      "from": 1798526580,
-      "to": 1798538400,
-      "dir": null,
-      "spd": null,
-      "coords": [
-        [
-          -36.167,
-          15
-        ],
-        [
-          -36.217,
-          15.517
-        ],
-        [
-          -37,
-          15.833
-        ],
-        [
-          -37,
-          15
-        ],
-        [
-          -36.167,
-          15
-        ]
-      ],
-      "raw": "WSZA21 FAOR 290701\nFACA SIGMET C01 VALID 290643/291000 FAOR-\nFACA CAPE TOWN FIR SEV ICE FCST WI\nS3610 E01500 - S3613 E01531 - S3700 E01550 - S3700 E01500 FL120/220="
-    },
-    {
-      "id": "FAJO JOHANNESBURG OCEANIC J01",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 7000,
-      "top": 22000,
-      "from": 1798526580,
-      "to": 1798538400,
-      "dir": null,
-      "spd": null,
-      "coords": [
-        [
-          -40.767,
-          38.05
-        ],
-        [
-          -43.933,
-          46.75
-        ],
-        [
-          -47.95,
-          44.4
-        ],
-        [
-          -46.617,
-          36.8
-        ],
-        [
-          -49.217,
-          32.017
-        ],
-        [
-          -41.117,
-          30.933
-        ],
-        [
-          -43.8,
-          33.5
-        ],
-        [
-          -40.767,
-          38.05
-        ]
-      ],
-      "raw": "WSZA21 FAOR 290700\nFAJO SIGMET J01 VALID 290643/291000 FAOR-\nFAJO JOHANNESBURG OCEANIC FIR SEV ICE (FZRA) FCST WI\nS4046 E03803 - S4356 E04645 - S4757 E04424 - S4637 E03648 -\nS4913 E03201 - S4107 E03056 - S4348 E03330 FL070/220="
-    },
-    {
-      "id": "FAJO JOHANNESBURG OCEANIC K01",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 12000,
-      "top": 22000,
-      "from": 1798526580,
-      "to": 1798538400,
-      "dir": null,
-      "spd": null,
-      "coords": [
-        [
-          -35.217,
-          2.183
-        ],
-        [
-          -36.167,
-          15
-        ],
-        [
-          -37,
-          15
-        ],
-        [
-          -37,
-          15.833
-        ],
-        [
-          -38.75,
-          16.567
-        ],
-        [
-          -40.217,
-          12.25
-        ],
-        [
-          -37.217,
-          1.617
-        ],
-        [
-          -35.217,
-          2.183
-        ]
-      ],
-      "raw": "WSZA21 FAOR 290702\nFAJO SIGMET K01 VALID 290643/291000 FAOR-\nFAJO JOHANNESBURG OCEANIC FIR SEV ICE FCST WI\nS3513 E00211 - S3610 E01500 - S3700 E01500 - S3700 E01550 -\nS3845 E01634 - S4013 E01215 - S3713 E00137 FL120/220="
-    },
-    {
-      "id": "UUWV MOSCOW 2",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 10000,
-      "from": 1798527600,
-      "to": 1798538400,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          57,
-          46.738
-        ],
-        [
-          55.53,
-          46.48
-        ],
-        [
-          54.81,
-          46.62
-        ],
-        [
-          54.79,
-          45.98
-        ],
-        [
-          54.64,
-          43.87
-        ],
-        [
-          53.46,
-          42.4
-        ],
-        [
-          52.39,
-          42.86
-        ],
-        [
-          51.52,
-          42.54
-        ],
-        [
-          50.75,
-          43.06
-        ],
-        [
-          49.96,
-          41.42
-        ],
-        [
-          49.39,
-          40.1
-        ],
-        [
-          49.46,
-          40.04
-        ],
-        [
-          49.59,
-          40.12
-        ],
-        [
-          49.6,
-          39.97
-        ],
-        [
-          49.54,
-          39.83
-        ],
-        [
-          49.61,
-          39.62
-        ],
-        [
-          49.72,
-          39.56
-        ],
-        [
-          49.74,
-          39.26
-        ],
-        [
-          49.87,
-          39.16
-        ],
-        [
-          49.8,
-          38.94
-        ],
-        [
-          49.87,
-          38.85
-        ],
-        [
-          49.91,
-          38.69
-        ],
-        [
-          49.96,
-          38.66
-        ],
-        [
-          49.95,
-          38.5
-        ],
-        [
-          49.99,
-          38.34
-        ],
-        [
-          50.06,
-          38.3
-        ],
-        [
-          50.06,
-          38.17
-        ],
-        [
-          49.94,
-          38.17
-        ],
-        [
-          49.9,
-          38
-        ],
-        [
-          50.01,
-          37.9
-        ],
-        [
-          50.08,
-          37.73
-        ],
-        [
-          50.2,
-          37.59
-        ],
-        [
-          50.29,
-          37.6
-        ],
-        [
-          50.34,
-          37.48
-        ],
-        [
-          50.43,
-          37.42
-        ],
-        [
-          50.36,
-          37.18
-        ],
-        [
-          50.33,
-          36.88
-        ],
-        [
-          50.23,
-          36.64
-        ],
-        [
-          50.32,
-          36.52
-        ],
-        [
-          50.3,
-          36.26
-        ],
-        [
-          50.42,
-          36.11
-        ],
-        [
-          50.42,
-          35.82
-        ],
-        [
-          50.34,
-          35.67
-        ],
-        [
-          50.5,
-          35.43
-        ],
-        [
-          50.63,
-          35.38
-        ],
-        [
-          50.67,
-          35.47
-        ],
-        [
-          50.96,
-          35.28
-        ],
-        [
-          51.04,
-          35.35
-        ],
-        [
-          51.06,
-          35.14
-        ],
-        [
-          51.2,
-          35.09
-        ],
-        [
-          51.17,
-          34.67
-        ],
-        [
-          51.23,
-          34.61
-        ],
-        [
-          51.24,
-          34.45
-        ],
-        [
-          51.25,
-          34.19
-        ],
-        [
-          51.33,
-          34.31
-        ],
-        [
-          51.39,
-          34.19
-        ],
-        [
-          51.49,
-          34.23
-        ],
-        [
-          51.67,
-          34.09
-        ],
-        [
-          51.74,
-          34.41
-        ],
-        [
-          51.82,
-          34.39
-        ],
-        [
-          52.02,
-          34.07
-        ],
-        [
-          52.15,
-          34.07
-        ],
-        [
-          52.35,
-          33.81
-        ],
-        [
-          52.29,
-          33.53
-        ],
-        [
-          52.38,
-          33.25
-        ],
-        [
-          52.24,
-          32.89
-        ],
-        [
-          52.33,
-          32.39
-        ],
-        [
-          52.12,
-          32.3
-        ],
-        [
-          52.05,
-          32.08
-        ],
-        [
-          52.1,
-          31.76
-        ],
-        [
-          52.3,
-          31.62
-        ],
-        [
-          52.67,
-          31.51
-        ],
-        [
-          52.81,
-          31.59
-        ],
-        [
-          53.02,
-          31.26
-        ],
-        [
-          53.2,
-          31.42
-        ],
-        [
-          53.2,
-          31.67
-        ],
-        [
-          53.1,
-          31.91
-        ],
-        [
-          53.1,
-          32.2
-        ],
-        [
-          53.14,
-          32.3
-        ],
-        [
-          53.33,
-          32.62
-        ],
-        [
-          53.33,
-          32.72
-        ],
-        [
-          53.44,
-          32.72
-        ],
-        [
-          53.56,
-          32.43
-        ],
-        [
-          53.72,
-          32.42
-        ],
-        [
-          53.8,
-          32.03
-        ],
-        [
-          53.79,
-          31.74
-        ],
-        [
-          53.99,
-          31.85
-        ],
-        [
-          54.09,
-          31.75
-        ],
-        [
-          54.25,
-          31.31
-        ],
-        [
-          54.43,
-          31.23
-        ],
-        [
-          54.5,
-          31.07
-        ],
-        [
-          54.62,
-          31.17
-        ],
-        [
-          54.79,
-          30.77
-        ],
-        [
-          54.92,
-          30.82
-        ],
-        [
-          55.02,
-          31.01
-        ],
-        [
-          55.13,
-          30.99
-        ],
-        [
-          55.27,
-          30.81
-        ],
-        [
-          55.39,
-          30.92
-        ],
-        [
-          55.57,
-          30.91
-        ],
-        [
-          56.97,
-          31.15
-        ],
-        [
-          57,
-          31.293
-        ],
-        [
-          57,
-          46.738
-        ]
-      ],
-      "raw": "WSRS31 RUMA 290652\nUUWV SIGMET 2 VALID 290700/291000 UUWV-\nUUWV MOSCOW FIR SEV ICE (FZRA) FCST S OF N57 SFC/FL100 STNR NC="
-    },
     {
       "id": "SBAO ATLANTICO 6",
       "src": "isigmet",
@@ -1647,6 +975,606 @@
         ]
       ],
       "raw": "WSRS31 RURD 290903\nURRV SIGMET 10 VALID 290930/291300 URRR-\nURRV ROSTOV-NA-DONU FIR SEV ICE (FZRA) FCST N OF LINE N4823 E03956 -\nN4538 E04359 - N4600 E04928 SFC/FL100 STNR NC="
+    },
+    {
+      "id": "UUWV MOSCOW 3",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1798538400,
+      "to": 1798549200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          57.45,
+          46.817
+        ],
+        [
+          57.24,
+          46.78
+        ],
+        [
+          55.53,
+          46.48
+        ],
+        [
+          54.81,
+          46.62
+        ],
+        [
+          54.79,
+          45.98
+        ],
+        [
+          54.64,
+          43.87
+        ],
+        [
+          53.46,
+          42.4
+        ],
+        [
+          52.39,
+          42.86
+        ],
+        [
+          51.52,
+          42.54
+        ],
+        [
+          50.75,
+          43.06
+        ],
+        [
+          49.96,
+          41.42
+        ],
+        [
+          49.39,
+          40.1
+        ],
+        [
+          49.46,
+          40.04
+        ],
+        [
+          49.59,
+          40.12
+        ],
+        [
+          49.6,
+          39.97
+        ],
+        [
+          49.54,
+          39.83
+        ],
+        [
+          49.61,
+          39.62
+        ],
+        [
+          49.72,
+          39.56
+        ],
+        [
+          49.74,
+          39.26
+        ],
+        [
+          49.87,
+          39.16
+        ],
+        [
+          49.8,
+          38.94
+        ],
+        [
+          49.87,
+          38.85
+        ],
+        [
+          49.91,
+          38.69
+        ],
+        [
+          49.96,
+          38.66
+        ],
+        [
+          49.95,
+          38.5
+        ],
+        [
+          49.99,
+          38.34
+        ],
+        [
+          50.06,
+          38.3
+        ],
+        [
+          50.06,
+          38.17
+        ],
+        [
+          49.94,
+          38.17
+        ],
+        [
+          49.9,
+          38
+        ],
+        [
+          50.01,
+          37.9
+        ],
+        [
+          50.08,
+          37.73
+        ],
+        [
+          50.2,
+          37.59
+        ],
+        [
+          50.29,
+          37.6
+        ],
+        [
+          50.34,
+          37.48
+        ],
+        [
+          50.43,
+          37.42
+        ],
+        [
+          50.36,
+          37.18
+        ],
+        [
+          50.33,
+          36.88
+        ],
+        [
+          50.23,
+          36.64
+        ],
+        [
+          50.32,
+          36.52
+        ],
+        [
+          50.3,
+          36.26
+        ],
+        [
+          50.42,
+          36.11
+        ],
+        [
+          50.42,
+          35.82
+        ],
+        [
+          50.34,
+          35.67
+        ],
+        [
+          50.5,
+          35.43
+        ],
+        [
+          50.63,
+          35.38
+        ],
+        [
+          50.67,
+          35.47
+        ],
+        [
+          50.96,
+          35.28
+        ],
+        [
+          51.04,
+          35.35
+        ],
+        [
+          51.06,
+          35.14
+        ],
+        [
+          51.2,
+          35.09
+        ],
+        [
+          51.17,
+          34.67
+        ],
+        [
+          51.23,
+          34.61
+        ],
+        [
+          51.24,
+          34.45
+        ],
+        [
+          51.25,
+          34.19
+        ],
+        [
+          51.33,
+          34.31
+        ],
+        [
+          51.39,
+          34.19
+        ],
+        [
+          51.49,
+          34.23
+        ],
+        [
+          51.67,
+          34.09
+        ],
+        [
+          51.74,
+          34.41
+        ],
+        [
+          51.82,
+          34.39
+        ],
+        [
+          52.02,
+          34.07
+        ],
+        [
+          52.15,
+          34.07
+        ],
+        [
+          52.35,
+          33.81
+        ],
+        [
+          52.29,
+          33.53
+        ],
+        [
+          52.38,
+          33.25
+        ],
+        [
+          52.24,
+          32.89
+        ],
+        [
+          52.33,
+          32.39
+        ],
+        [
+          52.12,
+          32.3
+        ],
+        [
+          52.05,
+          32.08
+        ],
+        [
+          52.1,
+          31.76
+        ],
+        [
+          52.3,
+          31.62
+        ],
+        [
+          52.67,
+          31.51
+        ],
+        [
+          52.81,
+          31.59
+        ],
+        [
+          53.02,
+          31.26
+        ],
+        [
+          53.2,
+          31.42
+        ],
+        [
+          53.2,
+          31.67
+        ],
+        [
+          53.1,
+          31.91
+        ],
+        [
+          53.1,
+          32.2
+        ],
+        [
+          53.14,
+          32.3
+        ],
+        [
+          53.33,
+          32.62
+        ],
+        [
+          53.33,
+          32.72
+        ],
+        [
+          53.44,
+          32.72
+        ],
+        [
+          53.56,
+          32.43
+        ],
+        [
+          53.72,
+          32.42
+        ],
+        [
+          53.8,
+          32.03
+        ],
+        [
+          53.79,
+          31.74
+        ],
+        [
+          53.99,
+          31.85
+        ],
+        [
+          54.09,
+          31.75
+        ],
+        [
+          54.25,
+          31.31
+        ],
+        [
+          54.43,
+          31.23
+        ],
+        [
+          54.5,
+          31.07
+        ],
+        [
+          54.62,
+          31.17
+        ],
+        [
+          54.79,
+          30.77
+        ],
+        [
+          54.92,
+          30.82
+        ],
+        [
+          55.02,
+          31.01
+        ],
+        [
+          55.13,
+          30.99
+        ],
+        [
+          55.27,
+          30.81
+        ],
+        [
+          55.39,
+          30.92
+        ],
+        [
+          55.57,
+          30.91
+        ],
+        [
+          56.97,
+          31.15
+        ],
+        [
+          57.22,
+          32.34
+        ],
+        [
+          57.45,
+          32.839
+        ],
+        [
+          57.45,
+          46.817
+        ]
+      ],
+      "raw": "WSRS31 RUMA 290952\nUUWV SIGMET 3 VALID 291000/291300 UUWV-\nUUWV MOSCOW FIR SEV ICE (FZRA) FCST S OF N5727 SFC/FL100 STNR NC="
+    },
+    {
+      "id": "UACN ASTANA 4",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": null,
+      "top": null,
+      "from": 1798538400,
+      "to": 1798552800,
+      "dir": null,
+      "spd": null,
+      "coords": [
+        [
+          54,
+          76.505
+        ],
+        [
+          53.95,
+          76.55
+        ],
+        [
+          53.44,
+          77.61
+        ],
+        [
+          53.27,
+          77.87
+        ],
+        [
+          51.49,
+          79.54
+        ],
+        [
+          50.97,
+          77.97
+        ],
+        [
+          49.76,
+          76.19
+        ],
+        [
+          48.82,
+          76.18
+        ],
+        [
+          48.46,
+          75.18
+        ],
+        [
+          48.12,
+          74.28
+        ],
+        [
+          48.07,
+          73.01
+        ],
+        [
+          48.01,
+          71.82
+        ],
+        [
+          46.54,
+          71.88
+        ],
+        [
+          45.07,
+          71.93
+        ],
+        [
+          45.25,
+          70.59
+        ],
+        [
+          45.41,
+          69.42
+        ],
+        [
+          45.98,
+          67.89
+        ],
+        [
+          46.319,
+          67
+        ],
+        [
+          54,
+          67
+        ],
+        [
+          54,
+          72.406
+        ],
+        [
+          53.92,
+          72.37
+        ],
+        [
+          53.99,
+          72.68
+        ],
+        [
+          54,
+          72.672
+        ],
+        [
+          54,
+          73.043
+        ],
+        [
+          53.98,
+          73.06
+        ],
+        [
+          53.95,
+          73.46
+        ],
+        [
+          54,
+          73.592
+        ],
+        [
+          54,
+          73.728
+        ],
+        [
+          53.87,
+          73.68
+        ],
+        [
+          53.87,
+          73.49
+        ],
+        [
+          53.63,
+          73.22
+        ],
+        [
+          53.45,
+          73.45
+        ],
+        [
+          53.64,
+          74.04
+        ],
+        [
+          53.47,
+          74.31
+        ],
+        [
+          53.68,
+          74.54
+        ],
+        [
+          53.83,
+          74.85
+        ],
+        [
+          53.81,
+          75.08
+        ],
+        [
+          54,
+          75.483
+        ],
+        [
+          54,
+          76.505
+        ]
+      ],
+      "raw": "WSKZ31 UACC 290901\nUACN SIGMET 4 VALID 291000/291400 UACC-\nUACN ASTANA FIR SEV ICE FCST S OF N54 AND E OF E067 2000/8000FT MOV\nESE 10KMH NC="
     }
   ],
   "vaac_active": [
