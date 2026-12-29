@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29T15:38Z",
+  "updated_utc": "2026-12-29T16:08Z",
   "metar": {
     "RJAA": "METAR RJAA 291400Z AUTO VRB02KT 9999 NCD 02/01 Q1016 NOSIG",
     "PANC": "METAR PANC 291353Z 05003KT 10SM SCT090 SCT220 M16/M18 A2902 RMK AO2 SLP831 T11561178 $",
@@ -102,7 +102,7 @@
     "KIAH": "TAF KIAH 291502Z 2915/3018 03006KT P6SM FEW250 FM300200 VRB03KT P6SM BKN250 FM301500 10006KT P6SM BKN100",
     "KORD": "TAF KORD 291501Z 2915/3018 34006KT P6SM FEW020 BKN150 FM291800 02007KT P6SM FEW020 BKN200 FM300300 35003KT P6SM BKN200",
     "KJFK": "TAF KJFK 291431Z 2915/3018 29014G24KT P6SM FEW025 BKN035 FM291700 29015KT P6SM BKN025 TEMPO 2917/2921 SCT025 BKN035 FM292100 29012KT P6SM BKN035 FM300100 32008KT P6SM SCT040 BKN150 FM300800 32011KT 3SM -SNRA BR BKN025 OVC040 FM301100 32012KT P6SM BKN040 FM301400 31015G20KT P6SM SCT050",
-    "KRFD": "TAF KRFD 291501Z 2915/3012 35006KT 6SM BR BKN200 TEMPO 2915/2916 4SM BR SCT005 FM291700 01007KT P6SM SCT020 BKN250 FM300100 VRB03KT P6SM BKN200 TEMPO 3008/3012 3SM BR SCT005",
+    "KRFD": "TAF KRFD 291606Z 2916/3012 35007KT 1 1/2SM BR SCT004 BKN250 TEMPO 2916/2918 1SM BR BKN004 FM291800 01007KT 6SM BR SCT006 BKN250 FM300100 VRB03KT P6SM BKN200 TEMPO 3008/3012 3SM BR SCT005",
     "KIND": "TAF KIND 291507Z 2915/3018 04005KT P6SM SCT004 BKN150 TEMPO 2915/2917 1SM BR OVC003 FM291800 32008KT P6SM BKN150 FM300800 32006KT 5SM BR BKN150 FM301400 32007KT P6SM FEW250",
     "KDTW": "TAF KDTW 291500Z 2915/3018 36010KT P6SM BKN200 FM300200 34006KT P6SM BKN250",
     "KMSP": "TAF KMSP 291500Z 2915/3018 17004KT 6SM BR OVC005 FM291800 16003KT P6SM OVC008 FM292200 14004KT P6SM OVC010 FM300400 17005KT 6SM BR OVC008",
@@ -150,436 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "UUWV MOSCOW 4",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 10000,
-      "from": 1798549200,
-      "to": 1798560000,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          57.45,
-          46.817
-        ],
-        [
-          57.24,
-          46.78
-        ],
-        [
-          55.53,
-          46.48
-        ],
-        [
-          54.81,
-          46.62
-        ],
-        [
-          54.79,
-          45.98
-        ],
-        [
-          54.64,
-          43.87
-        ],
-        [
-          53.46,
-          42.4
-        ],
-        [
-          52.39,
-          42.86
-        ],
-        [
-          51.52,
-          42.54
-        ],
-        [
-          50.75,
-          43.06
-        ],
-        [
-          49.96,
-          41.42
-        ],
-        [
-          49.39,
-          40.1
-        ],
-        [
-          49.46,
-          40.04
-        ],
-        [
-          49.59,
-          40.12
-        ],
-        [
-          49.6,
-          39.97
-        ],
-        [
-          49.54,
-          39.83
-        ],
-        [
-          49.61,
-          39.62
-        ],
-        [
-          49.72,
-          39.56
-        ],
-        [
-          49.74,
-          39.26
-        ],
-        [
-          49.87,
-          39.16
-        ],
-        [
-          49.8,
-          38.94
-        ],
-        [
-          49.87,
-          38.85
-        ],
-        [
-          49.91,
-          38.69
-        ],
-        [
-          49.96,
-          38.66
-        ],
-        [
-          49.95,
-          38.5
-        ],
-        [
-          49.99,
-          38.34
-        ],
-        [
-          50.06,
-          38.3
-        ],
-        [
-          50.06,
-          38.17
-        ],
-        [
-          49.94,
-          38.17
-        ],
-        [
-          49.9,
-          38
-        ],
-        [
-          50.01,
-          37.9
-        ],
-        [
-          50.08,
-          37.73
-        ],
-        [
-          50.2,
-          37.59
-        ],
-        [
-          50.29,
-          37.6
-        ],
-        [
-          50.34,
-          37.48
-        ],
-        [
-          50.43,
-          37.42
-        ],
-        [
-          50.36,
-          37.18
-        ],
-        [
-          50.33,
-          36.88
-        ],
-        [
-          50.23,
-          36.64
-        ],
-        [
-          50.32,
-          36.52
-        ],
-        [
-          50.3,
-          36.26
-        ],
-        [
-          50.42,
-          36.11
-        ],
-        [
-          50.42,
-          35.82
-        ],
-        [
-          50.34,
-          35.67
-        ],
-        [
-          50.5,
-          35.43
-        ],
-        [
-          50.63,
-          35.38
-        ],
-        [
-          50.67,
-          35.47
-        ],
-        [
-          50.96,
-          35.28
-        ],
-        [
-          51.04,
-          35.35
-        ],
-        [
-          51.06,
-          35.14
-        ],
-        [
-          51.2,
-          35.09
-        ],
-        [
-          51.17,
-          34.67
-        ],
-        [
-          51.23,
-          34.61
-        ],
-        [
-          51.24,
-          34.45
-        ],
-        [
-          51.25,
-          34.19
-        ],
-        [
-          51.33,
-          34.31
-        ],
-        [
-          51.39,
-          34.19
-        ],
-        [
-          51.49,
-          34.23
-        ],
-        [
-          51.67,
-          34.09
-        ],
-        [
-          51.74,
-          34.41
-        ],
-        [
-          51.82,
-          34.39
-        ],
-        [
-          52.02,
-          34.07
-        ],
-        [
-          52.15,
-          34.07
-        ],
-        [
-          52.35,
-          33.81
-        ],
-        [
-          52.29,
-          33.53
-        ],
-        [
-          52.38,
-          33.25
-        ],
-        [
-          52.24,
-          32.89
-        ],
-        [
-          52.33,
-          32.39
-        ],
-        [
-          52.12,
-          32.3
-        ],
-        [
-          52.05,
-          32.08
-        ],
-        [
-          52.1,
-          31.76
-        ],
-        [
-          52.3,
-          31.62
-        ],
-        [
-          52.67,
-          31.51
-        ],
-        [
-          52.81,
-          31.59
-        ],
-        [
-          53.02,
-          31.26
-        ],
-        [
-          53.2,
-          31.42
-        ],
-        [
-          53.2,
-          31.67
-        ],
-        [
-          53.1,
-          31.91
-        ],
-        [
-          53.1,
-          32.2
-        ],
-        [
-          53.14,
-          32.3
-        ],
-        [
-          53.33,
-          32.62
-        ],
-        [
-          53.33,
-          32.72
-        ],
-        [
-          53.44,
-          32.72
-        ],
-        [
-          53.56,
-          32.43
-        ],
-        [
-          53.72,
-          32.42
-        ],
-        [
-          53.8,
-          32.03
-        ],
-        [
-          53.79,
-          31.74
-        ],
-        [
-          53.99,
-          31.85
-        ],
-        [
-          54.09,
-          31.75
-        ],
-        [
-          54.25,
-          31.31
-        ],
-        [
-          54.43,
-          31.23
-        ],
-        [
-          54.5,
-          31.07
-        ],
-        [
-          54.62,
-          31.17
-        ],
-        [
-          54.79,
-          30.77
-        ],
-        [
-          54.92,
-          30.82
-        ],
-        [
-          55.02,
-          31.01
-        ],
-        [
-          55.13,
-          30.99
-        ],
-        [
-          55.27,
-          30.81
-        ],
-        [
-          55.39,
-          30.92
-        ],
-        [
-          55.57,
-          30.91
-        ],
-        [
-          56.97,
-          31.15
-        ],
-        [
-          57.22,
-          32.34
-        ],
-        [
-          57.45,
-          32.839
-        ],
-        [
-          57.45,
-          46.817
-        ]
-      ],
-      "raw": "WSRS31 RUMA 291253\nUUWV SIGMET 4 VALID 291300/291600 UUWV-\nUUWV MOSCOW FIR SEV ICE (FZRA) FCST S OF N5727 SFC/FL100 STNR NC="
-    },
     {
       "id": "URRV ROSTOV-NA-DONU 12",
       "src": "isigmet",
@@ -1767,32 +1337,147 @@
         ]
       ],
       "raw": "WSBZ23 SBGL 291525\nSBAO SIGMET 12 VALID 291530/291930 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S3400 W05024 - S3441 W04557 - S3515 W04051 - S3536 W03502 - S3539 W03219 - S3110 W03146 - S3031 W03654 - S2901 W04138 - S2751 W04439 - S2930 W04601 - S3400 W05024 FL150/240 STNR NC="
-    }
-  ],
-  "vaac_active": [
-    {
-      "volcano": "桜島",
-      "volcano_jp": "桜島",
-      "advisory_nr": "2026/362",
-      "obs_time": "2026-12-29 09:39Z",
-      "issued_time": "2026-12-29 09:57Z",
-      "text_url": "https://www.data.jma.go.jp/vaac/data/TextData/2026/20261229_28208001_0362_Text.html",
-      "lat": 31.6,
-      "lon": 130.65,
-      "text": "FVFE01 RJTD 290957\nVA ADVISORY\nDTG: 20261229/0957Z\nVAAC: TOKYO\nVOLCANO: SAKURAJIMA (AIRA CALDERA) 282080\nPSN: N3136 E13039\nAREA: JAPAN\nSOURCE ELEV: 1117M AMSL\nADVISORY NR: 2026/362\nINFO SOURCE: JMA HIMAWARI-9\nERUPTION DETAILS: EXPLODED AT 20261229/0939Z FL080 EXTD SE\nOBS VA DTG: 29/0940Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL080 290/28KT\nFCST VA CLD +6 HR: NOT AVBL\nFCST VA CLD +12 HR: NOT AVBL\nFCST VA CLD +18 HR: NOT AVBL\nRMK: WE WILL ISSUE FURTHER ADVISORY IF VA IS DETECTED IN SATELLITE \nIMAGERY.\nNXT ADVISORY: NO FURTHER ADVISORIES="
     },
     {
-      "volcano": "桜島",
-      "volcano_jp": "桜島",
-      "advisory_nr": "2026/361",
-      "obs_time": "2026-12-29 09:39Z",
-      "issued_time": "2026-12-29 09:47Z",
-      "text_url": "https://www.data.jma.go.jp/vaac/data/TextData/2026/20261229_28208001_0361_Text.html",
-      "lat": 31.6,
-      "lon": 130.65,
-      "text": "FVFE01 RJTD 290947\nVA ADVISORY\nDTG: 20261229/0947Z\nVAAC: TOKYO\nVOLCANO: SAKURAJIMA (AIRA CALDERA) 282080\nPSN: N3136 E13039\nAREA: JAPAN\nSOURCE ELEV: 1117M AMSL\nADVISORY NR: 2026/361\nINFO SOURCE: JMA HIMAWARI-9\nERUPTION DETAILS: EXPLODED AT 20261229/0939Z OVER FL070 EXTD SE\nOBS VA DTG: 29/0930Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL180 280/76KT\nFCST VA CLD +6 HR: NOT AVBL\nFCST VA CLD +12 HR: NOT AVBL\nFCST VA CLD +18 HR: NOT AVBL\nRMK: WE WILL ISSUE FURTHER ADVISORY IF VA IS DETECTED IN SATELLITE \nIMAGERY.\nNXT ADVISORY: NO FURTHER ADVISORIES="
+      "id": "UUWV MOSCOW 5",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1798560000,
+      "to": 1798570800,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          58.704,
+          38.433
+        ],
+        [
+          58.78,
+          40.45
+        ],
+        [
+          58.75,
+          42.81
+        ],
+        [
+          58.76,
+          45.01
+        ],
+        [
+          58.21,
+          46.95
+        ],
+        [
+          57.24,
+          46.78
+        ],
+        [
+          55.53,
+          46.48
+        ],
+        [
+          54.81,
+          46.62
+        ],
+        [
+          54.79,
+          45.98
+        ],
+        [
+          54.64,
+          43.87
+        ],
+        [
+          53.46,
+          42.4
+        ],
+        [
+          52.39,
+          42.86
+        ],
+        [
+          51.52,
+          42.54
+        ],
+        [
+          50.75,
+          43.06
+        ],
+        [
+          49.96,
+          41.42
+        ],
+        [
+          49.39,
+          40.1
+        ],
+        [
+          49.46,
+          40.04
+        ],
+        [
+          49.59,
+          40.12
+        ],
+        [
+          49.6,
+          39.97
+        ],
+        [
+          49.54,
+          39.83
+        ],
+        [
+          49.61,
+          39.62
+        ],
+        [
+          49.72,
+          39.56
+        ],
+        [
+          49.74,
+          39.26
+        ],
+        [
+          49.87,
+          39.16
+        ],
+        [
+          49.8,
+          38.94
+        ],
+        [
+          49.87,
+          38.85
+        ],
+        [
+          49.91,
+          38.69
+        ],
+        [
+          49.96,
+          38.66
+        ],
+        [
+          49.95,
+          38.5
+        ],
+        [
+          49.967,
+          38.433
+        ],
+        [
+          58.704,
+          38.433
+        ]
+      ],
+      "raw": "WSRS31 RUMA 291550\nUUWV SIGMET 5 VALID 291600/291900 UUWV-\nUUWV MOSCOW FIR SEV ICE (FZRA) FCST E OF E03826 SFC/FL100 STNR NC="
     }
   ],
+  "vaac_active": [],
   "vaac_tokyo": [
     {
       "id": "20261229_28208001_0362",
