@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T03:38Z",
+  "updated_utc": "2026-12-30T03:43Z",
   "metar": {
     "RJAA": "METAR RJAA 300200Z VRB02KT 9999 FEW040 07/M04 Q1023 BECMG 35006KT",
     "PANC": "METAR PANC 300153Z 06005KT 10SM OVC060 M12/M16 A2900 RMK AO2 SLP824 T11171156 $",
@@ -445,48 +445,6 @@
         ]
       ],
       "raw": "WSRS31 RUSP 292256\nULLL SIGMET 15 VALID 300000/300400 ULLI-\nULLL SANKT-PETERBURG FIR SEV ICE (FZRA) FCST WI N6837 E06122 - N6832\nE06743 - N6725 E06702 - N6628 E06323 - N6427 E05959 - N6200 E05928 -\nN6002 E05200 - N6021 E04841 - N6203 E04644 - N6648 E05151 - N6703\nE05716 - N6837 E06122 SFC/FL100 STNR NC="
-    },
-    {
-      "id": "SARR RESISTENCIA A1",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 22000,
-      "from": 1798591320,
-      "to": 1798602120,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -28.583,
-          -59
-        ],
-        [
-          -27.55,
-          -58.683
-        ],
-        [
-          -27.667,
-          -56.417
-        ],
-        [
-          -27.55,
-          -55.65
-        ],
-        [
-          -27.917,
-          -55.433
-        ],
-        [
-          -29.05,
-          -56.7
-        ],
-        [
-          -28.583,
-          -59
-        ]
-      ],
-      "raw": "WSAG31 SARE 300042\nSARR SIGMET A1 VALID 300042/300342 SARE-\nSARR RESISTENCIA FIR SEV ICE FCST AT 0042Z\nWI S2835 W05900 - S2733 W05841 - S2740 W05625 - S2733 W05539 - S2755\nW05526 - S2903 W05642 - S2835 W05900 FL160/220 STNR INTSF="
     },
     {
       "id": "UATT AKTOBE 1",
