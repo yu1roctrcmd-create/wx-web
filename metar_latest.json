@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T23:38Z",
+  "updated_utc": "2026-12-31T00:08Z",
   "metar": {
     "RJAA": "METAR RJAA 302200Z 33004KT 280V360 9999 FEW040 SCT130 BKN/// 02/01 Q1018 NOSIG",
     "PANC": "SPECI PANC 302142Z 35006KT 1/4SM R07R/3500VP6000FT SN FZFG VV009 M09/M12 A2921 RMK AO2 TWR VIS 3/4 P0003 T10941117 $",
@@ -93,7 +93,7 @@
     "ROAH": "TAF ROAH 302305Z 3100/0106 31018KT 9999 FEW015 SCT025 BECMG 3118/3121 35028KT",
     "VVDN": "TAF VVDN 302300Z 3100/3124 11006KT 3500 BR FEW017 BECMG 3100/3101 8000 NSW BECMG 3120/3121 3500 BR",
     "RCKH": "TAF RCKH 302300Z 3100/0106 35005KT 6000 FEW010 BKN032 TEMPO 3100/3103 3200 BR TEMPO 3103/3109 33010KT TEMPO 3118/3124 3200 BR",
-    "KLAX": "TAF KLAX 302306Z 3023/3124 18008G19KT P6SM FEW022 BKN040 BKN070 FM310000 21015G20KT 3SM RA BR SCT015 OVC025 FM310300 20019KT 4SM -RA BR SCT015 OVC025 FM310600 20014KT 4SM -RA BR SCT015 OVC025 PROB30 3106/3112 VRB15G25KT 4SM -TSRA BKN025CB FM311200 16012KT 2SM -RA BR SCT008 OVC015 FM311800 20013KT 2SM -SHRA BR SCT008 OVC015 FM312100 22012KT 4SM -SHRA BR SCT015 OVC025",
+    "KLAX": "TAF KLAX 302340Z 3100/0106 19010G18KT P6SM VCSH SCT025 OVC040 FM310200 21019G25KT 4SM -RA BR SCT015 OVC025 FM310600 20015G23KT 5SM -RA SCT025 OVC035 FM310900 19012G20KT P6SM -RA SCT015 OVC025 PROB30 3109/3111 P6SM -TSRA BKN025CB FM311100 17014KT 4SM -RA BR SCT015 OVC025 PROB30 3111/3115 4SM -TSRA BKN025CB FM311500 18013KT 2SM -RA BR SCT008 OVC015 PROB30 3115/3118 2SM -TSRA BKN015CB FM311800 20012KT 2SM -RA BR SCT008 OVC015 FM312100 21013KT 4SM -RA BR SCT015 OVC025",
     "KONT": "TAF KONT 302329Z 3100/0106 VRB04KT 2SM -SHRA BR BKN007 OVC020 FM310300 26012KT 4SM -RA BR OVC020 FM311500 24006KT 2SM RA BR BKN010 OVC020 FM010000 28012G25KT 1SM -RA BR OVC008",
     "KSFO": "TAF KSFO 302325Z 3100/0106 23014G19KT 6SM HZ FEW045 OVC100 FM310900 21015G21KT 6SM -SHRA SCT005 BKN040 FM311500 22011KT P6SM VCSH SCT025 BKN070 FM010000 19010KT P6SM VCSH SCT030 BKN100",
     "KOAK": "TAF KOAK 302325Z 3100/0106 23015KT P6SM VCSH OVC100 FM311000 19010G18KT 6SM -SHRA SCT005 BKN035 FM311600 21010KT 6SM BR VCSH SCT005 BKN035 FM010000 18008KT P6SM VCSH SCT025 BKN050",
@@ -101,12 +101,12 @@
     "KDFW": "TAF KDFW 302320Z 3100/0106 16010KT P6SM FEW250 FM311230 17009KT 6SM BR BKN008 FM311700 18013KT P6SM BKN015 FM311900 18015G25KT P6SM SCT025 FM010000 17012KT P6SM SCT250",
     "KIAH": "TAF KIAH 302320Z 3100/0106 16005KT P6SM FEW050 SCT150 FM310300 VRB04KT P6SM SCT040 TEMPO 3110/3114 5SM BR FEW006 FM311500 14010KT P6SM BKN050",
     "KORD": "TAF KORD 302320Z 3100/0106 VRB04KT P6SM SKC FM310400 19005KT P6SM SCT004 FM310700 20006KT 6SM BR OVC004 FM311600 20012KT P6SM SCT015 SCT100 FM312200 20007KT P6SM SCT080 BKN200",
-    "KJFK": "TAF KJFK 302032Z 3021/3124 31016G25KT P6SM FEW050 FM302300 32012KT P6SM SKC FM310400 33008KT P6SM SKC FM311500 33011KT P6SM FEW250",
+    "KJFK": "TAF KJFK 302339Z 3100/0106 31012KT P6SM SKC FM310400 33008KT P6SM FEW250 FM311500 33011KT P6SM SKC FM010000 33008KT P6SM SKC",
     "KRFD": "TAF KRFD 302320Z 3100/3124 17006KT 2SM BR OVC004 TEMPO 3103/3107 3/4SM BR OVC003 FM310800 20006KT 5SM BR BKN004 FM311400 18010KT P6SM SCT010 SCT100 FM312200 20007KT P6SM SCT080 BKN200",
     "KIND": "TAF KIND 302327Z 3100/0106 36004KT P6SM FEW250 FM310500 18003KT P6SM FEW250 TEMPO 3105/3109 1SM BCFG FEW250 FM310900 18004KT 2SM BCFG FEW250 FM311500 18006KT P6SM FEW250",
     "KDTW": "TAF KDTW 302320Z 3100/0106 28004KT P6SM BKN150 FM310400 24004KT P6SM SCT120 FM311700 21009KT P6SM BKN080 FM010000 19006KT P6SM BKN090",
-    "KMSP": "TAF KMSP 302016Z 3020/3124 15008KT P6SM SCT010 FM310200 15007KT 4SM BR BKN004 FM310800 14005KT 2SM BR BKN004 FM311800 14005KT P6SM SCT100",
-    "CYEG": "TAF CYEG 302040Z 3021/3118 VRB03KT P6SM BKN160 TEMPO 3021/3105 BKN110 FM310500 16005KT P6SM FEW180 PROB30 3110/3114 1/2SM FG VV002 FM311400 VRB03KT P6SM BKN180 TEMPO 3114/3118 BKN110 RMK NXT FCST BY 310000Z",
+    "KMSP": "TAF KMSP 302339Z 3100/0106 15008KT P6SM BKN015 FM310200 15007KT 4SM BR BKN004 FM310500 14005KT 2SM BR BKN004 FM311000 13006KT 4SM BR BKN020 FM311800 14005KT P6SM SCT100",
+    "CYEG": "TAF CYEG 302340Z 3100/3124 VRB03KT P6SM SCT080 BKN180 TEMPO 3100/3106 BKN080 FM310600 16005KT P6SM FEW180 PROB30 3110/3115 1/2SM FG VV002 FM311500 VRB03KT P6SM SCT150 BKN240 TEMPO 3115/3118 BKN110 FM311800 29005KT P6SM BKN090 BKN140 TEMPO 3118/3122 OVC070 BECMG 3119/3121 30010KT FM312200 30012KT 5SM -SN BKN020 OVC060 RMK NXT FCST BY 310300Z",
     "EHAM": "TAF EHAM 302318Z 3100/0106 21011KT 9999 SCT045 TEMPO 3100/3107 6000 SHRA SCT008 BKN012 SCT018CB TEMPO 3102/3117 24015G25KT PROB30 TEMPO 3107/3110 6000 SHRA SCT018CB TEMPO 3110/0106 6000 SHRAGS SCT018CB PROB40 TEMPO 3110/3112 4000 SHGSRA BKN008 BKN015CB BECMG 3115/3118 27015KT PROB40 TEMPO 3115/3117 27020G30KT 4000 SHGSRA BKN008 BKN015CB TEMPO 3117/3124 27017G27KT",
     "EBBR": "TAF EBBR 302300Z 3100/0106 23012KT 9999 FEW020TCU SCT035 PROB40 TEMPO 3103/3107 23015G25KT 3500 SHRA SCT012 BKN018CB PROB30 TEMPO 3115/3121 23018G32KT 3000 SHRA SHRAGS BKN020CB",
     "EDDF": "TAF EDDF 302300Z 3100/0106 20012KT 9999 BKN020 TEMPO 3100/3103 RA TEMPO 3107/3113 SHRA BKN020CB BECMG 3109/3112 22015G25KT SCT020 BECMG 3116/3118 21013KT BKN025 PROB30 TEMPO 3120/0106 SHRA BKN025TCU",
@@ -122,7 +122,7 @@
     "EGSS": "TAF EGSS 302258Z 3100/0106 24010KT 9999 FEW025 PROB40 TEMPO 3105/3109 25015G25KT 5000 SHRA BKN009 TEMPO 3109/3118 27015G25KT 7000 SHRA PROB30 TEMPO 3109/3116 27020G35KT 3000 +SHRA BKN012 TEMPO 3118/3121 27017G27KT PROB30 TEMPO 3118/3121 7000 SHRA BECMG 0103/0106 18007KT",
     "EPWA": "TAF EPWA 302330Z 3100/3124 18005KT 9999 SCT040 PROB40 TEMPO 3119/3124 4000 RA BR BKN004 BKN010 ",
     "UHPP": "TAF UHPP 302310Z 3100/0106 01003G10MPS 9999 SCT030CB BKN050 TEMPO 3103/3122 31005G14MPS 2000 SHSN BLSN SCT012 BKN020CB OVC050",
-    "EFHK": "TAF EFHK 302035Z 3021/3121 16004KT 9999 -FZRA FEW009 BKN011 BECMG 3021/3023 NSW BKN009 TEMPO 3023/3103 5000 BR BECMG 3103/3105 7000 -DZ OVC004 TEMPO 3105/3114 4500 DZRA OVC005 BECMG 3114/3116 BKN006 TEMPO 3114/3121 4500 RADZ",
+    "EFHK": "TAF EFHK 302336Z 3100/3124 12004KT 9999 BKN006 TEMPO 3100/3102 5000 BR BKN004 BECMG 3102/3104 7000 -DZ OVC004 TEMPO 3104/3114 4500 DZRA OVC005 BECMG 3114/3116 9999 BKN006 TEMPO 3116/3124 4500 RADZ",
     "LBBG": "TAF LBBG 302300Z 3100/3124 VRB04KT 8000 SCT045 TEMPO 3100/3107 3000 BR BKN007 PROB40 3102/3106 0600 FG BKN002 TEMPO 3118/3124 3000 BR BKN007",
     "LTAC": "TAF LTAC 302240Z 3100/3124 VRB02KT 9999 SCT040 PROB30 3103/3106 4000 BR BECMG 3112/3115 CAVOK",
     "UBBB": "TAF UBBB 302303Z 3100/3124 36016KT 8000 BKN010 OVC020 TX08/3109Z TN05/3102Z TEMPO 3100/3112 32022KT 2500 -RA BKN005 TEMPO 3112/3124 33024KT 4000 -SHRA BKN006 SCT020CB",
@@ -150,146 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "ULLL SANKT-PETERBURG 10",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 10000,
-      "from": 1798664400,
-      "to": 1798675200,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          67.735,
-          67.302
-        ],
-        [
-          67.21,
-          66.138
-        ],
-        [
-          66.483,
-          63.283
-        ],
-        [
-          64.55,
-          59.983
-        ],
-        [
-          61.883,
-          59.1
-        ],
-        [
-          60.017,
-          51.85
-        ],
-        [
-          62.2,
-          46.667
-        ],
-        [
-          65.65,
-          50.267
-        ],
-        [
-          67.3,
-          45.7
-        ],
-        [
-          70.3,
-          49.217
-        ],
-        [
-          71.35,
-          64.867
-        ],
-        [
-          70.253,
-          65.982
-        ],
-        [
-          69.85,
-          66.2
-        ],
-        [
-          68.89,
-          66.71
-        ],
-        [
-          68.485,
-          67.78
-        ],
-        [
-          68.367,
-          67.9
-        ],
-        [
-          67.735,
-          67.302
-        ]
-      ],
-      "raw": "WSRS31 RUSP 302021\nULLL SIGMET 10 VALID 302100/310000 ULLI-\nULLL SANKT-PETERBURG FIR SEV ICE (FZRA) FCST WI N7121 E06452 - N6822\nE06754 - N6726 E06701 - N6629 E06317 - N6433 E05959 - N6153 E05906 -\nN6001 E05151 - N6212 E04640 - N6539 E05016 - N6718 E04542 - N7018\nE04913 - N7121 E06452 SFC/FL100 STNR NC="
-    },
-    {
-      "id": "SOOO CAYENNE 14",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 21000,
-      "from": 1798664400,
-      "to": 1798675200,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          10.244,
-          -36.108
-        ],
-        [
-          7.731,
-          -35.035
-        ],
-        [
-          5,
-          -40
-        ],
-        [
-          5,
-          -48
-        ],
-        [
-          4.522,
-          -51.11
-        ],
-        [
-          4.613,
-          -51.428
-        ],
-        [
-          6.25,
-          -54
-        ],
-        [
-          8,
-          -54
-        ],
-        [
-          6.25,
-          -47.25
-        ],
-        [
-          9.75,
-          -44.75
-        ],
-        [
-          10.244,
-          -36.108
-        ]
-      ],
-      "raw": "WSFG20 TFFF 302055\nSOOO SIGMET 14 VALID 302100/310000 TFFF-\nSOOO CAYENNE FIR/UIR SEV ICE FCST WI N0430 W05115 - N0615 W05400 -\nN0800 W05400 - N0615 W04715 - N0945 W04445 - N1015 W03600 - N0745\nW03500 - N0500 W04000 - N0500 W04800 - N0430 W05115 FL160/210 STNR NC\n="
-    },
     {
       "id": "UUWV MOSCOW 5",
       "src": "isigmet",
@@ -357,88 +217,6 @@
         ]
       ],
       "raw": "WSNZ21 NZKL 302135\nNZZC SIGMET 34 VALID 302139/310139 NZKL-\nNZZC NEW ZEALAND FIR SEV ICE FCST WI S4300 E16840 - S4150 E17000 -\nS4320 E17050 - S4410 E16910 - S4300 E16840 FL110/230 MOV NE 20KT NC="
-    },
-    {
-      "id": "UNKL KRASNOYARSK 6",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 10000,
-      "from": 1798668000,
-      "to": 1798675200,
-      "dir": "E",
-      "spd": "10",
-      "coords": [
-        [
-          71.894,
-          76.094
-        ],
-        [
-          70.88,
-          78.57
-        ],
-        [
-          70.869,
-          78.577
-        ],
-        [
-          70.867,
-          78.583
-        ],
-        [
-          70.642,
-          78.728
-        ],
-        [
-          69.69,
-          79.36
-        ],
-        [
-          68.66,
-          80.1
-        ],
-        [
-          67.4,
-          81.75
-        ],
-        [
-          67.22,
-          81.975
-        ],
-        [
-          67,
-          83.517
-        ],
-        [
-          66.65,
-          88.433
-        ],
-        [
-          67.333,
-          92
-        ],
-        [
-          68.05,
-          87.65
-        ],
-        [
-          69.383,
-          88.367
-        ],
-        [
-          69.567,
-          86.283
-        ],
-        [
-          72.617,
-          82.367
-        ],
-        [
-          71.894,
-          76.094
-        ]
-      ],
-      "raw": "WSRA31 RUKR 302131\nUNKL SIGMET 6 VALID 302200/310000 UNKL-\nUNKL KRASNOYARSK FIR SEV ICE (FZRA) FCST WI N7237 E08222 - N6934\nE08617 - N6923 E08822 - N6803 E08739 - N6720 E09200 - N6639 E08826 -\nN6700 E08331 - N6714 E08153 - N6840 E08000 - N7052 E07835 - N7153\nE07600 - N7237 E08222 SFC/FL100 MOV E 20KMH NC="
     },
     {
       "id": "SAVF COMODORO RIVADAVIA B5",
@@ -1413,6 +1191,426 @@
         ]
       ],
       "raw": "WSBZ23 SBGL 302325\nSBAO SIGMET 16 VALID 302330/310330 SBAO - SBAO ATLANTICO FIR SEV ICE FCST WI S3400 W05024 - S3441 W04557 - S3456 W04341 - S3357 W04447 - S3310 W04607 - S3339 W04639 - S3342 W04648 - S3335 W04816 - S3332 W04823 - S3243 W04909 - S3400 W05024 FL150/210 STNR NC="
+    },
+    {
+      "id": "UNKL KRASNOYARSK 7",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1798675200,
+      "to": 1798686000,
+      "dir": "E",
+      "spd": "10",
+      "coords": [
+        [
+          71.894,
+          76.094
+        ],
+        [
+          70.88,
+          78.57
+        ],
+        [
+          70.869,
+          78.577
+        ],
+        [
+          70.867,
+          78.583
+        ],
+        [
+          70.641,
+          78.729
+        ],
+        [
+          69.69,
+          79.36
+        ],
+        [
+          68.66,
+          80.1
+        ],
+        [
+          67.4,
+          81.75
+        ],
+        [
+          66.56,
+          82.8
+        ],
+        [
+          65.36,
+          83.61
+        ],
+        [
+          64.33,
+          84.26
+        ],
+        [
+          63.451,
+          84.8
+        ],
+        [
+          63.45,
+          84.8
+        ],
+        [
+          63.45,
+          84.8
+        ],
+        [
+          63.44,
+          84.85
+        ],
+        [
+          62.13,
+          83.87
+        ],
+        [
+          60.915,
+          83.053
+        ],
+        [
+          60.65,
+          91.333
+        ],
+        [
+          61.017,
+          93.417
+        ],
+        [
+          61.85,
+          92.65
+        ],
+        [
+          62.867,
+          93.617
+        ],
+        [
+          67.333,
+          92
+        ],
+        [
+          68.05,
+          87.65
+        ],
+        [
+          69.75,
+          87.5
+        ],
+        [
+          69.567,
+          86.283
+        ],
+        [
+          71.767,
+          85.167
+        ],
+        [
+          72.617,
+          82.367
+        ],
+        [
+          71.894,
+          76.094
+        ]
+      ],
+      "raw": "WSRA31 RUKR 302223\nUNKL SIGMET 7 VALID 310000/310300 UNKL-\nUNKL KRASNOYARSK FIR SEV ICE (FZRA) FCST WI N7237 E08222 - N7146\nE08510 - N6934 E08617 - N6945 E08730 - N6803 E08739 - N6720 E09200 -\nN6252 E09337 - N6151 E09239 - N6101 E09325 - N6039 E09120 - N6055\nE08300 - N6327 E08448 - N6625 E08253 - N6840 E08000 - N7052 E07835 -\nN7153 E07600 - N7237 E08222 SFC/FL100 MOV E 20KMH NC="
+    },
+    {
+      "id": "SOOO CAYENNE 01",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 18000,
+      "top": 20000,
+      "from": 1798675200,
+      "to": 1798686000,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          8.338,
+          -35.294
+        ],
+        [
+          7.731,
+          -35.035
+        ],
+        [
+          5,
+          -40
+        ],
+        [
+          5,
+          -48
+        ],
+        [
+          5,
+          -48
+        ],
+        [
+          4.558,
+          -50.601
+        ],
+        [
+          6.5,
+          -54
+        ],
+        [
+          9.25,
+          -54
+        ],
+        [
+          7.5,
+          -45.75
+        ],
+        [
+          10,
+          -44.5
+        ],
+        [
+          10.25,
+          -36.25
+        ],
+        [
+          8.338,
+          -35.294
+        ]
+      ],
+      "raw": "WSFG20 TFFF 310002\nSOOO SIGMET 01 VALID 310000/310300 TFFF-\nSOOO CAYENNE FIR/UIR SEV ICE FCST WI N0430 W05030 - N0630 W05400 -\nN0915 W05400 - N0730 W04545 - N1000 W04430 - N1015 W03615 - N0745\nW03500 - N0500 W04000 - N0500 W04800 - N0430 W05030 FL180/200 STNR NC\n="
+    },
+    {
+      "id": "ULLL SANKT-PETERBURG 11",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1798675200,
+      "to": 1798689600,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          64.866,
+          60.673
+        ],
+        [
+          65.34,
+          61.38
+        ],
+        [
+          65.98,
+          62.54
+        ],
+        [
+          66.51,
+          63.45
+        ],
+        [
+          66.613,
+          63.857
+        ],
+        [
+          67.917,
+          67.5
+        ],
+        [
+          68.811,
+          66.92
+        ],
+        [
+          68.89,
+          66.71
+        ],
+        [
+          69.85,
+          66.2
+        ],
+        [
+          70.262,
+          65.977
+        ],
+        [
+          71.433,
+          65.217
+        ],
+        [
+          71.183,
+          57.7
+        ],
+        [
+          68.317,
+          59.767
+        ],
+        [
+          67,
+          58.05
+        ],
+        [
+          66.817,
+          51.85
+        ],
+        [
+          62.25,
+          46.317
+        ],
+        [
+          60.017,
+          51.767
+        ],
+        [
+          61.883,
+          59.15
+        ],
+        [
+          64.45,
+          59.933
+        ],
+        [
+          64.866,
+          60.673
+        ]
+      ],
+      "raw": "WSRS31 RUSP 302228\nULLL SIGMET 11 VALID 310000/310400 ULLI-\nULLL SANKT-PETERBURG FIR SEV ICE (FZRA) FCST WI N7126 E06513 - N6755\nE06730 - N6632 E06338 - N6427 E05956 - N6153 E05909 - N6001 E05146 -\nN6215 E04619 - N6649 E05151 - N6700 E05803 - N6819 E05946 - N7111\nE05742 - N7126 E06513 SFC/FL100 STNR NC="
+    },
+    {
+      "id": "ULLL SANKT-PETERBURG 12",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 10000,
+      "from": 1798675200,
+      "to": 1798689600,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          70.55,
+          55.167
+        ],
+        [
+          69,
+          56.25
+        ],
+        [
+          68.933,
+          53.55
+        ],
+        [
+          67.85,
+          49.083
+        ],
+        [
+          66.85,
+          47.567
+        ],
+        [
+          66.817,
+          45.9
+        ],
+        [
+          67.35,
+          44.95
+        ],
+        [
+          67.867,
+          46.817
+        ],
+        [
+          68.433,
+          45.917
+        ],
+        [
+          68.633,
+          43.3
+        ],
+        [
+          70.517,
+          49.5
+        ],
+        [
+          70.55,
+          55.167
+        ]
+      ],
+      "raw": "WSRS31 RUSP 302231\nULLL SIGMET 12 VALID 310000/310400 ULLI-\nULLL SANKT-PETERBURG FIR SEV ICE (FZRA) FCST WI N7033 E05510 - N6900\nE05615 - N6856 E05333 - N6751 E04905 - N6651 E04734 - N6649 E04554 -\nN6721 E04457 - N6752 E04649 - N6826 E04555 - N6838 E04318 - N7031\nE04930 - N7033 E05510 SFC/FL100 STNR NC="
+    },
+    {
+      "id": "YMMM MELBOURNE U01",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 16000,
+      "from": 1798675260,
+      "to": 1798689660,
+      "dir": "E",
+      "spd": "15",
+      "coords": [
+        [
+          -59.333,
+          136
+        ],
+        [
+          -53.5,
+          147.333
+        ],
+        [
+          -47.833,
+          147
+        ],
+        [
+          -49.833,
+          151.833
+        ],
+        [
+          -54.833,
+          152.5
+        ],
+        [
+          -61.667,
+          138.667
+        ],
+        [
+          -59.333,
+          136
+        ]
+      ],
+      "raw": "WSAU21 YMMC 302308\nYMMM SIGMET U01 VALID 310001/310401 YMMC-\nYMMM MELBOURNE FIR SEV ICE FCST WI S5920 E13600 - S5330 E14720 -\nS4750 E14700 - S4950 E15150 - S5450 E15230 - S6140 E13840 SFC/FL160\nMOV E 15KT NC="
+    },
+    {
+      "id": "YMMM MELBOURNE X01",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 14000,
+      "from": 1798675320,
+      "to": 1798689720,
+      "dir": "SE",
+      "spd": "20",
+      "coords": [
+        [
+          -63,
+          159.667
+        ],
+        [
+          -58.333,
+          159.833
+        ],
+        [
+          -57,
+          163
+        ],
+        [
+          -65.167,
+          163
+        ],
+        [
+          -63,
+          159.667
+        ]
+      ],
+      "raw": "WSAU21 YMMC 302309\nYMMM SIGMET X01 VALID 310002/310402 YMMC-\nYMMM MELBOURNE FIR SEV ICE FCST WI S6300 E15940 - S5820 E15950 -\nS5700 E16300 - S6510 E16300 SFC/FL140 MOV SE 20KT NC="
     }
   ],
   "vaac_active": [],
@@ -1523,18 +1721,6 @@
   "vaac_toulouse": [
     {
       "vaac": "TOULOUSE",
-      "volcano": "TERCEIRA 382050",
-      "psn": "N3843 W02719",
-      "lat": 38.717,
-      "lon": -27.317,
-      "status": "EXER",
-      "issued": "2026-12-09T12:45:03Z",
-      "text": "VA ADVISORY\nSTATUS: EXER\nDTG: 20261209/1245Z\nVAAC: TOULOUSE\nVOLCANO: TERCEIRA 382050\nPSN: N3843 W02719\nAREA: AZORES-TERCEIRA RIFT VOLCANIC PROVINCE\nSOURCE ELEV: 1023M\nADVISORY NR: 2026/5\nINFO SOURCE: END OF EXERCISE VOLCAZO 26.02 \nAVIATION COLOUR CODE: GREEN\nERUPTION DETAILS: ERUPTION AT 20261209/0630Z END OF EXERCISE  VOLCAZO 26.02 \nOBS VA DTG: 09/1245Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL030 180/20KT \nFCST VA CLD +6 HR: 09/1845Z NO VA EXP\nFCST VA CLD +12 HR: 10/0045Z NO VA EXP\nFCST VA CLD +18 HR: 10/0645Z NO VA EXP\nRMK:  END OF VOLCAZO 2026.02  EXERCISE PLEASE DISREGARD.  EXERCISE EXERCISE EXERCISE\nNXT ADVISORY: NO FURTHER ADVISORIES=",
-      "img_url": "https://vaac.meteo.fr/advisory/2026/382050_20261209124503/382050_20261209124503_vag.png",
-      "text_url": "https://vaac.meteo.fr/advisory/2026/382050_20261209124503/382050_20261209124503/"
-    },
-    {
-      "vaac": "TOULOUSE",
       "volcano": "TENERIFE 383030",
       "psn": "N2816 W01638",
       "lat": 28.267,
@@ -1568,6 +1754,18 @@
       "text": "VA ADVISORY\nSTATUS: EXER\nDTG: 20261118/1533Z\nVAAC: TOULOUSE\nVOLCANO: VESUVIUS 211020\nPSN: N4049 E01425\nAREA: ITALIAN PENINSULA VOLCANIC PROVINCES\nSOURCE ELEV: 1281M\nADVISORY NR: 2026/4\nINFO SOURCE: EXERCISE VOLCEX26 EXERCISE\nAVIATION COLOUR CODE: GREEN\nERUPTION DETAILS: ERUPTION AT 20261118/0800Z EXERCISE VOLCEX26  EXERCISE\nOBS VA DTG: 18/1545Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL100 270/25KT\nFCST VA CLD +6 HR: 18/2145Z NO VA EXP\nFCST VA CLD +12 HR: 19/0345Z NO VA EXP\nFCST VA CLD +18 HR: 19/0945Z NO VA EXP\nRMK:  END OF EXERCISE VOLCEX PLEASE  DISREGARD. EXERCISE EXERCISE  EXERCISE\nNXT ADVISORY: NO FURTHER ADVISORIES=",
       "img_url": "https://vaac.meteo.fr/advisory/2026/211020_20261118153356/211020_20261118153356_vag.png",
       "text_url": "https://vaac.meteo.fr/advisory/2026/211020_20261118153356/211020_20261118153356/"
+    },
+    {
+      "vaac": "TOULOUSE",
+      "volcano": "ETNA 211060",
+      "psn": "N3744 E01459",
+      "lat": 37.733,
+      "lon": 14.983,
+      "status": "",
+      "issued": "2026-10-30T15:41:27Z",
+      "text": "VA ADVISORY\nDTG: 20261030/1541Z\nVAAC: TOULOUSE\nVOLCANO: ETNA 211060\nPSN: N3744 E01459\nAREA: SICILY VOLCANIC PROVINCE\nSOURCE ELEV: 3357M\nADVISORY NR: 2026/211\nINFO SOURCE: VONA, SAT IMAGERY, WEBCAM\nAVIATION COLOUR CODE: ORANGE\nERUPTION DETAILS: ERUPTION AT 20261029/0600Z NO ASH CLOUD IS PRODUCED\nOBS VA DTG: 30/1530Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL100/130 265/10KT\nFCST VA CLD +6 HR: 30/2130Z NO VA EXP\nFCST VA CLD +12 HR: 31/0330Z NO VA EXP\nFCST VA CLD +18 HR: 31/0930Z NO VA EXP\nRMK:  VA NOT DETECTABLE IN SPITE OF GOOD VISIBILITY. ASH POSSIBLE IN THE VICINITY OF THE CRATER. NO ASH CLOUD IS PRODUCED\nNXT ADVISORY: NO FURTHER ADVISORIES=",
+      "img_url": "https://vaac.meteo.fr/advisory/2026/211060_20261030154127/211060_20261030154127_vag.png",
+      "text_url": "https://vaac.meteo.fr/advisory/2026/211060_20261030154127/211060_20261030154127/"
     }
   ]
 }
