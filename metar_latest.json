@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T15:38Z",
+  "updated_utc": "2027-01-01T16:08Z",
   "metar": {
     "RJAA": "METAR RJAA 011400Z AUTO 31015KT 9999 NCD 02/M09 Q1006 NOSIG",
     "PANC": "METAR PANC 011353Z 04006KT 10SM CLR M09/M11 A2937 RMK AO2 SLP950 T10891111",
@@ -79,7 +79,7 @@
     "PANC": "TAF PANC 011127Z 0112/0218 01007KT P6SM BKN100 WS020/12020KT FM011800 02007KT P6SM BKN100 WS020/12030KT FM020600 02006KT P6SM BKN080",
     "PAFA": "TAF PAFA 011140Z 0112/0218 00000KT 6SM -SHSN BR SCT025 OVC080 FM011700 00000KT P6SM FEW060 SCT120",
     "PAED": "TAF PAED 011400Z 0114/0220 03006KT 9999 VCSH FEW020 BKN050 OVC100 620505 520204 QNH2925INS BECMG 0202/0203 01009KT 9999 -FZRASN SCT020 BKN035 OVC050 690001 620357 530208 QNH2924INS BECMG 0206/0207 01006KT 9999 VCSH SCT020 BKN050 OVC100 620505 520204 QNH2926INS TXM01/0203Z TNM10/0114Z",
-    "KSEA": "TAF KSEA 011120Z 0112/0218 13008KT P6SM BKN050 BKN080 FM011700 09004KT P6SM OVC100 FM012100 35006KT P6SM OVC080 FM020500 09006KT P6SM OVC050",
+    "KSEA": "TAF KSEA 011543Z 0116/0218 13008KT P6SM VCSH OVC060 FM011700 09006KT P6SM OVC100 FM012100 35008KT P6SM OVC080 FM020500 09006KT P6SM OVC050 FM020900 16005KT P6SM FEW025 OVC040",
     "ZSPD": "TAF ZSPD 010911Z 0112/0218 31005MPS 6000 BKN030 TX05/0206Z TN00/0122Z TN00/0218Z",
     "ZSSS": "TAF ZSSS 010911Z 0112/0218 31004MPS 6000 BKN030 TX05/0206Z TNM01/0122Z TN00/0218Z",
     "RJFR": "TAF RJFR 011105Z 0112/0218 29016KT 9999 BKN030 TEMPO 0118/0121 4000 -SHSN BECMG 0122/0200 28022G34KT",
@@ -93,12 +93,12 @@
     "ROAH": "TAF ROAH 011105Z 0112/0218 36018KT 9999 FEW030 BKN040",
     "VVDN": "TAF VVDN 011400Z 0115/0215 08006KT 9999 SCT015 BKN040 TEMPO 0115/0122 4000 RA BR TEMPO 0122/0202 2800 RA BR TEMPO 0202/0206 4000 RA BR BECMG 0206/0207 36013KT TEMPO 0207/0215 02015G25KT 2500 RA BR",
     "RCKH": "TAF RCKH 011100Z 0112/0218 35005KT 9999 FEW015 BKN032 TEMPO 0115/0121 03005KT TEMPO 0203/0209 29005KT TEMPO 0213/0218 03005KT",
-    "KLAX": "TAF KLAX 011354Z 0114/0218 16018G28KT 5SM -RA BR BKN015 OVC035 PROB30 0114/0117 1SM TSRA BKN015CB FM011700 17017G28KT 2SM RA BR SCT007 OVC015 TEMPO 0117/0120 1SM TSRA OVC007CB FM012100 15010KT 2SM RA BR SCT005 OVC008 PROB30 0121/0123 -TSRA OVC005CB FM012300 18010KT 3SM -RA BR SCT008 OVC015 FM020400 28014G24KT 5SM -SHRA BR BKN015 OVC025 FM021000 29012G20KT P6SM SCT015 OVC025",
+    "KLAX": "TAF KLAX 011554Z 0116/0218 19018G28KT 5SM -RA BR OVC035 PROB30 0116/0117 1SM TSRA BKN015CB FM011700 17017G28KT 2SM RA BR SCT007 OVC015 TEMPO 0117/0120 1SM TSRA OVC007CB FM012100 15010KT 2SM RA BR SCT005 OVC008 PROB30 0121/0123 -TSRA OVC005CB FM012300 18010KT 3SM -RA BR SCT008 OVC015 FM020400 28014G24KT 5SM -SHRA BR BKN015 OVC025 FM021000 29012G20KT P6SM SCT015 OVC025",
     "KONT": "TAF KONT 011534Z 0116/0218 12010G18KT 3SM SHRA BR VCTS FEW008 OVC025CB TEMPO 0116/0120 1 1/2SM TSRA BR SCT008 BKN012CB FM020600 25010KT 4SM -SHRA BKN020 OVC035 FM021200 VRB05KT P6SM SCT025 BKN035",
     "KSFO": "TAF KSFO 011500Z 0115/0218 06015KT P6SM VCSH BKN050 OVC150 FM011800 07005KT P6SM VCSH BKN050 OVC150 FM020300 31010KT P6SM BKN050 FM020500 31015G25KT P6SM SCT250 FM021200 29020G30KT P6SM SCT250",
     "KOAK": "TAF KOAK 011321Z 0113/0218 04012KT P6SM VCSH BKN050 OVC150 FM020300 33006KT P6SM BKN050 FM020800 31015G20KT P6SM SCT250 FM021200 30018G25KT P6SM SCT250",
     "KMHR": "TAF KMHR 011120Z 0112/0212 33006KT P6SM FEW040 FM011400 34012KT P6SM OVC050 FM011600 34010KT P6SM -SHRA OVC025 FM020400 VRB05KT 6SM BR BKN250 TEMPO 0209/0211 3SM BR BKN006",
-    "KDFW": "TAF KDFW 011440Z 0115/0218 19011KT P6SM SCT018 BKN250 TEMPO 0115/0117 BKN018 FM011700 20014KT P6SM SCT035 FM020800 18010KT P6SM BKN010 FM021700 17015G25KT P6SM BKN025",
+    "KDFW": "TAF KDFW 011554Z 0116/0218 19014KT P6SM FEW025 FM020800 18010KT P6SM BKN010 FM021700 17015G25KT P6SM BKN025",
     "KIAH": "TAF KIAH 011457Z 0115/0218 15005KT 3SM BR BKN025 FM011700 18008KT P6SM VCSH FEW015 BKN025 FM012000 19010KT P6SM SCT025 BKN035 FM020000 16008KT P6SM BKN035 FM020900 16005KT P6SM SCT020 BKN035",
     "KORD": "TAF KORD 011459Z 0115/0218 03005KT P6SM SCT020 BKN035 FM011800 04009KT P6SM OVC020 FM020600 09005KT P6SM SCT020 FM021400 13009KT P6SM SCT025",
     "KJFK": "TAF KJFK 011434Z 0115/0218 01006KT P6SM FEW150 FM011800 19005KT P6SM FEW150 FM020100 35005KT P6SM SCT150 FM020500 35005KT P6SM FEW035 BKN120 FM020900 01006KT P6SM VCSH SCT015 OVC030 TEMPO 0212/0216 6SM -RASN BKN015 OVC025 FM021700 01012KT 5SM -RASN BR BKN025",
@@ -150,336 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "SEFG GUAYAQUIL 9",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 18000,
-      "top": 22000,
-      "from": 1798804500,
-      "to": 1798818900,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          1.4,
-          -78.833
-        ],
-        [
-          1.4,
-          -78.81
-        ],
-        [
-          1.18,
-          -78.46
-        ],
-        [
-          1.2,
-          -78.31
-        ],
-        [
-          0.92,
-          -78.19
-        ],
-        [
-          0.8,
-          -77.88
-        ],
-        [
-          0.84,
-          -77.7
-        ],
-        [
-          0.75,
-          -77.67
-        ],
-        [
-          0.67,
-          -77.59
-        ],
-        [
-          0.65,
-          -77.47
-        ],
-        [
-          0.41,
-          -77.42
-        ],
-        [
-          0.33,
-          -77.19
-        ],
-        [
-          0.35,
-          -77.08
-        ],
-        [
-          0.29,
-          -76.98
-        ],
-        [
-          0.25,
-          -76.8
-        ],
-        [
-          0.24,
-          -76.41
-        ],
-        [
-          0.36,
-          -76.41
-        ],
-        [
-          0.43,
-          -76.28
-        ],
-        [
-          0.33,
-          -76.05
-        ],
-        [
-          0.14,
-          -75.89
-        ],
-        [
-          0.03,
-          -75.76
-        ],
-        [
-          0.03,
-          -75.6
-        ],
-        [
-          -0.08,
-          -75.44
-        ],
-        [
-          -0.11,
-          -75.28
-        ],
-        [
-          -0.17,
-          -75.37
-        ],
-        [
-          -0.12,
-          -75.61
-        ],
-        [
-          -0.19,
-          -75.62
-        ],
-        [
-          -0.2,
-          -75.52
-        ],
-        [
-          -0.44,
-          -75.39
-        ],
-        [
-          -0.55,
-          -75.23
-        ],
-        [
-          -0.8,
-          -75.27
-        ],
-        [
-          -0.96,
-          -75.21
-        ],
-        [
-          -0.99,
-          -75.31
-        ],
-        [
-          -0.91,
-          -75.39
-        ],
-        [
-          -1.55,
-          -75.56
-        ],
-        [
-          -1.79,
-          -75.78
-        ],
-        [
-          -2.14,
-          -76.05
-        ],
-        [
-          -2.35,
-          -76.34
-        ],
-        [
-          -2.59,
-          -76.64
-        ],
-        [
-          -2.87,
-          -77.48
-        ],
-        [
-          -3.02,
-          -77.86
-        ],
-        [
-          -3.22,
-          -78.06
-        ],
-        [
-          -3.39,
-          -78.19
-        ],
-        [
-          -3.47,
-          -78.12
-        ],
-        [
-          -3.51,
-          -78.22
-        ],
-        [
-          -3.41,
-          -78.25
-        ],
-        [
-          -3.4,
-          -78.34
-        ],
-        [
-          -3.53,
-          -78.38
-        ],
-        [
-          -3.75,
-          -78.4
-        ],
-        [
-          -3.96,
-          -78.5
-        ],
-        [
-          -3.96,
-          -78.56
-        ],
-        [
-          -4.15,
-          -78.58
-        ],
-        [
-          -4.31,
-          -78.64
-        ],
-        [
-          -4.45,
-          -78.62
-        ],
-        [
-          -4.59,
-          -78.68
-        ],
-        [
-          -4.69,
-          -78.87
-        ],
-        [
-          -4.833,
-          -78.884
-        ],
-        [
-          -4.833,
-          -79.389
-        ],
-        [
-          -4.824,
-          -79.397
-        ],
-        [
-          -2.483,
-          -78.767
-        ],
-        [
-          1.4,
-          -78.833
-        ]
-      ],
-      "raw": "WSEQ31 SEGU 011155\nSEFG SIGMET 9 VALID 011155/011555 SEGU-\nSEFG GUAYAQUIL FIR SEV ICE OBS AT 1140Z E OF LINE N0125 W07850 - S0229 W07846 - S0450 W07924 FL180/220 STNR NC="
-    },
-    {
-      "id": "GOOO DAKAR OCEANIC A07",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 26000,
-      "from": 1798804800,
-      "to": 1798819200,
-      "dir": "E",
-      "spd": "0",
-      "coords": [
-        [
-          -2,
-          -22.042
-        ],
-        [
-          -5.833,
-          -16.895
-        ],
-        [
-          -5.833,
-          -14.917
-        ],
-        [
-          -4.25,
-          -10.167
-        ],
-        [
-          -2,
-          -10.5
-        ],
-        [
-          -2,
-          -22.042
-        ]
-      ],
-      "raw": "WSSG31 GOOY 011142\nGOOO SIGMET A07 VALID 011200/011600 GOBD-\nGOOO DAKAR OCEANIC FIR/UIR SEV ICE FCST\nW OF LINE S0200 W01030 - S0415 W01010 - S0550 W01455\nFL160/260 MOV E NC="
-    },
-    {
-      "id": "CZWG WINNIPEG C2",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 3000,
-      "from": 1798805100,
-      "to": 1798819500,
-      "dir": "NE",
-      "spd": "15",
-      "coords": [
-        [
-          49.033,
-          -107.558
-        ],
-        [
-          49.7,
-          -107.575
-        ],
-        [
-          49.717,
-          -105.975
-        ],
-        [
-          49.05,
-          -105.958
-        ],
-        [
-          49.033,
-          -107.558
-        ]
-      ],
-      "raw": "WSCN03 CWAO 011209\nCZWG SIGMET C2 VALID 011205/011605 CWEG-\nCZWG WINNIPEG FIR SEV ICE (FZRA) FCST WI 40NM WID LINE BTN N4922 W10734 - N4923\nW10558 SFC/FL030 MOV NE 15KT NC="
-    },
     {
       "id": "EGTT LONDON 05",
       "src": "isigmet",
@@ -641,108 +311,6 @@
         ]
       ],
       "raw": "WSKO31 RKSI 011250\nRKRR SIGMET F04 VALID 011300/011700 RKSI-\nRKRR INCHEON FIR SEV ICE FCST N3758 E12359 - N3759 E12448 -\n       N3753 E12623 - N3619 E12811 - N3331 E12819 - N3228\n       E12729 - N3228 E12649 - N3501 E12359 FL010/070 STNR NC="
-    },
-    {
-      "id": "URRV ROSTOV-NA-DONU 2",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 0,
-      "top": 10000,
-      "from": 1798810200,
-      "to": 1798819200,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          50.908,
-          43.323
-        ],
-        [
-          50.75,
-          43.06
-        ],
-        [
-          49.96,
-          41.42
-        ],
-        [
-          49.39,
-          40.1
-        ],
-        [
-          49.25,
-          40.14
-        ],
-        [
-          49.1,
-          39.93
-        ],
-        [
-          49.05,
-          39.92
-        ],
-        [
-          49.05,
-          39.917
-        ],
-        [
-          48.873,
-          39.917
-        ],
-        [
-          48.85,
-          40.05
-        ],
-        [
-          48.78,
-          39.96
-        ],
-        [
-          48.788,
-          39.917
-        ],
-        [
-          48.385,
-          39.917
-        ],
-        [
-          48.38,
-          39.92
-        ],
-        [
-          48.378,
-          39.917
-        ],
-        [
-          48.276,
-          39.917
-        ],
-        [
-          48.25,
-          39.99
-        ],
-        [
-          48.186,
-          39.917
-        ],
-        [
-          47.967,
-          39.917
-        ],
-        [
-          46.483,
-          41.9
-        ],
-        [
-          48.55,
-          45.183
-        ],
-        [
-          50.908,
-          43.323
-        ]
-      ],
-      "raw": "WSRS31 RURD 011322\nURRV SIGMET 2 VALID 011330/011600 URRR-\nURRV ROSTOV-NA-DONU FIR SEV ICE (FZRA) FCST NW OF LINE N4758 E03955\n- N4629 E04154 - N4833 E04511 - N5055 E04319 SFC/FL100 STNR NC="
     },
     {
       "id": "ZPKM KUNMING 4",
@@ -1065,68 +633,6 @@
       "raw": "WSNZ21 NZKL 011519\nNZZC SIGMET 12 VALID 011522/011922 NZKL-\nNZZC NEW ZEALAND FIR SEV ICE FCST WI S4230 E17430 - S3950 E17720 -\nS4020 E17810 - S4300 E17450 - S4230 E17430 FL130/280 STNR NC="
     },
     {
-      "id": "SBCW CURITIBA 28",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 15000,
-      "top": 21000,
-      "from": 1798817400,
-      "to": 1798831800,
-      "dir": "E",
-      "spd": "5",
-      "coords": [
-        [
-          -25.528,
-          -54.077
-        ],
-        [
-          -25.56,
-          -54.02
-        ],
-        [
-          -25.66,
-          -53.94
-        ],
-        [
-          -25.63,
-          -53.89
-        ],
-        [
-          -25.8,
-          -53.83
-        ],
-        [
-          -25.885,
-          -53.83
-        ],
-        [
-          -26.8,
-          -52
-        ],
-        [
-          -26.817,
-          -51.95
-        ],
-        [
-          -25.967,
-          -52.433
-        ],
-        [
-          -25.55,
-          -52.4
-        ],
-        [
-          -25.3,
-          -54.017
-        ],
-        [
-          -25.528,
-          -54.077
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 011525\nSBCW SIGMET 28 VALID 011530/011930 SBCW - SBCW CURITIBA FIR SEV ICE FCST WI S2537 W05406 - S2537 W05405 - S2547 W05402 - S2648 W05200 - S2649 W05157 - S2558 W05226 - S2533 W05224 - S2518 W05401 - S2537 W05406 FL150/210 MOV E 05KT NC="
-    },
-    {
       "id": "SBCW CURITIBA 27",
       "src": "isigmet",
       "qual": "SEV",
@@ -1171,6 +677,94 @@
         ]
       ],
       "raw": "WSBZ23 SBGL 011525\nSBCW SIGMET 27 VALID 011530/011930 SBCW - SBCW CURITIBA FIR SEV ICE FCST WI S2918 W04720 - S2948 W04644 - S2956 W04626 - S2930 W04601 - S2831 W04512 - S2819 W04539 - S2817 W04543 - S2915 W04653 - S2918 W04720 FL150/210 MOV E 05KT NC="
+    },
+    {
+      "id": "CZWG WINNIPEG C3",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 0,
+      "top": 3000,
+      "from": 1798818300,
+      "to": 1798832700,
+      "dir": "NNE",
+      "spd": "15",
+      "coords": [
+        [
+          49,
+          -106.456
+        ],
+        [
+          49,
+          -106.686
+        ],
+        [
+          49.929,
+          -107.347
+        ],
+        [
+          51.372,
+          -106.616
+        ],
+        [
+          51.162,
+          -105.65
+        ],
+        [
+          49.971,
+          -106.253
+        ],
+        [
+          49.224,
+          -105.722
+        ],
+        [
+          49,
+          -106.456
+        ]
+      ],
+      "raw": "WSCN03 CWAO 011548\nCZWG SIGMET C3 VALID 011545/011945 CWEG-\nCZWG WINNIPEG FIR SEV ICE (FZRA) FCST WI 40NM WID LINE BTN N4905 W10611 - N4957\nW10648 - N5116 W10608 SFC/FL030 MOV NNE 15KT NC="
+    },
+    {
+      "id": "GOOO DAKAR OCEANIC A11",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 26000,
+      "from": 1798819200,
+      "to": 1798830000,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          0.333,
+          -25.176
+        ],
+        [
+          -4.583,
+          -18.574
+        ],
+        [
+          -4.583,
+          -12.167
+        ],
+        [
+          -1.667,
+          -7
+        ],
+        [
+          1.083,
+          -11.25
+        ],
+        [
+          0.333,
+          -18.667
+        ],
+        [
+          0.333,
+          -25.176
+        ]
+      ],
+      "raw": "WSSG31 GOOY 011519\nGOOO SIGMET A11 VALID 011600/011900 GOBD-\nGOOO DAKAR OCEANIC FIR/UIR SEV ICE FCST\nW OF LINE N0020 W01840 - N0105 W01115 - S0140 W00700 -\n          S0435 W01210\nFL160/260 STNR NC="
     }
   ],
   "vaac_active": [],
