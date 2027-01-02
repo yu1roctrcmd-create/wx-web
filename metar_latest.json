@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-02T15:08Z",
+  "updated_utc": "2027-01-02T15:38Z",
   "metar": {
     "RJAA": "METAR RJAA 021330Z 23003KT 9999 FEW030 M00/M03 Q1007 BECMG 26005KT",
     "PANC": "METAR PANC 021353Z 00000KT 10SM SCT060 BKN075 BKN110 M04/M06 A2933 RMK AO2 SLP934 T10391061",
@@ -93,7 +93,7 @@
     "ROAH": "TAF ROAH 021105Z 0212/0318 35018KT 9999 FEW035 BKN045 BECMG 0312/0315 01008KT",
     "VVDN": "TAF VVDN 021400Z 0215/0315 35007KT 9999 SCT015 BKN040 TEMPO 0215/0303 2800 RA BR TEMPO 0303/0310 4000 RA BR TEMPO 0310/0315 2800 RA BR",
     "RCKH": "TAF RCKH 021100Z 0212/0318 35005KT 9999 FEW020 SCT200 TEMPO 0218/0224 05005KT 5000 HZ BECMG 0301/0303 28007KT BECMG 0309/0311 36005KT",
-    "KLAX": "TAF KLAX 021128Z 0212/0318 08004KT P6SM VCSH FEW010 BKN035 FM021500 31010KT P6SM SCT050 BKN250 FM022100 29012G22KT P6SM BKN100 FM030100 33010KT P6SM SCT250 FM030600 02005KT P6SM BKN250 FM030900 06005KT P6SM BKN250",
+    "KLAX": "TAF KLAX 021507Z 0215/0318 34010KT P6SM FEW050 FEW250 FM022100 29012G22KT P6SM BKN100 FM030100 33010KT P6SM SCT250 FM030600 02005KT P6SM BKN250 FM030900 06005KT P6SM BKN250",
     "KONT": "TAF KONT 021149Z 0212/0318 VRB04KT P6SM FEW009 BKN025 BKN035 FM021500 VRB04KT P6SM SCT025 BKN050 FM022000 24010G18KT P6SM SCT050 SCT200 FM030200 VRB05KT P6SM FEW200",
     "KSFO": "TAF KSFO 021455Z 0215/0318 29012KT P6SM FEW070 FM021800 31015KT P6SM SCT050 FM030400 16010KT P6SM BKN250 FM030700 15018KT 4SM RA OVC050 FM031200 17023G30KT 2SM +RA OVC030 FM031400 25015G20KT 5SM -SHRA OVC030",
     "KOAK": "TAF KOAK 021130Z 0212/0318 31015G20KT P6SM SCT250 FM021800 32010KT P6SM SCT050 FM030300 21008KT P6SM VCSH BKN100 FM030900 14012G24KT 4SM RA OVC050 FM031200 14012KT 2SM +RA OVC030 FM031500 24017KT 5SM -SHRA OVC030",
@@ -104,7 +104,7 @@
     "KJFK": "TAF KJFK 021430Z 0215/0318 02011KT P6SM BKN070 FM021800 01015G23KT P6SM BKN100 FM022100 35015G23KT P6SM FEW250",
     "KRFD": "TAF KRFD 021450Z 0215/0312 05007KT P6SM BKN022 FM021800 11010KT P6SM SCT025 FM030200 13012KT P6SM SCT010 SCT250",
     "KIND": "TAF KIND 021120Z 0212/0318 05006KT P6SM SCT150 FM021500 08009KT P6SM FEW250",
-    "KDTW": "TAF KDTW 021138Z 0212/0318 36007KT P6SM BKN020 OVC035 FM021500 04007KT P6SM BKN020 FM022000 06006KT P6SM SCT020 FM030100 06005KT P6SM SKC FM030600 VRB03KT P6SM SKC",
+    "KDTW": "TAF KDTW 021508Z 0215/0318 06007KT P6SM BKN020 FM022000 06006KT P6SM SCT020 FM030100 06005KT P6SM SKC FM030600 VRB03KT P6SM SKC",
     "KMSP": "TAF KMSP 021449Z 0215/0318 13008KT P6SM OVC025 FM022100 13012G20KT P6SM BKN025 FM030200 14013G22KT P6SM SCT020 BKN050 FM030800 13016G24KT P6SM OVC025 FM031200 13016G28KT P6SM OVC020",
     "CYEG": "TAF CYEG 021440Z 0215/0312 VRB03KT P6SM SCT180 FM021700 14006KT P6SM BKN150 FM022200 12006KT P6SM OVC080 FM030100 10006KT P6SM OVC040 TEMPO 0301/0304 4SM -SHSN OVC020 FM030400 10006KT 2SM -SN SCT008 OVC015 TEMPO 0304/0310 3/4SM -SHSN VV008 FM031000 VRB03KT 5SM -SN FEW008 OVC012 RMK NXT FCST BY 021800Z",
     "EHAM": "TAF EHAM 021107Z 0212/0318 27010KT 9999 SCT020 TEMPO 0212/0217 31015KT 6000 SHRA SHRAGS SCT018CB BECMG 0217/0219 32015KT TEMPO 0217/0303 32018G28KT 6000 SHRA SHRAGS SCT018CB PROB30 TEMPO 0303/0306 30015KT 7000 -SHRA -SHRAGS FEW020CB BECMG 0306/0309 26008KT BECMG 0316/0318 18012KT",
@@ -127,7 +127,7 @@
     "LTAC": "TAF LTAC 021040Z 0212/0312 VRB02KT 9999 SCT040 BKN180 BECMG 0218/0221 CAVOK TEMPO 0302/0306 4000 BR BECMG 0306/0308 SCT040 SCT100",
     "UBBB": "TAF UBBB 021104Z 0212/0312 17010KT 9999 BKN020 TX09/0212Z TN05/0302Z TEMPO 0212/0220 19014KT SCT015 TEMPO 0220/0306 6000 SCT010 BECMG 0306/0308 19014KT",
     "UTAA": "TAF UTAA 021050Z 0212/0312 36014KT 3000 BR OVC005 SCT020CB TX08/0310Z TN01/0301Z BECMG 0214/0216 12012KT 2000 BR -RA OVC003 TEMPO 0216/0224 VRB04KT 1000 BR DZ OVC002 TEMPO 0300/0305 0500 FG VV001 BECMG 0306/0308 10016KT 5000 BR BKN015 SCT030",
-    "UACC": "TAF UACC 021102Z 0212/0312 09003MPS 9999 SCT030 BKN100 TXM10/0309Z TNM19/0301Z TEMPO 0216/0304 3100 IC BR SCT011 BECMG 0304/0306 VRB01MPS",
+    "UACC": "TAF AMD UACC 021519Z 0215/0312 09003MPS 9999 SCT030 BKN100 TXM10/0309Z TNM19/0301Z TEMPO 0215/0304 05005MPS 3100 BR SCT011 BECMG 0304/0306 VRB01MPS",
     "UAAA": "TAF UAAA 021102Z 0212/0312 23003MPS 3100 BR FU SCT050 BKN100 TX01/0309Z TNM09/0302Z TEMPO 0212/0216 1300 TEMPO 0216/0222 16002MPS 0600 FZFG SCT003 BKN011 TEMPO 0222/0305 VRB01MPS 0300 FZFG VV001 TEMPO 0305/0312 28005MPS 6000 NSW",
     "UZTT": "TAF UZTT 021100Z 0212/0312 21010KT 7000 SCT010 BKN050CB TEMPO 0212/0224 28015KT 2100 -SHRA BR BKN008 OVC040CB",
     "ZWWW": "TAF ZWWW 020903Z 0212/0318 36002MPS 2000 BR SCT005 TXM12/0309Z TNM18/0223Z TNM17/0318Z BECMG 0213/0214 18002MPS 1400 TEMPO 0222/0304 0700 -SN FZFG BKN003 BECMG 0304/0305 36002MPS 2000 BECMG 0313/0314 18002MPS",
@@ -150,402 +150,6 @@
   "atis": {},
   "windtemp_alaska": "",
   "ice_sigmets": [
-    {
-      "id": "SBAZ AMAZONICO 10",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 24000,
-      "from": 1798889400,
-      "to": 1798903800,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -3.417,
-          -57.55
-        ],
-        [
-          -4.317,
-          -57.55
-        ],
-        [
-          -4,
-          -57.9
-        ],
-        [
-          -3.417,
-          -57.55
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 021114\nSBAZ SIGMET 10 VALID 021130/021530 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0325 W05733 - S0419 W05733 - S0400 W05754 - S0325 W05733 FL160/240 STNR NC="
-    },
-    {
-      "id": "SBAZ AMAZONICO 13",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 24000,
-      "from": 1798889400,
-      "to": 1798903800,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -6.667,
-          -73.5
-        ],
-        [
-          -6.583,
-          -73.22
-        ],
-        [
-          -5.783,
-          -70.133
-        ],
-        [
-          -11.007,
-          -70.133
-        ],
-        [
-          -11.037,
-          -70.195
-        ],
-        [
-          -11.051,
-          -70.402
-        ],
-        [
-          -11.04,
-          -70.44
-        ],
-        [
-          -10.94,
-          -70.53
-        ],
-        [
-          -11.005,
-          -70.631
-        ],
-        [
-          -9.804,
-          -70.594
-        ],
-        [
-          -9.78,
-          -70.57
-        ],
-        [
-          -9.69,
-          -70.55
-        ],
-        [
-          -9.624,
-          -70.588
-        ],
-        [
-          -9.467,
-          -70.583
-        ],
-        [
-          -9.479,
-          -70.599
-        ],
-        [
-          -9.44,
-          -70.59
-        ],
-        [
-          -9.68,
-          -70.89
-        ],
-        [
-          -9.813,
-          -71.013
-        ],
-        [
-          -9.822,
-          -71.024
-        ],
-        [
-          -9.86,
-          -71.13
-        ],
-        [
-          -9.98,
-          -71.28
-        ],
-        [
-          -10.01,
-          -71.43
-        ],
-        [
-          -10.01,
-          -71.627
-        ],
-        [
-          -10,
-          -72.167
-        ],
-        [
-          -9.961,
-          -72.184
-        ],
-        [
-          -9.89,
-          -72.16
-        ],
-        [
-          -9.76,
-          -72.27
-        ],
-        [
-          -9.65,
-          -72.27
-        ],
-        [
-          -9.53,
-          -72.31
-        ],
-        [
-          -9.514,
-          -72.377
-        ],
-        [
-          -9.5,
-          -72.383
-        ],
-        [
-          -9.491,
-          -72.472
-        ],
-        [
-          -9.41,
-          -72.81
-        ],
-        [
-          -9.41,
-          -73.21
-        ],
-        [
-          -9.15,
-          -72.98
-        ],
-        [
-          -9.09,
-          -72.96
-        ],
-        [
-          -8.94,
-          -73
-        ],
-        [
-          -8.72,
-          -73.17
-        ],
-        [
-          -8.674,
-          -73.237
-        ],
-        [
-          -7.893,
-          -73.73
-        ],
-        [
-          -7.87,
-          -73.71
-        ],
-        [
-          -7.79,
-          -73.71
-        ],
-        [
-          -7.721,
-          -73.838
-        ],
-        [
-          -7.517,
-          -73.967
-        ],
-        [
-          -7.363,
-          -73.904
-        ],
-        [
-          -7.32,
-          -73.69
-        ],
-        [
-          -7.11,
-          -73.79
-        ],
-        [
-          -7.052,
-          -73.776
-        ],
-        [
-          -6.867,
-          -73.7
-        ],
-        [
-          -6.667,
-          -73.5
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 021114\nSBAZ SIGMET 13 VALID 021130/021530 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0547 W07008 - S1102 W07008 - S1104 W07038 - S0928 W07035 - S1001 W07116 - S1000 W07210 - S0930 W07223 - S0925 W07313 - S0903 W07300 - S0731 W07358 - S0652 W07342 - S0640 W07330 - S0637 W07321 - S0547 W07008 FL160/240 STNR NC="
-    },
-    {
-      "id": "SBAZ AMAZONICO 11",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 24000,
-      "from": 1798889400,
-      "to": 1798903800,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -2.817,
-          -55.417
-        ],
-        [
-          -3.25,
-          -52.733
-        ],
-        [
-          -3.25,
-          -51.467
-        ],
-        [
-          -3.2,
-          -49.483
-        ],
-        [
-          -3.517,
-          -48.3
-        ],
-        [
-          -4.383,
-          -47.117
-        ],
-        [
-          -6.133,
-          -47.067
-        ],
-        [
-          -7.017,
-          -49.083
-        ],
-        [
-          -7.967,
-          -51.85
-        ],
-        [
-          -8.367,
-          -55.2
-        ],
-        [
-          -8.767,
-          -57.55
-        ],
-        [
-          -6.8,
-          -57.55
-        ],
-        [
-          -5.483,
-          -56.283
-        ],
-        [
-          -4.317,
-          -57.55
-        ],
-        [
-          -3.417,
-          -57.55
-        ],
-        [
-          -2.833,
-          -57.2
-        ],
-        [
-          -2.817,
-          -55.417
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 021114\nSBAZ SIGMET 11 VALID 021130/021530 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0249 W05525 - S0315 W05244 - S0315 W05128 - S0312 W04929 - S0331 W04818 - S0423 W04707 - S0608 W04704 - S0701 W04905 - S0758 W05151 - S0822 W05512 - S0846 W05733 - S0648 W05733 - S0529 W05617 - S0419 W05733 - S0325 W05733 - S0250 W05712 - S0249 W05525 FL160/240 STNR NC="
-    },
-    {
-      "id": "SBAZ AMAZONICO 17",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 24000,
-      "from": 1798891260,
-      "to": 1798903800,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -11.007,
-          -70.133
-        ],
-        [
-          -10.92,
-          -69.96
-        ],
-        [
-          -10.96,
-          -69.72
-        ],
-        [
-          -10.955,
-          -69.647
-        ],
-        [
-          -10.917,
-          -69.617
-        ],
-        [
-          -9.933,
-          -67.15
-        ],
-        [
-          -9.1,
-          -65.783
-        ],
-        [
-          -9.317,
-          -65.267
-        ],
-        [
-          -5.4,
-          -65.267
-        ],
-        [
-          -5.4,
-          -68.1
-        ],
-        [
-          -5.383,
-          -68.1
-        ],
-        [
-          -5.667,
-          -69.65
-        ],
-        [
-          -5.783,
-          -70.133
-        ],
-        [
-          -11.007,
-          -70.133
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 021154\nSBAZ SIGMET 17 VALID 021201/021530 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0523 W06806 - S0524 W06806 - S0524 W06516 - S0919 W06516 - S0906 W06547 - S0956 W06709 - S1055 W06937 - S1100 W06941 - S1102 W07008 - S0547 W07008 - S0540 W06939 - S0523 W06806 FL160/240 STNR NC="
-    },
     {
       "id": "LIMM MILANO 2",
       "src": "isigmet",
@@ -865,40 +469,6 @@
       "raw": "WSCH31 SCEF 021305\nSCCZ SIGMET 03 VALID 021313/021713 SCEF-\nSCCZ PUNTA ARENAS FIR SEV ICE FCST WI S6049 W06408 - S6418 W06429 - S6408 W05327 - S6030 W05330 TOP FL180 MOV NE WKN="
     },
     {
-      "id": "SBAZ AMAZONICO 23",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 24000,
-      "from": 1798896840,
-      "to": 1798903800,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -2.917,
-          -59.517
-        ],
-        [
-          -3.15,
-          -58.683
-        ],
-        [
-          -4.85,
-          -59.167
-        ],
-        [
-          -4.05,
-          -61.417
-        ],
-        [
-          -2.917,
-          -59.517
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 021327\nSBAZ SIGMET 23 VALID 021334/021530 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0255 W05931 - S0309 W05841 - S0451 W05910 - S0403 W06125 - S0255 W05931 FL160/240 STNR NC="
-    },
-    {
       "id": "NZZC NEW ZEALAND 40",
       "src": "isigmet",
       "qual": "SEV",
@@ -1069,114 +639,6 @@
         ]
       ],
       "raw": "WSRS31 RUMA 021336\nUUWV SIGMET 5 VALID 021400/021600 UUWV-\nUUWV MOSCOW FIR SEV ICE (FZRA) FCST W OF E03924 AND E OF E03600\nSFC/FL100 STNR NC="
-    },
-    {
-      "id": "SBAZ AMAZONICO 33",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 24000,
-      "from": 1798900380,
-      "to": 1798903800,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -4.15,
-          -61.567
-        ],
-        [
-          -4.167,
-          -61.567
-        ],
-        [
-          -5.85,
-          -62.15
-        ],
-        [
-          -5.917,
-          -60.833
-        ],
-        [
-          -9.517,
-          -62.017
-        ],
-        [
-          -9.533,
-          -62.1
-        ],
-        [
-          -9.533,
-          -64.733
-        ],
-        [
-          -9.317,
-          -65.267
-        ],
-        [
-          -5.383,
-          -65.267
-        ],
-        [
-          -4.767,
-          -64.617
-        ],
-        [
-          -4.733,
-          -64.467
-        ],
-        [
-          -4.35,
-          -61.917
-        ],
-        [
-          -4.15,
-          -61.567
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 021426\nSBAZ SIGMET 33 VALID 021433/021530 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0409 W06134 - S0410 W06134 - S0551 W06209 - S0555 W06050 - S0931 W06201 - S0932 W06206 - S0932 W06444 - S0919 W06516 - S0523 W06516 - S0446 W06437 - S0444 W06428 - S0421 W06155 - S0409 W06134 FL160/240 STNR NC="
-    },
-    {
-      "id": "SBAZ AMAZONICO 34",
-      "src": "isigmet",
-      "qual": "SEV",
-      "base": 16000,
-      "top": 24000,
-      "from": 1798900380,
-      "to": 1798903800,
-      "dir": "-",
-      "spd": "0",
-      "coords": [
-        [
-          -6.8,
-          -57.55
-        ],
-        [
-          -8.767,
-          -57.55
-        ],
-        [
-          -9.1,
-          -59.5
-        ],
-        [
-          -6.817,
-          -58.817
-        ],
-        [
-          -6.817,
-          -58.8
-        ],
-        [
-          -7.6,
-          -58.317
-        ],
-        [
-          -6.8,
-          -57.55
-        ]
-      ],
-      "raw": "WSBZ23 SBGL 021426\nSBAZ SIGMET 34 VALID 021433/021530 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0648 W05733 - S0846 W05733 - S0906 W05930 - S0649 W05849 - S0649 W05848 - S0736 W05819 - S0648 W05733 FL160/240 STNR NC="
     },
     {
       "id": "LHCC BUDAPEST I01",
@@ -1803,6 +1265,694 @@
         ]
       ],
       "raw": "WSLJ31 LJLJ 021501\nLJLA SIGMET I03 VALID 021504/021700 LJLJ-\nLJLA LJUBLJANA FIR SEV ICE FCST WI N4619 E01320 - N4555 E01552 -\nN4523 E01513 - N4544 E01329 - N4619 E01320 5500FT/FL130 STNR NC="
+    },
+    {
+      "id": "SBAZ AMAZONICO 38",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 28000,
+      "from": 1798903800,
+      "to": 1798918200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -1.1,
+          -54.983
+        ],
+        [
+          -1.633,
+          -52.083
+        ],
+        [
+          -1.933,
+          -49.2
+        ],
+        [
+          -6.35,
+          -49.2
+        ],
+        [
+          -6.383,
+          -49.367
+        ],
+        [
+          -6.267,
+          -49.35
+        ],
+        [
+          -6.4,
+          -50.8
+        ],
+        [
+          -6.183,
+          -53.883
+        ],
+        [
+          -5.883,
+          -55.817
+        ],
+        [
+          -6.867,
+          -57.6
+        ],
+        [
+          -6.85,
+          -57.6
+        ],
+        [
+          -5.483,
+          -56.283
+        ],
+        [
+          -4.483,
+          -57.367
+        ],
+        [
+          -3.467,
+          -56.817
+        ],
+        [
+          -2.3,
+          -56.9
+        ],
+        [
+          -2.233,
+          -56.85
+        ],
+        [
+          -2.2,
+          -56.9
+        ],
+        [
+          -1.583,
+          -56.933
+        ],
+        [
+          -1.167,
+          -57.183
+        ],
+        [
+          -1.1,
+          -54.983
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 021512\nSBAZ SIGMET 38 VALID 021530/021930 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0106 W05459 - S0138 W05205 - S0156 W04912 - S0621 W04912 - S0623 W04922 - S0616 W04921 - S0624 W05048 - S0611 W05353 - S0553 W05549 - S0652 W05736 - S0651 W05736 - S0529 W05617 - S0429 W05722 - S0328 W05649 - S0218 W05654 - S0214 W05651 - S0212 W05654 - S0135 W05656 - S0110 W05711 - S0106 W05459 FL160/280 STNR NC="
+    },
+    {
+      "id": "SBAZ AMAZONICO 41",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 28000,
+      "from": 1798903800,
+      "to": 1798918200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -10.416,
+          -50.402
+        ],
+        [
+          -10.343,
+          -50.852
+        ],
+        [
+          -10.1,
+          -50.883
+        ],
+        [
+          -9.25,
+          -50.317
+        ],
+        [
+          -10.4,
+          -50.3
+        ],
+        [
+          -10.416,
+          -50.402
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 021512\nSBAZ SIGMET 41 VALID 021530/021930 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0915 W05019 - S1024 W05018 - S1029 W05050 - S1006 W05053 - S0915 W05019 FL160/280 STNR NC="
+    },
+    {
+      "id": "SBBS BRASILIA 18",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 28000,
+      "from": 1798903800,
+      "to": 1798918200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -12.043,
+          -46.857
+        ],
+        [
+          -12.883,
+          -46.253
+        ],
+        [
+          -13.417,
+          -47.233
+        ],
+        [
+          -12.467,
+          -50.533
+        ],
+        [
+          -10.483,
+          -50.833
+        ],
+        [
+          -10.418,
+          -50.388
+        ],
+        [
+          -10.457,
+          -50.147
+        ],
+        [
+          -11.35,
+          -50.117
+        ],
+        [
+          -11.233,
+          -49.4
+        ],
+        [
+          -11.45,
+          -49.3
+        ],
+        [
+          -12.35,
+          -46.8
+        ],
+        [
+          -12.033,
+          -46.883
+        ],
+        [
+          -12.033,
+          -46.867
+        ],
+        [
+          -12.043,
+          -46.857
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 021512\nSBBS SIGMET 18 VALID 021530/021930 SBBS - SBBS BRASILIA FIR SEV ICE FCST WI S1023 W05009 - S1121 W05007 - S1114 W04924 - S1127 W04918 - S1221 W04648 - S1202 W04653 - S1202 W04652 - S1248 W04606 - S1325 W04714 - S1228 W05032 - S1029 W05050 - S1023 W05009 FL160/280 STNR NC="
+    },
+    {
+      "id": "SBRE RECIFE 13",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 28000,
+      "from": 1798903800,
+      "to": 1798918200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -12.046,
+          -46.855
+        ],
+        [
+          -11.969,
+          -46.91
+        ],
+        [
+          -11.95,
+          -46.917
+        ],
+        [
+          -10.233,
+          -45.383
+        ],
+        [
+          -12.383,
+          -45.35
+        ],
+        [
+          -12.8,
+          -46.117
+        ],
+        [
+          -12.046,
+          -46.855
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 021512\nSBRE SIGMET 13 VALID 021530/021930 SBRE - SBRE RECIFE FIR SEV ICE FCST WI S1014 W04523 - S1223 W04521 - S1248 W04607 - S1200 W04654 - S1157 W04655 - S1014 W04523 FL160/280 STNR NC="
+    },
+    {
+      "id": "SBAZ AMAZONICO 39",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 28000,
+      "from": 1798903800,
+      "to": 1798918200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -1.267,
+          -59.55
+        ],
+        [
+          -2.233,
+          -60.267
+        ],
+        [
+          -4.483,
+          -60.2
+        ],
+        [
+          -4.017,
+          -61.517
+        ],
+        [
+          -5.85,
+          -62.15
+        ],
+        [
+          -5.9,
+          -60.833
+        ],
+        [
+          -7.75,
+          -61.433
+        ],
+        [
+          -7.833,
+          -62.667
+        ],
+        [
+          -6.967,
+          -64.683
+        ],
+        [
+          -7.267,
+          -65.633
+        ],
+        [
+          -5.417,
+          -65.633
+        ],
+        [
+          -5.417,
+          -65.25
+        ],
+        [
+          -5.383,
+          -65.25
+        ],
+        [
+          -4.783,
+          -64.617
+        ],
+        [
+          -4.75,
+          -64.467
+        ],
+        [
+          -4.617,
+          -63.583
+        ],
+        [
+          -3.15,
+          -64.2
+        ],
+        [
+          -3.65,
+          -65.633
+        ],
+        [
+          -3.133,
+          -65.633
+        ],
+        [
+          -1.85,
+          -61.65
+        ],
+        [
+          -1.267,
+          -59.55
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 021512\nSBAZ SIGMET 39 VALID 021530/021930 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0116 W05933 - S0214 W06016 - S0429 W06012 - S0401 W06131 - S0551 W06209 - S0554 W06050 - S0745 W06126 - S0750 W06240 - S0658 W06441 - S0716 W06538 - S0525 W06538 - S0525 W06515 - S0523 W06515 - S0447 W06437 - S0445 W06428 - S0437 W06335 - S0309 W06412 - S0339 W06538 - S0308 W06538 - S0151 W06139 - S0116 W05933 FL160/280 STNR NC="
+    },
+    {
+      "id": "SBAZ AMAZONICO 42",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 28000,
+      "from": 1798903800,
+      "to": 1798918200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -1.933,
+          -49.2
+        ],
+        [
+          -2.017,
+          -48.333
+        ],
+        [
+          -2.417,
+          -46.233
+        ],
+        [
+          -4.383,
+          -45.083
+        ],
+        [
+          -5.45,
+          -45.35
+        ],
+        [
+          -6.35,
+          -49.2
+        ],
+        [
+          -1.933,
+          -49.2
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 021512\nSBAZ SIGMET 42 VALID 021530/021930 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0156 W04912 - S0201 W04820 - S0225 W04614 - S0423 W04505 - S0527 W04521 - S0621 W04912 - S0156 W04912 FL160/280 STNR NC="
+    },
+    {
+      "id": "SBAZ AMAZONICO 43",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 28000,
+      "from": 1798903800,
+      "to": 1798918200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -5.127,
+          -72.802
+        ],
+        [
+          -5.045,
+          -72.673
+        ],
+        [
+          -4.517,
+          -70
+        ],
+        [
+          -3.433,
+          -66.583
+        ],
+        [
+          -3.133,
+          -65.633
+        ],
+        [
+          -3.65,
+          -65.633
+        ],
+        [
+          -4.367,
+          -67.733
+        ],
+        [
+          -5.417,
+          -67.767
+        ],
+        [
+          -5.417,
+          -65.633
+        ],
+        [
+          -7.267,
+          -65.633
+        ],
+        [
+          -8.4,
+          -69.133
+        ],
+        [
+          -8.933,
+          -70.617
+        ],
+        [
+          -9.848,
+          -71.097
+        ],
+        [
+          -9.86,
+          -71.13
+        ],
+        [
+          -9.98,
+          -71.28
+        ],
+        [
+          -10.01,
+          -71.43
+        ],
+        [
+          -10.01,
+          -71.627
+        ],
+        [
+          -10,
+          -72.167
+        ],
+        [
+          -9.961,
+          -72.184
+        ],
+        [
+          -9.89,
+          -72.16
+        ],
+        [
+          -9.76,
+          -72.27
+        ],
+        [
+          -9.65,
+          -72.27
+        ],
+        [
+          -9.53,
+          -72.31
+        ],
+        [
+          -9.514,
+          -72.377
+        ],
+        [
+          -9.5,
+          -72.383
+        ],
+        [
+          -9.491,
+          -72.472
+        ],
+        [
+          -9.41,
+          -72.81
+        ],
+        [
+          -9.41,
+          -73.21
+        ],
+        [
+          -9.15,
+          -72.98
+        ],
+        [
+          -9.09,
+          -72.96
+        ],
+        [
+          -8.94,
+          -73
+        ],
+        [
+          -8.72,
+          -73.17
+        ],
+        [
+          -8.674,
+          -73.237
+        ],
+        [
+          -7.893,
+          -73.73
+        ],
+        [
+          -7.87,
+          -73.71
+        ],
+        [
+          -7.79,
+          -73.71
+        ],
+        [
+          -7.721,
+          -73.838
+        ],
+        [
+          -7.517,
+          -73.967
+        ],
+        [
+          -7.363,
+          -73.904
+        ],
+        [
+          -7.32,
+          -73.69
+        ],
+        [
+          -7.11,
+          -73.79
+        ],
+        [
+          -7.052,
+          -73.776
+        ],
+        [
+          -6.867,
+          -73.7
+        ],
+        [
+          -6.664,
+          -73.491
+        ],
+        [
+          -6.58,
+          -73.21
+        ],
+        [
+          -6.42,
+          -73.1
+        ],
+        [
+          -6.294,
+          -73.161
+        ],
+        [
+          -5.127,
+          -72.802
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 021512\nSBAZ SIGMET 43 VALID 021530/021930 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0308 W06538 - S0339 W06538 - S0422 W06744 - S0525 W06746 - S0525 W06538 - S0716 W06538 - S0824 W06908 - S0856 W07037 - S0955 W07108 - S1001 W07116 - S1000 W07210 - S0930 W07223 - S0925 W07313 - S0903 W07300 - S0731 W07358 - S0652 W07342 - S0622 W07311 - S0504 W07247 - S0431 W07000 - S0326 W06635 - S0308 W06538 FL160/280 STNR NC="
+    },
+    {
+      "id": "SBAZ AMAZONICO 52",
+      "src": "isigmet",
+      "qual": "SEV",
+      "base": 16000,
+      "top": 28000,
+      "from": 1798904160,
+      "to": 1798918200,
+      "dir": "-",
+      "spd": "0",
+      "coords": [
+        [
+          -1.267,
+          -59.567
+        ],
+        [
+          -1.283,
+          -59.55
+        ],
+        [
+          -2.233,
+          -60.267
+        ],
+        [
+          -4.483,
+          -60.2
+        ],
+        [
+          -4.017,
+          -61.517
+        ],
+        [
+          -4.15,
+          -61.567
+        ],
+        [
+          -4.783,
+          -63.517
+        ],
+        [
+          -7.45,
+          -63.55
+        ],
+        [
+          -6.967,
+          -64.683
+        ],
+        [
+          -7.267,
+          -65.633
+        ],
+        [
+          -5.417,
+          -65.633
+        ],
+        [
+          -5.417,
+          -65.25
+        ],
+        [
+          -5.383,
+          -65.25
+        ],
+        [
+          -4.783,
+          -64.617
+        ],
+        [
+          -4.75,
+          -64.467
+        ],
+        [
+          -4.617,
+          -63.583
+        ],
+        [
+          -3.15,
+          -64.2
+        ],
+        [
+          -3.65,
+          -65.633
+        ],
+        [
+          -3.133,
+          -65.633
+        ],
+        [
+          -1.85,
+          -61.65
+        ],
+        [
+          -1.267,
+          -59.567
+        ]
+      ],
+      "raw": "WSBZ23 SBGL 021529\nSBAZ SIGMET 52 VALID 021536/021930 SBAZ - SBAZ AMAZONICO FIR SEV ICE FCST WI S0116 W05934 - S0117 W05933 - S0214 W06016 - S0429 W06012 - S0401 W06131 - S0409 W06134 - S0447 W06331 - S0727 W06333 - S0658 W06441 - S0716 W06538 - S0525 W06538 - S0525 W06515 - S0523 W06515 - S0447 W06437 - S0445 W06428 - S0437 W06335 - S0309 W06412 - S0339 W06538 - S0308 W06538 - S0151 W06139 - S0116 W05934 FL160/280 STNR NC="
     }
   ],
   "vaac_active": [],
@@ -1913,18 +2063,6 @@
   "vaac_toulouse": [
     {
       "vaac": "TOULOUSE",
-      "volcano": "TERCEIRA 382050",
-      "psn": "N3843 W02719",
-      "lat": 38.717,
-      "lon": -27.317,
-      "status": "EXER",
-      "issued": "2026-12-09T12:45:03Z",
-      "text": "VA ADVISORY\nSTATUS: EXER\nDTG: 20261209/1245Z\nVAAC: TOULOUSE\nVOLCANO: TERCEIRA 382050\nPSN: N3843 W02719\nAREA: AZORES-TERCEIRA RIFT VOLCANIC PROVINCE\nSOURCE ELEV: 1023M\nADVISORY NR: 2026/5\nINFO SOURCE: END OF EXERCISE VOLCAZO 26.02 \nAVIATION COLOUR CODE: GREEN\nERUPTION DETAILS: ERUPTION AT 20261209/0630Z END OF EXERCISE  VOLCAZO 26.02 \nOBS VA DTG: 09/1245Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL030 180/20KT \nFCST VA CLD +6 HR: 09/1845Z NO VA EXP\nFCST VA CLD +12 HR: 10/0045Z NO VA EXP\nFCST VA CLD +18 HR: 10/0645Z NO VA EXP\nRMK:  END OF VOLCAZO 2026.02  EXERCISE PLEASE DISREGARD.  EXERCISE EXERCISE EXERCISE\nNXT ADVISORY: NO FURTHER ADVISORIES=",
-      "img_url": "https://vaac.meteo.fr/advisory/2026/382050_20261209124503/382050_20261209124503_vag.png",
-      "text_url": "https://vaac.meteo.fr/advisory/2026/382050_20261209124503/382050_20261209124503/"
-    },
-    {
-      "vaac": "TOULOUSE",
       "volcano": "TENERIFE 383030",
       "psn": "N2816 W01638",
       "lat": 28.267,
@@ -1958,6 +2096,18 @@
       "text": "VA ADVISORY\nSTATUS: EXER\nDTG: 20261118/1533Z\nVAAC: TOULOUSE\nVOLCANO: VESUVIUS 211020\nPSN: N4049 E01425\nAREA: ITALIAN PENINSULA VOLCANIC PROVINCES\nSOURCE ELEV: 1281M\nADVISORY NR: 2026/4\nINFO SOURCE: EXERCISE VOLCEX26 EXERCISE\nAVIATION COLOUR CODE: GREEN\nERUPTION DETAILS: ERUPTION AT 20261118/0800Z EXERCISE VOLCEX26  EXERCISE\nOBS VA DTG: 18/1545Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL100 270/25KT\nFCST VA CLD +6 HR: 18/2145Z NO VA EXP\nFCST VA CLD +12 HR: 19/0345Z NO VA EXP\nFCST VA CLD +18 HR: 19/0945Z NO VA EXP\nRMK:  END OF EXERCISE VOLCEX PLEASE  DISREGARD. EXERCISE EXERCISE  EXERCISE\nNXT ADVISORY: NO FURTHER ADVISORIES=",
       "img_url": "https://vaac.meteo.fr/advisory/2026/211020_20261118153356/211020_20261118153356_vag.png",
       "text_url": "https://vaac.meteo.fr/advisory/2026/211020_20261118153356/211020_20261118153356/"
+    },
+    {
+      "vaac": "TOULOUSE",
+      "volcano": "ETNA 211060",
+      "psn": "N3744 E01459",
+      "lat": 37.733,
+      "lon": 14.983,
+      "status": "",
+      "issued": "2026-10-30T15:41:27Z",
+      "text": "VA ADVISORY\nDTG: 20261030/1541Z\nVAAC: TOULOUSE\nVOLCANO: ETNA 211060\nPSN: N3744 E01459\nAREA: SICILY VOLCANIC PROVINCE\nSOURCE ELEV: 3357M\nADVISORY NR: 2026/211\nINFO SOURCE: VONA, SAT IMAGERY, WEBCAM\nAVIATION COLOUR CODE: ORANGE\nERUPTION DETAILS: ERUPTION AT 20261029/0600Z NO ASH CLOUD IS PRODUCED\nOBS VA DTG: 30/1530Z\nOBS VA CLD: VA NOT IDENTIFIABLE FM SATELLITE DATA WIND FL100/130 265/10KT\nFCST VA CLD +6 HR: 30/2130Z NO VA EXP\nFCST VA CLD +12 HR: 31/0330Z NO VA EXP\nFCST VA CLD +18 HR: 31/0930Z NO VA EXP\nRMK:  VA NOT DETECTABLE IN SPITE OF GOOD VISIBILITY. ASH POSSIBLE IN THE VICINITY OF THE CRATER. NO ASH CLOUD IS PRODUCED\nNXT ADVISORY: NO FURTHER ADVISORIES=",
+      "img_url": "https://vaac.meteo.fr/advisory/2026/211060_20261030154127/211060_20261030154127_vag.png",
+      "text_url": "https://vaac.meteo.fr/advisory/2026/211060_20261030154127/211060_20261030154127/"
     }
   ]
 }
